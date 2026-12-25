@@ -87,12 +87,10 @@ function ProductCard({ product, index }) {
 
       <div className="relative flex flex-1 flex-col px-6 pb-6 pt-5 sm:px-7">
         <div className="mb-4 flex items-start justify-between gap-4">
-          <h3 className="text-[15px] font-extrabold leading-[1.12] tracking-[-0.04em] text-[#0b2f55] sm:text-[1.45rem]">
+          <h3 className="text-[15px] font-semibold leading-[1.12] tracking-[-0.04em] text-[#0b2f55] sm:text-[20px]">
             {name.map((line) => <span key={line} className="block">{line}</span>)}
           </h3>
-          <span className="mt-1 grid h-10 w-10 shrink-0 place-items-center rounded-full border border-[#c9e3f4] text-[#0b75bb] transition-all duration-300 group-hover:border-[#0b75bb] group-hover:bg-[#0b75bb] group-hover:text-white">
-            <ArrowUpRight className="h-5 w-5 transition-transform duration-300 group-hover:rotate-45" />
-          </span>
+          
         </div>
        
        
@@ -121,7 +119,7 @@ export default function ProductsRange() {
             <div>
               <div className="mb-5 flex items-center gap-3">
                 <span className="h-px w-10 bg-gray-100" />
-                <p className="text-[11px] font-extrabold uppercase tracking-[0.28em] text-[#2876a8]">Engineered for performance</p>
+                <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#2876a8]">Engineered for performance</p>
               </div>
               <h2 className="max-w-4xl text-[50px] font-black leading-[0.94] tracking-[-0.075em] text-[#092c50]">
                 Compressed air.
@@ -132,7 +130,6 @@ export default function ProductsRange() {
               <p className="text-sm leading-7 text-[#5e7689] sm:text-base">
                 Explore the VAYU range of dependable air solutions, designed to keep your operations moving with confidence.
               </p>
-              <p className="mt-4 text-[10px] font-bold uppercase tracking-[0.22em] text-[#2876a8]">The VAYU product ecosystem</p>
             </div>
           </motion.div>
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, MotionConfig } from "framer-motion";
-import { ArrowRight, Award, Headset, Layers, Handshake } from "lucide-react";
+import { Award, Headset, Layers, Handshake } from "lucide-react";
 
 const STATS = [
   { icon: Award, value: "100%", label: ["Quality Focused", "Solutions"] },
@@ -16,154 +16,110 @@ const item = {
   show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } },
 };
 
-/* Desktop sizes use cqw: px value in the 1717px design / 17.17 */
-export default function About({ image = "/Industrial VAYU Compressors in Warehouse.png", href = "/about" }) {
+export default function About({
+  image = "/Industrial VAYU Compressors in Warehouse.png",
+  href = "/about",
+}) {
   return (
     <MotionConfig reducedMotion="user">
-      {/* <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap');
-        .eu-body { font-family: Inter, system-ui, sans-serif; }
-        .eu-head { font-family: 'Plus Jakarta Sans', Inter, sans-serif; }
-        .eu-photo { clip-path: polygon(44.5% 0, 100% 0, 100% 89%, 97% 95%, 92% 100%, 0 100%, 0 93%); }
-        @media (max-width: 1023px) {
-          .eu-photo { clip-path: polygon(0 12%, 14% 0, 100% 0, 100% 88%, 88% 100%, 0 100%); }
-        }
-      `}</style> */}
+      <section className="relative isolate w-full overflow-hidden bg-[#f1f7fb] px-5 py-12 text-[#10243a] sm:px-8 lg:py-15">
+        <div className="pointer-events-none absolute -left-32 top-24 h-96 w-96 rounded-full bg-[#b9e5f8]/45 blur-3xl" />
+        <div className="pointer-events-none absolute -right-32 bottom-12 h-96 w-96 rounded-full bg-[#d9effb]/80 blur-3xl" />
 
-      <section className="eu-body w-full overflow-hidden bg-gray-100  text-[#111c2b] [container-type:inline-size]">
-        <div className="relative flex flex-col pb-14 lg:block lg:aspect-[1717/916] lg:pb-7">
-          {/* Text */}
-          <motion.div
-            variants={group}
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true, amount: 0.2 }}
-            className="relative z-10 px-5 pt-10 sm:px-10 lg:absolute lg:left-[4.13cqw] lg:top-[3.8cqw] lg:p-0"
-          >
-            <motion.div variants={item} className="flex items-center gap-3 lg:gap-[1.2cqw]">
-              <span className="h-[3px] w-9 bg-[#17a8f5] lg:w-[2.65cqw]" />
-              <p className="eu-head text-xs font-bold uppercase tracking-[0.2em] text-[#0b2545] sm:text-sm lg:text-[1.12cqw]">
-                About Eutair Equipments
-              </p>
-            </motion.div>
-
-            <motion.h2
-              variants={item}
-              className="eu-head mt-5 text-[8.2cqw] font-semibold leading-[1.14] tracking-[-0.02em] text-[#0a2240] sm:text-5xl lg:mt-[1.7cqw] lg:text-[3.32cqw]"
+        <div className="relative mx-auto max-w-[1320px]">
+          <div className="grid items-center gap-10 lg:grid-cols-[0.92fr_1.08fr] lg:gap-14">
+            <motion.div
+              variants={group}
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: true, amount: 0.2 }}
+              className="relative z-10 order-2 lg:order-1"
             >
-              <span className="lg:block lg:whitespace-nowrap">Compressed Air Experts for </span>
-              <span className="relative isolate lg:block lg:w-max">
-                <motion.span
-                  aria-hidden
-                  variants={{
-                    hidden: { scaleX: 0 },
-                    show: { scaleX: 1, transition: { delay: 0.45, duration: 0.7 } },
-                  }}
-                  className="absolute -right-6 bottom-0 top-[12%] -z-10 hidden w-[72%] origin-left -skew-x-12 rounded-md bg-gray-100 lg:block"
-                />
-                Industrial Engineering{" "}
-              </span>
-              <span className="lg:block">Solutions</span>
-            </motion.h2>
+              <motion.div variants={item} className="mb-5 flex items-center gap-3">
+                <span className="h-[3px] w-9 bg-[#55b8e5]" />
+                <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#267fa8] sm:text-sm">
+                  About Eutair Equipments
+                </p>
+              </motion.div>
+
+              <motion.h2
+                variants={item}
+                className="max-w-2xl text-4xl font-extrabold leading-[1.12] tracking-[-0.045em] text-[#102b40] sm:text-5xl xl:text-[48px]"
+              >
+                Compressed Air Experts for{" "}
+                <span className="relative inline-block text-[#258bb9]">
+                  Industrial Engineering
+                  <span className="absolute -bottom-1 left-0 h-1 w-full rounded-full bg-[#a8ddf4]" />
+                </span>{" "}
+                Solutions
+              </motion.h2>
+
+              <motion.div variants={item} className="mt-7 max-w-xl space-y-5 text-[15px] leading-7 text-[#000000] sm:text-base sm:leading-8">
+                <p>
+                  Eutair Equipment is a professionally managed engineering company based in New Delhi, India, specializing in{" "}
+                  <b className="font-bold text-[#183e56]">compressed air systems</b>, including{" "}
+                  <b className="font-bold text-[#183e56]">Screw Air Compressors</b>,{" "}
+                  <b className="font-bold text-[#183e56]">Air Dryers</b>,{" "}
+                  <b className="font-bold text-[#183e56]">Air Line Filters</b>,{" "}
+                  <b className="font-bold text-[#183e56]">Compressor Accessories</b>, and{" "}
+                  <b className="font-bold text-[#183e56]">turnkey engineering solutions</b>.
+                </p>
+                <p>
+                  We provide end-to-end services from Concept to Commissioning on EP, EPC, and a turnkey basis, serving diverse industries across India, Africa, and the Indian Sub-continent with reliable after-sales support.
+                </p>
+              </motion.div>
+            </motion.div>
 
             <motion.div
-              variants={item}
-              className="mt-3 space-y-5 text-[15px] leading-7 sm:max-w-xl sm:text-base lg:mt-[2.6cqw] lg:max-w-none lg:space-y-[1.05cqw] lg:text-[1.22cqw] lg:leading-[1.65cqw]"
+              initial={{ opacity: 0, x: 42 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+              className="relative order-1 min-w-0 lg:order-2"
             >
-              <p>
-                Eutair Equipment is a professionally managed engineering <br className="hidden lg:block" />
-                company based in New Delhi, India, specializing in <b>compressed</b> <br className="hidden lg:block" />
-                <b>air systems</b>, including <b>Screw Air Compressors</b>, <b>Air Dryers</b>, <br className="hidden lg:block" />
-                <b>Air Line Filters</b>, <b>Compressor Accessories</b>, and <b>turnkey</b> <br className="hidden lg:block" />
-                <b>engineering solutions</b>.
-              </p>
-              <p>
-                We provide end-to-end services from Concept to Commissioning <br className="hidden lg:block" />
-                on EP, EPC, and a turnkey basis, serving diverse industries across <br className="hidden lg:block" />
-                India, Africa, and the Indian Sub-continent with reliable after-sales <br className="hidden lg:block" />
-                support.
-              </p>
+              <div className="absolute -right-3 -top-3 h-28 w-28 rounded-tr-[2.5rem] border-r-2 border-t-2 border-[#72c8ed] sm:-right-5 sm:-top-5 sm:h-40 sm:w-40" />
+              <div className="absolute -bottom-3 -left-3 h-28 w-28 rounded-bl-[2.5rem] border-b-2 border-l-2 border-[#a8ddf4] sm:-bottom-5 sm:-left-5 sm:h-40 sm:w-40" />
+              <div className="relative overflow-hidden rounded-[2rem] border-[7px] border-white bg-[#dcecf5] shadow-[0_28px_70px_rgba(22,74,105,0.16)] sm:rounded-[2.5rem] sm:border-[10px]">
+                <img
+                  src={image}
+                  alt="VAYU screw air compressors with an air receiver tank"
+                  className="block  w-full object-cover object-center "
+                />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0d2638]/20 via-transparent to-white/10" />
+              </div>
             </motion.div>
+          </div>
 
-            {/* <motion.a
-              variants={item}
-              href={href}
-              whileHover="hover"
-              className="group relative mt-7 inline-flex h-[54px] items-center rounded-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#17a8f5] lg:mt-[2.2cqw] lg:h-[3.15cqw]"
-            >
-              <motion.span
-                aria-hidden
-                variants={{ hover: { x: 7 } }}
-                className="absolute inset-y-0 -right-5 w-10 bg-[#17a8f5] [clip-path:polygon(40%_0,100%_0,60%_100%,0_100%)]"
-              />
-              <span className="relative flex h-full items-center gap-6 rounded-l-md bg-[#0a2240] pl-7 pr-9 text-sm font-bold uppercase tracking-wider text-white [clip-path:polygon(0_0,100%_0,93%_100%,0_100%)] lg:gap-[1.6cqw] lg:pl-[1.75cqw] lg:pr-[2.1cqw] lg:text-[1.02cqw]">
-                Discover Eutair
-                <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1 lg:h-[1.2cqw] lg:w-[1.2cqw]" />
-              </span>
-            </motion.a> */}
-          </motion.div>
-
-        {/* Photo */}
-<motion.div
-  initial={{ opacity: 0, x: 60 }}
-  whileInView={{ opacity: 1, x: 0 }}
-  viewport={{ once: true, amount: 0.2 }}
-  transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-  className="relative mt-10 w-full lg:absolute lg:left-[38.15cqw] lg:top-0 lg:mt-0 lg:h-[46cqw] lg:w-[61.85cqw]"
->
-  <img
-    src={image}
-    alt="Vayu screw air compressors with an air receiver tank"
-    className="block h-auto w-full lg:h-full lg:object-cover lg:object-[70%_bottom] lg:[clip-path:polygon(44.5%_0,100%_0,100%_89%,97%_95%,92%_100%,0_100%,0_93%)]"
-  />
-  {/* Blue borders */}
-  <svg
-    viewBox="0 0 100 100"
-    preserveAspectRatio="none"
-    className="pointer-events-none absolute inset-0 hidden h-full w-full lg:block"
-    fill="none"
-    aria-hidden
-  >
-    <path d="M44.5 0 L0 93" stroke="#bfe3fb" strokeWidth="14" vectorEffect="non-scaling-stroke" />
-    <path d="M100 89 C97 97 95 100 90 100 L36 100" stroke="#9fd3f8" strokeWidth="6" vectorEffect="non-scaling-stroke" />
-  </svg>
-</motion.div>
-
-          {/* Stats card */}
           <motion.ul
             variants={group}
             initial="hidden"
             whileInView="show"
-            viewport={{ once: true, amount: 0.3 }}
-            className="relative z-20 mx-4 -mt-6 grid grid-cols-2 gap-y-6 rounded-2xl bg-gradient-to-r from-white to-[#e6f3fd] px-3 py-6 shadow-[0_8px_30px_rgba(23,100,170,0.16)] sm:mx-10 sm:grid-cols-4 lg:absolute lg:left-[2.62cqw] lg:top-[42.05cqw] lg:m-0 lg:flex lg:h-[8.04cqw] lg:w-[58.5cqw] lg:items-center lg:rounded-[1.5cqw] lg:p-0 lg:pl-[1.7cqw]"
+            viewport={{ once: true, amount: 0.25 }}
+            className="relative z-20 mt-16 grid grid-cols-2 overflow-hidden rounded-[1.75rem] border border-white bg-white/90 shadow-[0_20px_55px_rgba(31,103,143,0.12)] backdrop-blur sm:grid-cols-4"
           >
-            {STATS.map(({ icon: Icon, value, label }, i) => (
+            {STATS.map(({ icon: Icon, value, label }, index) => (
               <motion.li
                 key={value}
                 variants={item}
-                className={`flex items-center gap-3 px-2 lg:gap-[1cqw] lg:px-0 ${
-                  i < 3 ? "lg:border-r lg:border-[#6bb8ee]" : ""
-                } ${["lg:w-[16cqw]", "lg:w-[13cqw] lg:pl-[1.6cqw]", "lg:w-[12.9cqw] lg:pl-[1.5cqw]", "lg:pl-[1.5cqw]"][i]}`}
+                className={`flex min-h-[122px] items-center gap-3 px-4 py-5 sm:gap-4 sm:px-6 sm:py-7 ${index < 3 ? "sm:border-r sm:border-[#d9edf7]" : ""} ${index < 2 ? "border-b border-[#d9edf7] sm:border-b-0" : ""}`}
               >
-                <Icon strokeWidth={1.4} className="h-9 w-9 shrink-0 text-[#14507f] lg:h-[3.3cqw] lg:w-[3.3cqw]" />
-                <div>
-                  <p className="eu-head text-xl font-extrabold leading-tight text-[#0a2240] lg:text-[1.75cqw]">{value}</p>
-                  <p className="text-xs leading-snug sm:text-sm lg:text-[1.18cqw] lg:leading-[1.4cqw]">
-                    {label[0]}
-                    <br />
-                    {label[1]}
+                <div className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#eaf7fd] text-[#267fa8] sm:h-14 sm:w-14">
+                  <Icon strokeWidth={1.6} className="h-6 w-6 sm:h-7 sm:w-7" />
+                </div>
+                <div className="min-w-0">
+                  <p className="text-xl font-extrabold leading-tight tracking-tight text-[#102b40] sm:text-2xl">{value}</p>
+                  <p className="mt-1 text-xs leading-snug text-[#617887] sm:text-sm">
+                    {label[0]}<br />{label[1]}
                   </p>
                 </div>
               </motion.li>
             ))}
           </motion.ul>
-
-          {/* Bottom wave */}
-          <svg viewBox="0 0 1717 70" preserveAspectRatio="none" className="pointer-events-none absolute bottom-0 left-0 h-8 w-full lg:h-[3.6cqw]" aria-hidden>
-            <path d="M0 24 C250 -10 450 75 800 62 C1150 48 1450 0 1717 8 V70 H0Z" fill="#d6ecfc" />
-            <path d="M0 45 C300 15 500 90 900 62 C1250 38 1500 30 1717 40 V70 H0Z" fill="#eaf6fe" />
-          </svg>
         </div>
+
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none" className="pointer-events-none absolute bottom-0 left-0 -z-10 h-12 w-full sm:h-16" aria-hidden="true">
+          <path d="M0 38 C260 2 440 90 760 66 C1040 45 1220 10 1440 30 V90 H0Z" fill="#dceffa" />
+        </svg>
       </section>
     </MotionConfig>
   );

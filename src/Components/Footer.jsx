@@ -21,12 +21,9 @@ const quickLinks = [
 ];
 
 const galleryImages = [
-  "/images/gallery/gallery-1.webp",
-  "/images/gallery/gallery-2.webp",
-  "/images/gallery/gallery-3.webp",
-  "/images/gallery/gallery-4.webp",
-  "/images/gallery/gallery-5.webp",
-  "/images/gallery/gallery-6.webp",
+  "/manufacturing.png",
+
+
 ];
 
 const socialLinks = [
@@ -97,16 +94,10 @@ export default function Footer() {
 
           <div className="flex flex-wrap items-center justify-between gap-6 py-8 lg:pl-8">
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center text-[#75caff]">
-                <svg viewBox="0 0 48 48" className="h-11 w-11" fill="none" aria-hidden="true">
-                  <path d="M7 39V13L17 7V39M17 39V19L27 13V39M27 39V24L40 17V39" stroke="currentColor" strokeWidth="4" strokeLinejoin="round" />
-                </svg>
-              </div>
-              <div>
-                <p className="text-xl font-extrabold tracking-tight sm:text-2xl">Eutair</p>
-                <p className="-mt-0.5 text-[10px] font-bold uppercase tracking-[0.2em] text-[#8b98a7]">
-                  Equipments LLP
-                </p>
+           
+              <div className="bg-white rounded-2xl p-3">
+               <img src="/logo (14).png" alt="" className="w-[240px]" />
+              
               </div>
             </div>
             <div>
@@ -130,7 +121,7 @@ export default function Footer() {
         <div className="grid gap-10 border-b border-white/15 py-10 md:grid-cols-2 lg:grid-cols-[0.75fr_1.1fr_1.55fr_1.65fr] lg:gap-8">
           <div>
             <h3 className="mb-5 text-base font-extrabold">QUICK LINKS</h3>
-            <ul className="space-y-3">
+            <ul className="space-y-2">
               {quickLinks.map((item) => (
                 <li key={item.label}>
                   <FooterLink href={item.href}>{item.label}</FooterLink>
@@ -141,7 +132,7 @@ export default function Footer() {
 
           <div>
             <h3 className="mb-5 text-base font-extrabold">OUR PRODUCTS</h3>
-            <ul className="space-y-3">
+            <ul className="space-y-2">
               {quickLinks.slice(1, 6).map((item) => (
                 <li key={item.label}>
                   <FooterLink href={item.href}>{item.label}</FooterLink>
@@ -152,13 +143,13 @@ export default function Footer() {
 
           <div>
             <h3 className="mb-5 text-base font-extrabold">GALLERY POSTS</h3>
-            <div className="grid max-w-[270px] grid-cols-3 gap-2.5">
+            <div className="grid max-w-[300px] grid-cols-1 gap-2.5">
               {galleryImages.map((src, index) => (
-                <div key={src} className="aspect-square overflow-hidden bg-[#252c39]">
+                <div key={src} className=" overflow-hidden bg-[#252c39]">
                   <img
                     src={src}
                     alt={`Eutair Equipments gallery ${index + 1}`}
-                    className="h-full w-full object-cover transition duration-500 hover:scale-110"
+                    className=" object-cover transition duration-500 hover:scale-110"
                     loading="lazy"
                   />
                 </div>
@@ -172,17 +163,17 @@ export default function Footer() {
               <div className="flex items-start gap-3">
                 <Mail size={18} className="mt-0.5 shrink-0 text-[#75caff]" />
                 <div>
-                  <p className="mb-1 font-semibold text-white">Sales email</p>
-                  <p>[add sales email]</p>
+                  <p className="mb-1 font-semibold text-white">Email ID</p>
+                  <p>sales@eutair.com</p>
                 </div>
               </div>
-              <div className="flex items-start gap-3">
+              {/* <div className="flex items-start gap-3">
                 <MessageCircle size={18} className="mt-0.5 shrink-0 text-[#75caff]" />
                 <div>
                   <p className="mb-1 font-semibold text-white">Support email</p>
                   <p>[add support email]</p>
                 </div>
-              </div>
+              </div> */}
             </div>
             <p className="mt-9 text-sm font-semibold leading-6 text-[#aeb8c5]">
               Copyright © {new Date().getFullYear()} All Rights Reserved Eutair Equipments LLP
@@ -190,7 +181,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="flex  items-center justify-center gap-5 py-12 sm:gap-8">
+        <div className="flex  items-center justify-center gap-5 py-5 sm:gap-3">
           <ArrowUpRight
             aria-hidden="true"
             className="h-16 w-16 shrink-0 text-[#75caff] sm:h-24 sm:w-24"

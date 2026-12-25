@@ -40,7 +40,7 @@ const FAQS = [
 ];
 
 export default function FaqPipeline({
-  image = "/Industrial Orange and Black Air Compressor (1).png",
+  image = "/machine (4).webp",
   quoteHref = "/contact",
 }) {
   const [active, setActive] = useState(0);

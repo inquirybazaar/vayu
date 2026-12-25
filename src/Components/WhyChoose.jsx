@@ -73,9 +73,7 @@ function ValueCard({ point, index, isOpen, onToggle }) {
       <div className="flex items-start gap-4 p-5 sm:gap-5 sm:p-6">
         <div className="relative grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-[#e8f5fd] text-[#087fc3] transition-colors duration-300 group-hover:bg-[#0b7fc0] group-hover:text-white sm:h-14 sm:w-14">
           <Icon strokeWidth={1.7} className="h-6 w-6 sm:h-7 sm:w-7" />
-          <span className="absolute -right-1 -top-1 text-[9px] font-bold text-[#6aaed4]">
-            0{index + 1}
-          </span>
+        
         </div>
 
         <div className="min-w-0 flex-1 pb-8">
@@ -144,7 +142,8 @@ export default function WhyChooseSlider({ image = "/manufacturing.png" }) {
               <span className="h-px w-8 bg-[#1689c9]" />
             </p>
 
-            <h2 className="mt-5 max-w-[14ch] text-[clamp(2.45rem,5vw,5.3rem)] font-black leading-[0.98] tracking-[-0.065em] text-[#102f4d]">
+            <h2 
+            className="mt-3 max-w-[14ch] text-[50px] font-black leading-[0.98] tracking-[-0.085em] text-[#102f4d]">
               Why Choose
               <span className="block text-[#1689c9]">VAYU Screw</span>
               <span className="block">Air Compressors?</span>
@@ -152,7 +151,7 @@ export default function WhyChooseSlider({ image = "/manufacturing.png" }) {
 
             <div className="mt-6 h-[3px] w-20 rounded-full bg-[#1689c9]" />
 
-            <div className="relative mt-8 overflow-hidden rounded-[1.8rem] border border-white/80 bg-gradient-to-br from-[#e0f1fb] via-[#f8fcff] to-[#d6eaf7] p-4 shadow-[0_20px_55px_rgba(13,68,105,0.1)] sm:p-6">
+            <div className="relative mt-4 overflow-hidden rounded-[1.8rem] border border-white/80 bg-gradient-to-br from-[#e0f1fb] via-[#f8fcff] to-[#d6eaf7] p-3 shadow-[0_20px_55px_rgba(13,68,105,0.1)] sm:p-3">
               <div className="absolute -right-10 -top-12 h-44 w-44 rounded-full border border-[#9bcce8]/50" />
               <div className="absolute -right-2 -top-4 h-28 w-28 rounded-full border border-[#9bcce8]/40" />
               <img
@@ -171,12 +170,8 @@ export default function WhyChooseSlider({ image = "/manufacturing.png" }) {
             className="min-w-0"
           >
             <div className="mb-5 flex items-center justify-between">
-              <span className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#6b8ca4]">
-                VAYU advantages
-              </span>
-              <span className="font-mono text-xs font-semibold tracking-wider text-[#1689c9]">
-                0{page + 1} <span className="text-[#a4bac9]">/ 0{PAGES}</span>
-              </span>
+              
+             
             </div>
 
             <div className="min-h-[560px] sm:min-h-[590px]">

@@ -11,10 +11,9 @@ const INDUSTRIES = [
   { name: "Automotive Industry", img: "automotive", icon: Car },
   { name: "Pharmaceutical Industry", img: "pharmaceutical", icon: Pill },
   { name: "Food & Beverage Processing", img: "food", icon: Utensils },
-  { name: "Textile Industry", img: "textile", icon: Shirt },
-  { name: "Engineering & Fabrication Units", img: "engineering", icon: Wrench },
-  { name: "Mining & Construction Industry", img: "mining", icon: Pickaxe },
-  { name: "Many More", img: "more", icon: Boxes },
+  { name: "Textile Industry", img: "textile", ext: "webp", icon: Shirt },
+  { name: "Engineering & Fabrication Units", img: "engineering", ext: "webp", icon: Wrench },
+
 ];
 const TOTAL = INDUSTRIES.length;
 
@@ -35,12 +34,12 @@ export default function Industries() {
             viewport={{ once: true }}
             className="flex flex-col gap-4 md:flex-row md:items-center lg:gap-[3.9cqw] lg:pl-[1.7cqw]"
           >
-            <h2 className="shrink-0  text-4xl font-bold leading-[1.05] text-[#0b2149] sm:text-5xl lg:text-[5.2cqw]">
+            <h2 className="shrink-0  text-4xl font-bold leading-[1.05] text-[#0b2149] sm:text-5xl lg:text-[56px]">
               Industries
               <span className="block bg-gradient-to-r from-[#12A8EE] to-[#12A8EE] bg-clip-text text-transparent">We Serve</span>
             </h2>
             <span className="hidden w-0.5 self-center bg-[#12A8EE] md:block md:h-20 lg:h-[5.2cqw]" />
-            <p className="max-w-2xl text-sm leading-7 text-[#34415c] lg:max-w-[57cqw] lg:text-[1.38cqw] lg:leading-[2.3cqw]">
+            <p className="max-w-2xl text-sm leading-7 text-[#34415c] lg:max-w-[57cqw] lg:text-[16px] lg:leading-[2.3cqw]">
               Our compressed air and filtration solutions are trusted across a wide range of industries, supporting efficient,
               reliable and hygienic operations.
             </p>
@@ -53,7 +52,7 @@ export default function Industries() {
             >
               <AnimatePresence mode="popLayout" initial={false}>
                 {visible.map((i, slot) => {
-                  const { name, img, icon: Icon } = INDUSTRIES[i];
+                  const { name, img, ext = "jpg", icon: Icon } = INDUSTRIES[i];
                   const on = slot === 0;
                   const num = String(i + 1).padStart(2, "0");
                   return (
@@ -73,7 +72,7 @@ export default function Industries() {
                     >
                       {/* A missing image is hidden, leaving the navy background */}
                       <img
-                        src={`${DIR}/${img}.jpg`}
+                        src={`${DIR}/${img}.${ext}`}
                         alt=""
                         onError={(e) => (e.currentTarget.style.visibility = "hidden")}
                         className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"

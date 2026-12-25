@@ -30,7 +30,7 @@ const BENEFITS = [
 const TOTAL = BENEFITS.length;
 
 export default function Benefits({
-  image = "/Industrial Orange and Black Air Compressor (1).png",
+  image = "/machine (4).webp",
 }) {
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
