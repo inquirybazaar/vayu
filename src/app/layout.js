@@ -1,14 +1,19 @@
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import "lenis/dist/lenis.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+import { Urbanist, Work_Sans } from "next/font/google";
+import { ReactLenis } from "lenis/react";
+
+const urbanist = Urbanist({
   subsets: ["latin"],
+  variable: "--font-urbanist",
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const workSans = Work_Sans({
   subsets: ["latin"],
+  variable: "--font-work-sans",
+  display: "swap",
 });
 
 export const metadata = {
@@ -20,9 +25,13 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className={`${urbanist.variable} ${workSans.variable}`}>
+        <ReactLenis root options={{ autoRaf: true, anchors: true }}>
+          {children}
+        </ReactLenis>
+      </body>
     </html>
   );
 }
