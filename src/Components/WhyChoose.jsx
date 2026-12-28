@@ -16,39 +16,39 @@ import {
 
 const POINTS = [
   {
-    title: "Dependable Performance",
+    title: "Steady Production",
     icon: Award,
-    short: "Stable and reliable compressed air for demanding manufacturing conditions.",
-    more: "Built for demanding manufacturing conditions, VAYU (ELGi) Screw Air Compressors deliver stable and reliable compressed air through robust construction and consistent performance. Designed for real-world industrial applications, they help businesses maintain smooth production across different operating environments.",
+    short: "Fixed-speed models suit machines that use a similar amount of air all shift. A workshop running the same set of pneumatic tools for most of the day is a good example",
+    more: "Fixed-speed models suit machines that use a similar amount of air all shift. A workshop running the same set of pneumatic tools for most of the day is a good example",
   },
   {
-    title: "Efficient Operation",
+    title: "Changing Air Demand",
     icon: Gauge,
-    short: "Optimized performance while keeping energy and operating costs under control.",
+    short: "Variable-speed models adjust output as your air use changes. When one production line stops, the motor can slow down and use less energy at part load.",
     more: "VAYU (ELGi) Air Compressors are engineered for efficient operation, helping industries optimize compressed air performance while keeping energy consumption and operating costs under control. Their practical design makes them a dependable choice for manufacturers seeking efficient industrial screw air compressors.",
   },
   {
-    title: "Built for Easy Ownership",
+    title: "Pressure and Flow",
     icon: Wrench,
-    short: "Competitive pricing, straightforward maintenance and durable construction.",
+    short: "The same compressor can deliver different airflow at different pressures. Compare models at the pressure your machines actually need to see which one can handle peak demand.",
     more: "VAYU (ELGi) compressors are designed with practical ownership in mind. Competitive pricing, straightforward maintenance, and durable construction help provide lasting value throughout the working life of the compressor.",
   },
   {
-    title: "Simple Usability",
+    title: "Easy Monitoring",
     icon: Monitor,
-    short: "An intuitive controller makes monitoring and operation simple and convenient.",
+    short: "Operators can check operating conditions on the compressor controller. A visible alert gives the shift team a starting point when they need to report a fault.",
     more: "An intuitive controller makes monitoring and operating VAYU (ELGi) Screw Air Compressors simple and convenient. Easy-to-understand controls help operators monitor compressor performance efficiently while staying focused on production.",
   },
   {
-    title: "Reliable Continuous Operation",
+    title: "Flexible Installation",
     icon: RefreshCw,
-    short: "Dependable compressed air for continuous and intermittent operations.",
+    short: "Selected models offer base-mounted or tank-mounted layouts. A tank-mounted unit combines the compressor and receiver in one footprint when floor space is limited.",
     more: "Designed for demanding industrial applications, VAYU Air Compressors provide dependable compressed air for continuous and intermittent operations. Their robust construction and stable air delivery help manufacturers maintain productivity and keep production running smoothly.",
   },
   {
-    title: "Service That Stays Close",
+    title: "Parts and Service",
     icon: Headset,
-    short: "Responsive service and dependable parts support to reduce downtime.",
+    short: "EutAir helps you plan maintenance around your production schedule. Share your model number and running hours so we can identify the service parts you need.",
     more: "As a dependable VAYU Compressor Supplier, we believe reliable equipment should be supported by reliable service. VAYU is backed by responsive service and dependable parts support, helping customers maintain compressor performance, reduce downtime, and keep their operations moving.",
   },
 ];

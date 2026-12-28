@@ -5,10 +5,22 @@ import Popup from "./Popup";
 
 const NAV = [
   { label: "About Us", href: "/about-us" },
-  // Replace the dropdown items with your real products and services
-  { label: "Our Products", href: "/products", items: ["Product 1", "Product 2", "Product 3"] },
+  {
+    label: "Our Products",
+    href: "/products",
+    items: [
+      {
+        label: "Fixed-Speed Screw Compressors",
+        href: "/products/gg",
+      },
+   
+    ],
+  },
   { label: "Blogs", href: "/blogs" },
-  { label: "Our Services", href: "/services", items: ["Service 1", "Service 2", "Service 3"] },
+  {
+    label: "Our Services",
+    href: "/services",
+  },
   { label: "Contact Us", href: "/contact-us" },
 ];
 
@@ -85,25 +97,51 @@ export default function Navbaar() {
           </a>
           <span className="hidden h-12 w-px bg-[#0b2a55] xl:block" />
 
-          <ul className="hidden flex-1 items-center justify-evenly self-stretch xl:flex">
-            {NAV.map((n) => (
-              <li key={n.label} className="group relative flex h-full items-center">
-                <a href={n.href} onClick={() => select(n.label)}
-                  className="relative flex items-center gap-1 whitespace-nowrap py-2 text-[17px] font-semibold hover:text-[#0b63e5] 2xl:text-xl">
-                  {n.label}
-                  {n.items && <ChevronDown strokeWidth={3} className="h-4 w-4 transition group-hover:rotate-180" />}
-                  {active === n.label && <span className="absolute inset-x-0 -bottom-1 h-1 rounded-full bg-[#0b63e5]" />}
-                </a>
-                {n.items && (
-                  <ul className="invisible absolute left-0 top-[85%] min-w-[220px] rounded-xl bg-white py-2 opacity-0 shadow-xl transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-                    {n.items.map((i) => (
-                      <li key={i}><a href={n.href} className="block px-5 py-2.5 font-bold hover:bg-[#e8f1fc]">{i}</a></li>
-                    ))}
-                  </ul>
-                )}
-              </li>
-            ))}
-          </ul>
+          
+<ul className="hidden flex-1 items-center justify-evenly self-stretch xl:flex">
+  {NAV.map((n) => (
+    <li key={n.label} className="group relative flex h-full items-center">
+
+      <a
+        href={n.href}
+        onClick={() => select(n.label)}
+        className="relative flex items-center gap-1 whitespace-nowrap py-2 text-[17px] font-semibold hover:text-[#0b63e5] 2xl:text-xl"
+      >
+        {n.label}
+
+        {n.items && (
+          <ChevronDown
+            strokeWidth={3}
+            className="h-4 w-4 transition group-hover:rotate-180"
+          />
+        )}
+
+        {active === n.label && (
+          <span className="absolute inset-x-0 -bottom-1 h-1 rounded-full bg-[#0b63e5]" />
+        )}
+      </a>
+
+      {n.items && (
+        <ul className="invisible absolute left-0 top-[85%] min-w-[240px] rounded-xl bg-white py-2 opacity-0 shadow-xl transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+
+          {n.items.map((i) => (
+            <li key={i.href}>
+              <a
+                href={i.href}
+                className="block px-5 py-2.5 font-bold hover:bg-[#e8f1fc] hover:text-[#0b63e5]"
+              >
+                {i.label}
+              </a>
+            </li>
+          ))}
+
+        </ul>
+      )}
+
+    </li>
+  ))}
+</ul>
+
 
           <button type="button" onClick={() => setQuoteOpen(true)} className="relative hidden shrink-0 items-center gap-5 rounded-full bg-[#F54A00] py-2 pl-7 pr-3 text-[17px] font-extrabold text-white shadow-lg transition hover:brightness-110 md:ml-auto md:flex xl:ml-0 2xl:text-xl">
             Get a Quote

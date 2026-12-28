@@ -2,30 +2,32 @@
 
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
-import { Gauge, TrendingUp, Wrench, ShieldCheck } from "lucide-react";
+import { Gauge, TrendingUp, Wrench, Droplets, } from "lucide-react";
+
 
 const BENEFITS = [
   {
-    title: "Enhanced Operating Efficiency",
+    title: "Air for Busy Shifts",
     icon: Gauge,
-    text: "VAYU (ELGi) Screw Air Compressors are engineered for efficient operation and stable air delivery, helping manufacturers optimize compressed air performance while managing energy and operating costs.",
+    text: "When several stations start together, air demand rises. Sizing the compressor for that overlap helps keep tools running at their required pressure.",
   },
   {
-    title: "Improved Production Productivity",
+    title: "Fewer Pressure Dips",
     icon: TrendingUp,
-    text: "A dependable and consistent compressed air supply helps keep production processes running smoothly, reducing interruptions and allowing businesses to maintain productivity across demanding industrial applications.",
+    text: "A correctly sized air receiver provides extra air during brief peaks, such as when several pneumatic clamps close at once.",
   },
   {
-    title: "Lower Maintenance Requirements",
+    title: "Less Water in Air Lines",
+    icon: Droplets,
+    text: "A refrigerated dryer removes moisture before it reaches the shop floor. This helps reduce water build-up in pipes and pneumatic tools.",
+  },
+  {
+    title: "Easier Service Planning",
     icon: Wrench,
-    text: "Designed for practical ownership, VAYU (ELGi) Air Compressors feature robust construction and straightforward maintenance requirements, helping reduce maintenance effort, service costs, and unnecessary downtime.",
-  },
-  {
-    title: "Long-Lasting Performance",
-    icon: ShieldCheck,
-    text: "Built for real-world manufacturing conditions, VAYU (ELGi) compressors combine rugged construction with dependable engineering to provide consistent performance and lasting value throughout their working life.",
+    text: "Tracking operating hours helps you plan filter and oil changes around scheduled shutdowns and arrange spares before the service date.",
   },
 ];
+
 
 const TOTAL = BENEFITS.length;
 
@@ -55,11 +57,12 @@ export default function Benefits({
         <div className="mb-10 flex flex-col items-center text-center">
           <span className="mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.25em] text-[#F54A00]">
             <span className="h-px w-8 bg-[#F54A00]" />
-            VAYU (ELGi)
+             Our Benefits
             <span className="h-px w-8 bg-[#F54A00]" />
           </span>
           <h2 className="text-4xl font-extrabold tracking-[-0.045em] text-[#10243a] sm:text-6xl">
-            Our Benefits
+            How the System Supports Production
+
           </h2>
         </div>
 
