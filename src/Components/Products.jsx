@@ -9,7 +9,7 @@ const PRODUCTS = [
   {
     number: "01",
     eyebrow: "SL SERIES / FIXED SPEED",
-    name: ["VAYU SL Series Fixed-Speed", "Screw Air Compressors"],
+    name: [" Fixed-Speed", "Screw Air Compressors"],
     img: "fixed-speed",
     href: "/products/fixed-speed",
     description: "Reliable compressed air for consistent, demanding operations.",
@@ -19,7 +19,7 @@ const PRODUCTS = [
   {
     number: "02",
     eyebrow: "SL SERIES / VFD TECHNOLOGY",
-    name: ["VAYU SL Series Variable-Speed", "Screw Air Compressors (VFD)"],
+    name: [" Variable-Speed", "Screw Air Compressors (VFD)"],
     img: "variable-speed",
     href: "/products/variable-speed",
     description: "Intelligent output that adapts to your air demand.",
@@ -92,7 +92,16 @@ function ProductCard({ product, index }) {
           </h3>
        
         </div>
-         <a href="" className="text-[17px] font-semibold">View More</a>
+        <a
+  href={href}
+  className="mt-auto inline-flex w-fit items-center gap-2 rounded-full bg-[#F54A00] px-6 py-3 text-sm font-semibold text-white shadow-md shadow-orange-500/20 transition-all duration-300 hover:-translate-y-1 hover:bg-[#d93f00] hover:shadow-lg hover:shadow-orange-500/30"
+>
+  View More
+  <ArrowUpRight
+    size={17}
+    className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+  />
+</a>
        
        
       </div>

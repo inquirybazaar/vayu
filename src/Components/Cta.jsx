@@ -84,7 +84,7 @@ export default function Cta({
           >
             <a
               href={servicesHref}
-              className={`${buttonBase} bg-[#F54A00] text-white shadow-[0_12px_30px_rgba(70,174,220,0.18)] hover:-translate-y-1 hover:bg-[#a0e0ff]`}
+              className={`${buttonBase} bg-[#F54A00] text-white shadow-[0_12px_30px_rgba(70,174,220,0.18)] hover:-translate-y-1 hover:bg-white`}
             >
               Request a Quote
               <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

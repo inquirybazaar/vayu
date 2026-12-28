@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 
 // Put these five images in /public/vayu
 const IMG = "/vayu";
@@ -324,12 +325,12 @@ function AirSizing() {
 }
 
 const SPEEDS = [
-  { title: "Fixed-speed compressors", img: "/Industrial Orange and Black Air Compressor (1).png", pos: "50% 78%", alt: "Tank-mounted VAYU SL 7 with dryer", href: "/products/fixed-speed", link: "See SL models and flow",
+  { title: "Fixed-speed compressors", img: "/machine%20(4).webp", pos: "50% 78%", alt: "Tank-mounted VAYU SL 7 with dryer", href: "/products/fixed-speed", link: "See SL models and flow",
     text: "For plants that draw about the same air all day. The motor runs at one speed, so there is less to set up and less to maintain.",
     chart: (
       <svg viewBox="0 0 600 90" preserveAspectRatio="none" role="img" aria-label="Steady air demand with the motor held at one speed" style={{ display: "block", width: "100%", height: 84 }}><g className="run" fill="none" strokeLinecap="round"><path vectorEffect="non-scaling-stroke" stroke="#0E3F69" strokeWidth="2.5" strokeDasharray="7 6" d="M0 56 c38 0 38 -9 75 -9 c38 0 38 9 75 9 c38 0 38 -6 75 -6 c38 0 38 6 75 6 c38 0 38 -9 75 -9 c38 0 38 9 75 9 c38 0 38 -6 75 -6 c38 0 38 6 75 6 c38 0 38 -9 75 -9 c38 0 38 9 75 9 c38 0 38 -6 75 -6 c38 0 38 6 75 6"></path></g><path vectorEffect="non-scaling-stroke" fill="none" stroke="#FF6A13" strokeWidth="5" d="M0 30 H600"></path></svg>
     ) },
-  { title: "Variable-speed compressors", img: "/Industrial Orange VAYU Compressor Cabinet (1).png", pos: "50% 82%", alt: "Base-mounted VAYU SL 22", href: "/products/variable-speed", link: "See SL-V models and flow",
+  { title: "Variable-speed compressors", img: "/Industrial Orange VAYU.png", pos: "50% 82%", alt: "Base-mounted VAYU SL 22", href: "/products/variable-speed", link: "See SL-V models and flow",
     text: "For plants where demand moves between shifts or batches. The drive slows the motor at part load, so you use less power when you use less air.",
     chart: (
       <svg viewBox="0 0 600 90" preserveAspectRatio="none" role="img" aria-label="Changing air demand with the motor speed following it" style={{ display: "block", width: "100%", height: 84 }}><g className="run" fill="none" strokeLinecap="round"><path vectorEffect="non-scaling-stroke" stroke="#FF6A13" strokeWidth="5" d="M-288 50 c40 0 40 -38 80 -38 c40 0 40 18 80 18 c40 0 40 30 80 30 c30 0 30 -10 60 -10 c40 0 40 -38 80 -38 c40 0 40 18 80 18 c40 0 40 30 80 30 c30 0 30 -10 60 -10 c40 0 40 -38 80 -38 c40 0 40 18 80 18 c40 0 40 30 80 30 c30 0 30 -10 60 -10 c40 0 40 -38 80 -38 c40 0 40 18 80 18 c40 0 40 30 80 30 c30 0 30 -10 60 -10"></path><path vectorEffect="non-scaling-stroke" stroke="#0E3F69" strokeWidth="2.5" strokeDasharray="7 6" d="M0 66 c40 0 40 -38 80 -38 c40 0 40 18 80 18 c40 0 40 30 80 30 c30 0 30 -10 60 -10 c40 0 40 -38 80 -38 c40 0 40 18 80 18 c40 0 40 30 80 30 c30 0 30 -10 60 -10 c40 0 40 -38 80 -38 c40 0 40 18 80 18 c40 0 40 30 80 30 c30 0 30 -10 60 -10"></path></g></svg>
@@ -341,22 +342,157 @@ const SPEEDS = [
 function ProductRange() {
   const line = useScene(lineScene);
   return (
-    <section id="range" style={{ background: "#fff" }}>
+    <section id="range" style={{ background: "white" }}>
       <div className="sec" style={{ padding: "50px 24px", gap: 44 }}>
         <h2 className="h2 open" style={{ maxWidth: "15em" }}>Everything from the air end to the last filter</h2>
 
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(480px,100%),1fr))", gap: "40px 32px" }}>
-          {SPEEDS.map((s) => (
-            <article key={s.title} style={col(18)}>
-              <img className="" src={`${s.img}`} alt={s.alt} style={{ display: "block", width: "420px",  objectFit: "cover", objectPosition: s.pos, borderRadius: 6 }} />
-              <div style={card}>{s.chart}<Legend /></div>
-              <h3 className="h3">{s.title}</h3>
-              <p style={{ maxWidth: "34em" }}>{s.text}</p>
-              <p style={{ fontWeight: 700 }}>5–45 kW, 7–12.5 bar, base or tank mounted</p>
-              <a href={s.href} style={{ fontWeight: 700, padding: "10px 0", alignSelf: "start" }}>{s.link}</a>
-            </article>
-          ))}
+  
+<div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(480px,100%),1fr))", gap: "40px 32px" }}>
+  {SPEEDS.map((s, index) => (
+    <motion.article
+      key={s.title}
+      initial={{ opacity: 0, y: 30 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.2 }}
+      transition={{ duration: 0.7, delay: index * 0.12 }}
+      style={col(18)}
+    >
+      {/* IMAGE DESIGN */}
+      <motion.figure
+        whileHover={{ y: -5 }}
+        transition={{ duration: 0.35 }}
+        style={{
+          position: "relative",
+          minWidth: 0,
+          overflow: "hidden",
+          borderRadius: "24px",
+          border: "1px solid #d8edf8",
+          background: "linear-gradient(145deg, #e5f3fc, #f8fcff)",
+          padding: "24px",
+          boxShadow: "0 28px 70px rgba(28,91,130,0.12)",
+          margin: 0,
+        }}
+      >
+        {/* Top gradient line */}
+        <div style={{
+          position: "absolute",
+          top: 0,
+          left: 32,
+          right: 32,
+          height: 4,
+          borderRadius: "0 0 20px 20px",
+          background: "linear-gradient(90deg,#8bd7f7,#F54A00,#b9e7fa)",
+        }} />
+
+        {/* Decorative circles */}
+        <div style={{
+          position: "absolute",
+          right: 28,
+          top: 28,
+          width: 100,
+          height: 100,
+          borderRadius: "50%",
+          border: "1px solid #d8edf8",
+        }} />
+
+        <div style={{
+          position: "absolute",
+          right: 48,
+          top: 48,
+          width: 60,
+          height: 60,
+          borderRadius: "50%",
+          border: "1px solid #e7f3f9",
+        }} />
+
+        {/* Product image */}
+        <div style={{
+          position: "relative",
+          display: "flex",
+          minHeight: 320,
+          alignItems: "center",
+          justifyContent: "center",
+          overflow: "hidden",
+        }}>
+          <div style={{
+            position: "absolute",
+            bottom: 20,
+            left: "12%",
+            right: "12%",
+            height: 32,
+            borderRadius: "50%",
+            background: "rgba(23,58,85,0.13)",
+            filter: "blur(14px)",
+          }} />
+
+          <img
+            src={s.img}
+            alt={s.alt}
+            style={{
+              position: "relative",
+              zIndex: 10,
+              display: "block",
+              width: "100%",
+              height: 300,
+              objectFit: "contain",
+              objectPosition: s.pos,
+              filter: "drop-shadow(0 20px 18px rgba(16,39,57,0.20))",
+              transition: "transform 0.6s ease",
+            }}
+          />
         </div>
+
+        {/* Caption */}
+        <figcaption style={{
+          position: "relative",
+          zIndex: 10,
+          display: "flex",
+          width: "fit-content",
+          alignItems: "center",
+          gap: 10,
+          margin: "0 auto",
+          padding: "8px 20px",
+          borderRadius: 50,
+          border: "1px solid #d9edf8",
+          background: "#f4faff",
+          color: "#244b66",
+          fontSize: 13,
+          fontWeight: 700,
+          letterSpacing: "0.12em",
+        }}>
+          <span style={{
+            width: 8,
+            height: 8,
+            borderRadius: "50%",
+            background: "#F54A00",
+          }} />
+          {index === 0 ? "FIXED SPEED" : "VARIABLE SPEED"}
+        </figcaption>
+      </motion.figure>
+
+      {/* CHART */}
+      <div style={card}>
+        {s.chart}
+        <Legend />
+      </div>
+
+      <h3 className="h3">{s.title}</h3>
+      <p style={{ maxWidth: "34em" }}>{s.text}</p>
+      <p style={{ fontWeight: 700 }}>
+        5–45 kW, 7–12.5 bar, base or tank mounted
+      </p>
+
+      <a
+        href={s.href}
+        className="btn"
+        style={{ alignSelf: "start" }}
+      >
+        {s.link} ↗
+      </a>
+    </motion.article>
+  ))}
+</div>
+
 
         {/* <div style={{ paddingTop: 24, ...col(10) }}>
           <h3 className="h3" style={{ marginBottom: 6 }}>Follow the air after the compressor</h3>

@@ -184,7 +184,7 @@ export default function Footer() {
         <div className="flex  items-center justify-center gap-5 py-5 sm:gap-3">
           <ArrowUpRight
             aria-hidden="true"
-            className="h-16 w-16 shrink-0 text-[#75caff] sm:h-24 sm:w-24"
+            className="h-16 w-16 shrink-0 text-[#F54A00] sm:h-24 sm:w-24"
             strokeWidth={4.5}
           />
           <Link
@@ -195,7 +195,7 @@ export default function Footer() {
           </Link>
           <ArrowUpRight
             aria-hidden="true"
-            className="h-16 w-16 shrink-0 -scale-x-100 text-[#75caff] sm:h-24 sm:w-24"
+            className="h-16 w-16 shrink-0 -scale-x-100 text-[#F54A00] sm:h-24 sm:w-24"
             strokeWidth={4.5}
           />
         </div>

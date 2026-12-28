@@ -98,6 +98,7 @@ export default function Popup({ delay = 15000, open = false, onClose }) {
             <p className="text-slate-600">Tell us what you need and send it to our sales team.</p>
             <input name="name" required autoComplete="name" placeholder="Name" aria-label="Name" className={field} />
             <input name="phone" type="tel" required autoComplete="tel" placeholder="Phone number" aria-label="Phone number" className={field} />
+             <input name="email" required autoComplete="email" placeholder="Email Id" aria-label="email" className={field} />
             <textarea name="message" rows={3} placeholder="Your air requirement" aria-label="Your air requirement" className={field} />
             <button type="submit" className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-600 px-7 py-3 font-semibold text-white hover:bg-orange-700">
               Email your enquiry <Send size={18} aria-hidden />
