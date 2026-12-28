@@ -65,27 +65,15 @@ export default function About({
                 variants={item}
                 className="mt-7 max-w-xl space-y-5 text-[15px] leading-7 text-[#000000] sm:text-base sm:leading-8"
               >
-                <p>
-                  Eutair Equipments LLP supplies{" "}
-                  <b className="font-bold text-[#183e56]">VAYU screw air compressors</b>,
-                  refrigerated air dryers, line filters and air receivers to
-                  factories and workshops across India.
-                </p>
+                
 
                 <p>
-                  To size your system, we start with the machines that run
-                  together during your busiest shift. We check the airflow and
-                  pressure each one needs, then plan the equipment and piping
-                  from the compressor room to your production line.
+                Eutair Equipments LLP supplies VAYU screw air compressors, refrigerated air dryers, line filters and air receivers to factories and workshops across India.
+To size your system, we start with the machines that run together during your busiest shift. We check the airflow and pressure each one needs, then plan the equipment and piping from the compressor room to your production line. Our New Delhi team also handles installation, commissioning and maintenance.
+
                 </p>
 
-                <p>
-                  Our New Delhi team also handles{" "}
-                  <b className="font-bold text-[#183e56]">
-                    installation, commissioning and maintenance
-                  </b>{" "}
-                  to support reliable compressed air performance.
-                </p>
+             
               </motion.div>
             </motion.div>
 

@@ -122,13 +122,14 @@ export default function ProductsRange() {
                 <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#F54A00]">Engineered for performance</p>
               </div>
               <h2 className="max-w-4xl text-[50px] font-black leading-[0.94] tracking-[-0.075em] text-[#092c50]">
-                Compressed air.
-                <span className="mt-2 block text-[#F54A00]">Perfected.</span>
+               Industrial Compressed 
+
+                <span className="mt-2 block text-[#F54A00]">Air Systems</span>
               </h2>
             </div>
             <div className="max-w-sm border-l-2 border-[#79c7f2] pl-5 lg:mb-2">
               <p className="text-sm leading-7 text-[#5e7689] sm:text-base">
-                Explore the VAYU range of dependable air solutions, designed to keep your operations moving with confidence.
+Start with how your plant uses air. Compare the two compressor types, then choose a dryer, receiver and filters to suit your production line.
               </p>
             </div>
           </motion.div>

@@ -1,0 +1,110 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+import { motion, MotionConfig } from "framer-motion";
+import { X, Send } from "lucide-react";
+
+const EMAIL = "sales@eutair.com";
+const HERO_IMG = "/machine%20(4).webp";
+
+const field = "w-full rounded-2xl border border-sky-200 bg-white px-4 py-3 text-base text-slate-800 focus:outline-none focus:ring-4 focus:ring-orange-300";
+
+export default function Popup({ delay = 15000, open = false, onClose }) {
+  const ref = useRef(null);
+
+  useEffect(() => {
+    const dialog = ref.current;
+    const timer = setTimeout(() => {
+      if (!dialog.open) {
+        dialog.showModal();
+        document.body.style.overflow = "hidden";
+      }
+    }, delay);
+    return () => {
+      clearTimeout(timer);
+      document.body.style.overflow = "";
+    };
+  }, [delay]);
+
+  useEffect(() => {
+    const dialog = ref.current;
+    if (open && dialog && !dialog.open) {
+      dialog.showModal();
+      document.body.style.overflow = "hidden";
+    }
+  }, [open]);
+
+  const close = () => ref.current.close();
+
+  const send = (e) => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(e.currentTarget));
+    const body = encodeURIComponent(`Name: ${d.name}\nPhone: ${d.phone}\n\n${d.message}`);
+    window.location.href = `mailto:${EMAIL}?subject=Compressor%20enquiry&body=${body}`;
+    close();
+  };
+
+  return (
+    <MotionConfig reducedMotion="user">
+      <dialog
+        ref={ref}
+        aria-labelledby="popup-title"
+        onClose={() => {
+          document.body.style.overflow = "";
+          onClose?.();
+        }}
+        onClick={(e) => e.target === ref.current && close()}
+        className="m-auto max-h-[92dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto rounded-3xl bg-white p-0 shadow-2xl backdrop:bg-sky-950/70 backdrop:backdrop-blur-sm"
+      >
+        <div className="relative grid md:grid-cols-2">
+          <button type="button" onClick={close} aria-label="Close popup" className="absolute right-3 top-3 z-20 rounded-full bg-white p-2 text-sky-950 shadow hover:bg-orange-600 hover:text-white">
+            <X size={20} aria-hidden />
+          </button>
+
+          {/* Left: machine on a moving air backdrop */}
+          <div className="relative isolate flex min-h-52 flex-col justify-end overflow-hidden bg-gradient-to-b from-sky-200 to-sky-50 p-5 md:min-h-[30rem]">
+            <span aria-hidden className="absolute inset-x-0 top-3 -z-10 text-center text-7xl font-black text-white/80 md:top-8 md:text-8xl">VAYU</span>
+
+            {/* Air streams */}
+            {[30, 48, 66].map((top, i) => (
+              <motion.span
+                key={top}
+                aria-hidden
+                style={{ top: `${top}%` }}
+                className="absolute left-0 -z-10 h-1.5 w-1/2 rounded-full bg-gradient-to-r from-transparent via-white to-transparent"
+                initial={{ x: "-100%" }}
+                animate={{ x: "220%" }}
+                transition={{ duration: 2.8, delay: i * 0.6, repeat: Infinity, ease: "linear" }}
+              />
+            ))}
+
+            <motion.img
+              src={HERO_IMG}
+              alt="VAYU SL Series screw air compressor"
+              className="mx-auto h-36 w-full object-contain mix-blend-multiply md:h-72"
+              animate={{ y: [0, -8, 0] }}
+              transition={{ duration: 4, repeat: Infinity }}
+            />
+
+            <div className="mt-4 hidden grid-cols-2 gap-3 md:grid">
+              <p className="rounded-2xl bg-sky-800 p-3 text-white"><span className="block text-2xl font-black text-orange-300">5–45</span>kW range</p>
+              <p className="rounded-2xl bg-orange-600 p-3 text-white"><span className="block text-2xl font-black">7–12.5</span>bar pressure</p>
+            </div>
+          </div>
+
+          {/* Right: form */}
+          <form onSubmit={send} className="flex flex-col justify-center gap-3 p-5 sm:p-8">
+            <h2 id="popup-title" className="pr-10 text-2xl font-bold text-sky-950 md:text-3xl">Get a compressor price</h2>
+            <p className="text-slate-600">Tell us what you need and send it to our sales team.</p>
+            <input name="name" required autoComplete="name" placeholder="Name" aria-label="Name" className={field} />
+            <input name="phone" type="tel" required autoComplete="tel" placeholder="Phone number" aria-label="Phone number" className={field} />
+            <textarea name="message" rows={3} placeholder="Your air requirement" aria-label="Your air requirement" className={field} />
+            <button type="submit" className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-600 px-7 py-3 font-semibold text-white hover:bg-orange-700">
+              Email your enquiry <Send size={18} aria-hidden />
+            </button>
+          </form>
+        </div>
+      </dialog>
+    </MotionConfig>
+  );
+}

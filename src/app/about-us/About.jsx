@@ -140,12 +140,7 @@ export default function AboutUs() {
               India, specializing in compressed air systems and turnkey engineering solutions.
             </motion.p>
             <motion.div variants={rise}>
-              <a
-                href="/contact"
-                className="mt-8 inline-block rounded-full bg-orange-600 px-8 py-4 font-semibold text-white shadow-lg shadow-orange-600/30 transition hover:-translate-y-1 hover:bg-orange-700 focus-visible:outline focus-visible:outline-4 focus-visible:outline-orange-300"
-              >
-                Talk to our engineers
-              </a>
+            
             </motion.div>
           </motion.div>
 

@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { Building2, MapPin, Phone, Mail, ChevronDown, ArrowRight, Menu, X } from "lucide-react";
+import Popup from "./Popup";
 
 const NAV = [
   { label: "About Us", href: "/about-us" },
@@ -46,6 +47,7 @@ export default function Navbaar() {
   const [active, setActive] = useState("About Us");
   const [open, setOpen] = useState(false);
   const [sub, setSub] = useState(null);
+  const [quoteOpen, setQuoteOpen] = useState(false);
   const select = (label) => { setActive(label); setOpen(false); };
 
   return (
@@ -103,10 +105,10 @@ export default function Navbaar() {
             ))}
           </ul>
 
-          <a href="/contact-us" className="relative hidden shrink-0 items-center gap-5 rounded-full bg-gradient-to-r from-[#0a62f0] to-[#0757c4] py-2 pl-7 pr-3 text-[17px] font-extrabold text-white shadow-lg transition hover:brightness-110 md:ml-auto md:flex xl:ml-0 2xl:text-xl">
+          <button type="button" onClick={() => setQuoteOpen(true)} className="relative hidden shrink-0 items-center gap-5 rounded-full bg-[#F54A00] py-2 pl-7 pr-3 text-[17px] font-extrabold text-white shadow-lg transition hover:brightness-110 md:ml-auto md:flex xl:ml-0 2xl:text-xl">
             Get a Quote
             <span className="grid h-9 w-9 place-items-center rounded-full bg-white text-[#0a57c9]"><ArrowRight strokeWidth={3} className="h-5 w-5" /></span>
-          </a>
+          </button>
 
           <button type="button" onClick={() => setOpen(!open)} aria-label="Toggle menu" aria-expanded={open}
             className="rounded-lg p-2 xl:hidden">
@@ -134,14 +136,15 @@ export default function Navbaar() {
                 ))}
               </div>
             ))}
-            <a href="/contact-us" className="mt-4 flex items-center justify-center gap-3 rounded-full bg-[#0a62f0] py-3 font-extrabold text-white md:hidden">
+            <button type="button" onClick={() => { setOpen(false); setQuoteOpen(true); }} className="mt-4 flex w-full items-center justify-center gap-3 rounded-full bg-[#0a62f0] py-3 font-extrabold text-white md:hidden">
               Get a Quote <ArrowRight className="h-5 w-5" />
-            </a>
+            </button>
             <div className="mt-4 flex justify-center gap-4 md:hidden"><Socials /></div>
             <p className="mt-4 text-center text-xs">GSTIN: 07AAGFE0760MZZB<br />Paschim Vihar, New Delhi-110063</p>
           </div>
         )}
       </div>
+      <Popup open={quoteOpen} onClose={() => setQuoteOpen(false)} />
     </header>
   );
 }
