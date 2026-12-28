@@ -95,8 +95,8 @@ export default function Footer() {
           <div className="flex flex-wrap items-center justify-between gap-6 py-8 lg:pl-8">
             <div className="flex items-center gap-3">
            
-              <div className="bg-white rounded-2xl p-3">
-               <img src="/logo (14).png" alt="" className="w-[240px]" />
+              <div className=" rounded-2xl p-0">
+               <img src="/Vayu logo [ Colored ].png" alt="" className="w-[230px]" />
               
               </div>
             </div>

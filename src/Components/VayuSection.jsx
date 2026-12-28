@@ -348,7 +348,7 @@ function ProductRange() {
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(480px,100%),1fr))", gap: "40px 32px" }}>
           {SPEEDS.map((s) => (
             <article key={s.title} style={col(18)}>
-              <img className="" src={`${s.img}`} alt={s.alt} style={{ display: "block", width: "100%",  objectFit: "cover", objectPosition: s.pos, borderRadius: 6 }} />
+              <img className="" src={`${s.img}`} alt={s.alt} style={{ display: "block", width: "420px",  objectFit: "cover", objectPosition: s.pos, borderRadius: 6 }} />
               <div style={card}>{s.chart}<Legend /></div>
               <h3 className="h3">{s.title}</h3>
               <p style={{ maxWidth: "34em" }}>{s.text}</p>

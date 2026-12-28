@@ -90,8 +90,9 @@ function ProductCard({ product, index }) {
           <h3 className="text-[15px] font-semibold leading-[1.12] tracking-[-0.04em] text-[#0b2f55] sm:text-[20px]">
             {name.map((line) => <span key={line} className="block">{line}</span>)}
           </h3>
-          
+       
         </div>
+         <a href="" className="text-[17px] font-semibold">View More</a>
        
        
       </div>

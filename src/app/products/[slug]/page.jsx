@@ -154,12 +154,22 @@ export default function ProductDetail4() {
     <MotionConfig reducedMotion="user">
       <main className="overflow-x-clip bg-gray-100 pb-20 text-slate-600 md:pb-0">
         {/* 1. Hero */}
-        <Slide {...slide(0)}>
-          <section className="relative bg-gradient-to-b from-sky-100 to-gray-100 px-4 py-10 text-center sm:px-6 md:py-14">
+            <Slide {...slide(0)}>
+          <section className="  relative bg-gradient-to-b from-sky-100 to-gray-100 px-4 py-10 text-center sm:px-6 md:py-14 ">
             <span aria-hidden className="absolute inset-x-0 top-24 text-[24vw] font-black leading-none text-sky-200/70">VAYU</span>
             <h1 className={`relative mx-auto max-w-3xl ${title} md:!text-5xl`}>Fixed-speed screw air compressors</h1>
             <p className="relative mx-auto mt-4 max-w-xl">5 to 45 kW models for factories and workshops with steady air demand.</p>
-            <motion.img initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} src={HERO_IMG} alt="VAYU SL Series screw air compressor" className="relative mx-auto my-6 h-56 w-full max-w-lg object-contain mix-blend-multiply sm:h-72 md:h-96" />
+            <div className="relative mx-auto my-6 grid max-w-6xl grid-cols-2 items-center gap-3 md:grid-cols-[1fr_minmax(0,32rem)_1fr] md:gap-6">
+              <motion.img initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} src={HERO_IMG} alt="VAYU SL Series screw air compressor" className="relative col-span-2 mx-auto h-56 w-full max-w-lg object-contain mix-blend-multiply sm:h-72 md:order-2 md:col-span-1 md:h-96" />
+              <div className="relative top-30 -left-5 rounded-2xl bg-white px-16 py-13 shadow-lg shadow-black-900/5 md:order-1  md:self-center">
+                <h2 className="text-sm font-bold text-sky-950 sm:text-base">5–45 kW power range</h2>
+                <p className="mt-2 text-sm">Nine SL models to match small workshops and larger factory lines.</p>
+              </div>
+              <div className="relative  top-30 -right-5 rounded-2xl bg-white px-16 py-13 shadow-lg shadow-black-900/5 md:order-3 self-stretch md:self-center">
+                <h2 className="text-sm font-bold text-sky-950 sm:text-base">7–12.5 bar pressure range</h2>
+                <p className="mt-2 text-sm">Choose 7, 8, 9.5 or 12.5 bar(g). SL 5 goes up to 9.5 bar(g).</p>
+              </div>
+            </div>
             <div className="relative flex flex-col justify-center gap-3 sm:flex-row">
               <a href="#enquiry" className={button}>Get a price <ArrowRight size={18} aria-hidden /></a>
               <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className={wbutton}>WhatsApp now <MessageCircle size={18} aria-hidden /></a>
