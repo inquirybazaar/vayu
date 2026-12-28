@@ -41,7 +41,7 @@ const FAQS = [
 
 export default function FaqPipeline({
   image = "/machine (4).webp",
-  quoteHref = "/contact",
+  quoteHref = "/contact-us",
 }) {
   const [active, setActive] = useState(0);
   const { q, a } = FAQS[active];
@@ -55,15 +55,15 @@ export default function FaqPipeline({
 
         <div className="relative mx-auto max-w-[1200px]">
           <header className="text-center">
-            <span className="mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.24em] text-[#318bb7]">
-              <span className="h-px w-8 bg-[#69c3e8]" />
+            <span className="mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.24em] text-[#F54A00]">
+              <span className="h-px w-8 bg-[#F54A00]" />
               VAYU (ELGi)
-              <span className="h-px w-8 bg-[#69c3e8]" />
+              <span className="h-px w-8 bg-[#F54A00]" />
             </span>
             <h2 className="text-4xl font-extrabold tracking-[-0.045em] text-[#102b40] sm:text-6xl">
               Frequently Asked Questions
             </h2>
-            <p className="mt-4 text-sm text-[#617d90] sm:text-base">
+            <p className="mt-4 text-sm text-[#000000] sm:text-base">
               Follow the air line to learn about VAYU Screw Air Compressors.
             </p>
           </header>
@@ -124,7 +124,7 @@ export default function FaqPipeline({
                   className={`flex min-h-[62px] w-full items-center gap-3 rounded-2xl border p-4 text-left text-sm font-semibold transition ${
                     index === active
                       ? "border-[#5bb8e2] bg-[#174b68] text-white shadow-lg"
-                      : "border-white bg-white/80 text-[#294e65] hover:bg-white"
+                      : "border-white bg-white/80 text-[#F54A00] hover:bg-white"
                   }`}
                 >
                   <Icon className="h-5 w-5 shrink-0" />
@@ -161,7 +161,7 @@ export default function FaqPipeline({
               </AnimatePresence>
               <a
                 href={quoteHref}
-                className="group mt-7 inline-flex min-h-12 items-center gap-3 rounded-sm bg-[#62bce5] px-6 text-sm font-bold text-[#102b40] transition-all hover:-translate-y-0.5 hover:bg-[#8bd5f5]"
+                className="group mt-7 inline-flex min-h-12 items-center gap-3 rounded-sm bg-[#F54A00] px-6 text-sm font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#8bd5f5]"
               >
                 Get a quote
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

@@ -53,10 +53,10 @@ export default function Benefits({
 
       <div className="relative mx-auto max-w-[1300px]">
         <div className="mb-10 flex flex-col items-center text-center">
-          <span className="mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.25em] text-[#2685b8]">
-            <span className="h-px w-8 bg-[#55b9e9]" />
+          <span className="mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.25em] text-[#F54A00]">
+            <span className="h-px w-8 bg-[#F54A00]" />
             VAYU (ELGi)
-            <span className="h-px w-8 bg-[#55b9e9]" />
+            <span className="h-px w-8 bg-[#F54A00]" />
           </span>
           <h2 className="text-4xl font-extrabold tracking-[-0.045em] text-[#10243a] sm:text-6xl">
             Our Benefits
@@ -72,7 +72,7 @@ export default function Benefits({
             transition={{ duration: 0.7, ease: "easeOut" }}
             className="relative min-w-0 overflow-hidden rounded-[2rem] border border-white bg-white/85 p-5 shadow-[0_28px_70px_rgba(28,91,130,0.12)] sm:p-9"
           >
-            <div className="absolute inset-x-8 top-0 h-1 rounded-b-full bg-gradient-to-r from-[#8bd7f7] via-[#3c9fd0] to-[#b9e7fa]" />
+            <div className="absolute inset-x-8 top-0 h-1 rounded-b-full bg-gradient-to-r from-[#8bd7f7] via-[#F54A00] to-[#b9e7fa]" />
             <div className="absolute right-7 top-7 h-24 w-24 rounded-full border border-[#d8edf8]" />
             <div className="absolute right-12 top-12 h-14 w-14 rounded-full border border-[#e7f3f9]" />
             <div className="relative flex min-h-[270px] items-center justify-center sm:min-h-[390px]">
@@ -84,7 +84,7 @@ export default function Benefits({
               />
             </div>
             <figcaption className="relative z-10 mx-auto flex w-fit items-center gap-3 rounded-full border border-[#d9edf8] bg-[#f4faff] px-5 py-2 text-sm font-bold tracking-[0.12em] text-[#244b66]">
-              <span className="h-2 w-2 rounded-full bg-[#49addd]" />
+              <span className="h-2 w-2 rounded-full bg-[#F54A00]" />
               SL 22
             </figcaption>
           </motion.figure>
@@ -108,7 +108,7 @@ export default function Benefits({
                   type="button"
                   onClick={() => go(-1)}
                   aria-label="Previous benefit"
-                  className="grid h-10 w-10 place-items-center rounded-full border border-[#c9e2f0] bg-white text-[#245d7e] transition hover:border-[#3b9dcc] hover:bg-[#e4f5fd]"
+                  className="grid h-10 w-10 place-items-center rounded-full border border-[#c9e2f0] bg-white text-[#F54A00] transition hover:border-[#3b9dcc] hover:bg-[#e4f5fd]"
                 >
                   <span aria-hidden="true" className="text-xl leading-none">‹</span>
                 </button>
@@ -116,7 +116,7 @@ export default function Benefits({
                   type="button"
                   onClick={() => go(1)}
                   aria-label="Next benefit"
-                  className="grid h-10 w-10 place-items-center rounded-full border border-[#c9e2f0] bg-white text-[#245d7e] transition hover:border-[#3b9dcc] hover:bg-[#e4f5fd]"
+                  className="grid h-10 w-10 place-items-center rounded-full border border-[#c9e2f0] bg-white text-[#F54A00] transition hover:border-[#3b9dcc] hover:bg-[#e4f5fd]"
                 >
                   <span aria-hidden="true" className="text-xl leading-none">›</span>
                 </button>

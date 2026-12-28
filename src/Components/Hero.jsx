@@ -7,7 +7,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 export default function VayuHero({
   video = "/f49b713f-8d00-4ec2-8f31-079e752f68ff.mp4",
   description = "Engineered for dependable performance, efficient operation and reliable compressed air across demanding industrial applications.",
-  title = "VAYU (ELGi) Screw Air Compressor",
+  title = "VAYU Screw Air Compressors",
   ctaText = "Explore Products",
   ctaHref = "/products",
 }) {

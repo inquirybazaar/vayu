@@ -58,8 +58,8 @@ export default function Testimonials() {
           className="relative"
         >
           <div className="mb-4 flex items-center gap-2">
-            <span className="h-[2px] w-8 bg-[#12A8EE]" />
-            <span className="text-sm font-semibold tracking-wide text-[#12A8EE]">
+            <span className="h-[2px] w-8 bg-[#F54A00]" />
+            <span className="text-sm font-semibold tracking-wide text-[#F54A00]">
               Testimonials
             </span>
           </div>
@@ -87,17 +87,7 @@ export default function Testimonials() {
             by responsive service and parts support.
           </p>
 
-          <a
-            href="#reviews"
-            className="group mt-9 inline-flex min-h-14 items-center gap-5 bg-[#12A8EE] px-7 text-sm font-bold tracking-wide text-white transition-colors duration-300 hover:bg-[#12A8EE]"
-          >
-            ALL REVIEWS
-            <ArrowUpRight
-              size={19}
-              strokeWidth={2.8}
-              className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
-            />
-          </a>
+       
 
           <div className="pointer-events-none absolute -bottom-32 right-0 hidden select-none text-[17rem] font-black leading-none text-white/[0.045] lg:block">
             <span className="block -rotate-12">➜</span>
@@ -165,7 +155,7 @@ export default function Testimonials() {
                 <div
                   className={`absolute right-5 top-7 flex h-11 w-11 items-center justify-center ${
                     index === 1
-                      ? "bg-[#12A8EE] text-white"
+                      ? "bg-[#F54A00] text-white"
                       : "text-[#12A8EE]/70"
                   }`}
                   aria-hidden="true"

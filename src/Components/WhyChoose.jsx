@@ -136,20 +136,20 @@ export default function WhyChooseSlider({ image = "/manufacturing.png" }) {
             transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
             className="min-w-0"
           >
-            <p className="flex items-center gap-3 text-xs font-extrabold uppercase tracking-[0.24em] text-[#1689c9] sm:text-sm">
-              <span className="h-px w-8 bg-[#1689c9]" />
+            <p className="flex items-center gap-3 text-xs font-extrabold uppercase tracking-[0.24em] text-[#F54A00] sm:text-sm">
+              <span className="h-px w-8 bg-[#F54A00]" />
               Our Value
-              <span className="h-px w-8 bg-[#1689c9]" />
+              <span className="h-px w-8 bg-[#F54A00]" />
             </p>
 
             <h2 
             className="mt-3 max-w-[14ch] text-[50px] font-black leading-[0.98] tracking-[-0.085em] text-[#102f4d]">
               Why Choose
-              <span className="block text-[#1689c9]">VAYU Screw</span>
+              <span className="block text-[#F54A00]">VAYU Screw</span>
               <span className="block">Air Compressors?</span>
             </h2>
 
-            <div className="mt-6 h-[3px] w-20 rounded-full bg-[#1689c9]" />
+            <div className="mt-6 h-[3px] w-20 rounded-full bg-[#F54A00]" />
 
             <div className="relative mt-4 overflow-hidden rounded-[1.8rem] border border-white/80 bg-gradient-to-br from-[#e0f1fb] via-[#f8fcff] to-[#d6eaf7] p-3 shadow-[0_20px_55px_rgba(13,68,105,0.1)] sm:p-3">
               <div className="absolute -right-10 -top-12 h-44 w-44 rounded-full border border-[#9bcce8]/50" />

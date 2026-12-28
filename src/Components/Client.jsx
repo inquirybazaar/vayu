@@ -34,11 +34,11 @@ export default function Clint({ clients = defaultClients }) {
 
         <div className="mb-9 px-5 text-center sm:mb-12">
           <div className="mb-3 flex items-center justify-center gap-3">
-            <span className="h-px w-8 bg-[#168bca] sm:w-12" />
-            <span className="text-[11px] font-extrabold uppercase tracking-[0.25em] text-[#168bca] sm:text-xs">
+            <span className="h-px w-8 bg-[#F54A00] sm:w-12" />
+            <span className="text-[11px] font-extrabold uppercase tracking-[0.25em] text-[#F54A00] sm:text-xs">
               Our Client
             </span>
-            <span className="h-px w-8 bg-[#168bca] sm:w-12" />
+            <span className="h-px w-8 bg-[#F54A00] sm:w-12" />
           </div>
           <h2
             id="client-heading"

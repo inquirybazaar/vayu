@@ -36,9 +36,9 @@ export default function Industries() {
           >
             <h2 className="shrink-0  text-4xl font-bold leading-[1.05] text-[#0b2149] sm:text-5xl lg:text-[56px]">
               Industries
-              <span className="block bg-gradient-to-r from-[#12A8EE] to-[#12A8EE] bg-clip-text text-transparent">We Serve</span>
+              <span className="block bg-gradient-to-r from-[#F54A00] to-[#F54A00] bg-clip-text text-transparent">We Serve</span>
             </h2>
-            <span className="hidden w-0.5 self-center bg-[#12A8EE] md:block md:h-20 lg:h-[5.2cqw]" />
+            <span className="hidden w-0.5 self-center bg-[#F54A00] md:block md:h-20 lg:h-[5.2cqw]" />
             <p className="max-w-2xl text-sm leading-7 text-[#34415c] lg:max-w-[57cqw] lg:text-[16px] lg:leading-[2.3cqw]">
               Our compressed air and filtration solutions are trusted across a wide range of industries, supporting efficient,
               reliable and hygienic operations.
@@ -87,7 +87,7 @@ export default function Industries() {
                         {num}
                       </span>
                       {on && (
-                        <span className="absolute right-5 top-5 grid h-14 w-14 place-items-center rounded-xl bg-gradient-to-br from-[#12A8EE] to-[#12A8EE] lg:right-[2.1cqw] lg:top-[2.6cqw] lg:h-[4.7cqw] lg:w-[4.7cqw]">
+                        <span className="absolute right-5 top-5 grid h-14 w-14 place-items-center rounded-xl bg-gradient-to-br from-[#F54A00] to-[#dd551b] lg:right-[2.1cqw] lg:top-[2.6cqw] lg:h-[4.7cqw] lg:w-[4.7cqw]">
                           <Icon className="h-1/2 w-1/2" />
                         </span>
                       )}

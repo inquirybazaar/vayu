@@ -119,11 +119,11 @@ export default function ProductsRange() {
             <div>
               <div className="mb-5 flex items-center gap-3">
                 <span className="h-px w-10 bg-gray-100" />
-                <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#2876a8]">Engineered for performance</p>
+                <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#F54A00]">Engineered for performance</p>
               </div>
               <h2 className="max-w-4xl text-[50px] font-black leading-[0.94] tracking-[-0.075em] text-[#092c50]">
                 Compressed air.
-                <span className="mt-2 block text-[#1689d2]">Perfected.</span>
+                <span className="mt-2 block text-[#F54A00]">Perfected.</span>
               </h2>
             </div>
             <div className="max-w-sm border-l-2 border-[#79c7f2] pl-5 lg:mb-2">

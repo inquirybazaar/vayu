@@ -68,7 +68,7 @@ export default function Cta({
               aria-hidden="true"
               animate={reduced ? undefined : { y: [0, -7, 0] }}
               transition={{ duration: 2.5, repeat: Infinity }}
-              className="mb-5 block h-1 w-14 rounded-full bg-[#80d2f5]"
+              className="mb-5 block h-1 w-14 rounded-full bg-[#F54A00]"
             />
             <h2 className="text-2xl font-semibold leading-[1.25] tracking-[-0.025em] text-white sm:text-[30px]">
               {title}
@@ -84,7 +84,7 @@ export default function Cta({
           >
             <a
               href={servicesHref}
-              className={`${buttonBase} bg-[#75caff] text-[#102b40] shadow-[0_12px_30px_rgba(70,174,220,0.18)] hover:-translate-y-1 hover:bg-[#a0e0ff]`}
+              className={`${buttonBase} bg-[#F54A00] text-white shadow-[0_12px_30px_rgba(70,174,220,0.18)] hover:-translate-y-1 hover:bg-[#a0e0ff]`}
             >
               Request a Quote
               <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
