@@ -165,7 +165,7 @@ export default function ProductDetail4() {
                 <h2 className="text-sm font-bold text-sky-950 sm:text-base">5–45 kW power range</h2>
                 <p className="mt-2 text-sm">Nine SL models to match small workshops and larger factory lines.</p>
               </div>
-              <div className="relative  top-30 -right-25 rounded-2xl bg-white px-16 py-13 shadow-lg shadow-black-900/5 md:order-3 self-stretch md:self-center">
+              <div className="relative  top-30 -right-25 rounded-2xl bg-white px-13 py-13 shadow-lg shadow-black-900/5 md:order-3 self-stretch md:self-center">
                 <h2 className="text-sm font-bold text-sky-950 sm:text-base">7–12.5 bar pressure range</h2>
                 <p className="mt-2 text-sm">Choose 7, 8, 9.5 or 12.5 bar(g). SL 5 goes up to 9.5 bar(g).</p>
               </div>
