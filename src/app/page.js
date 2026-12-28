@@ -9,6 +9,7 @@ import Faq from "@/Components/Faq";
 import Image from "next/image";
 import Clint from "@/Components/Client";
 import Testimonials from "@/Components/Testimonials";
+import VayuSections from "@/Components/VayuSection";
 
 
 export default function Home() {
@@ -20,6 +21,7 @@ export default function Home() {
   <About/>
   <Clint/>
   <ProductsRange/>
+  <VayuSections/>
   <Cta/>
     <WhyChoose/>
   <Industries/>

@@ -105,28 +105,82 @@ export default function ProductDetail4() {
 
      
 
-        {/* 6. FAQ and enquiry side by side */}
-        <section id="enquiry" className="mx-auto grid max-w-7xl gap-10 px-6 py-12 lg:grid-cols-2">
-          <div>
-            <h2 className={title}>Common questions</h2>
-            {faqs.map(([q, a]) => (
-              <details key={q} className="group border-b border-sky-200 py-5">
-                <summary className="flex cursor-pointer list-none justify-between gap-4 font-bold text-sky-950">{q}<Plus className="shrink-0 text-orange-600 transition group-open:rotate-45" aria-hidden /></summary>
-                <p className="mt-3">{a}</p>
-              </details>
-            ))}
-            <a href="tel:+919717159766" className="mt-6 inline-flex items-center gap-2 text-xl font-bold text-sky-950"><Phone className="text-orange-600" aria-hidden /> +91 9717159766</a>
-          </div>
-          <form onSubmit={send} className="space-y-4 rounded-[2rem] bg-sky-800 p-8">
-            <h2 className="text-2xl font-bold text-white">Ask for a quote</h2>
-            <input name="name" required placeholder="Name" aria-label="Name" className={field} />
-           
-            <input name="email" type="email" required placeholder="Email Id" aria-label="Phone" className={field} />
-            <textarea name="message" rows={4} placeholder="Your air requirement" aria-label="Your air requirement" className={field} />
-            <button type="submit" className={`${button} w-full`}>Email your enquiry</button>
-          </form>
-        </section>
-      </main>
+   
+  </main>
+
+       {/* 6. FAQ and enquiry side by side */}
+     <section
+  id="enquiry"
+  className="relative isolate mx-auto grid max-w-7xl gap-10 overflow-hidden rounded-3xl px-6 py-12 lg:grid-cols-2"
+>
+
+  {/* Background Image */}
+  <div
+    className="absolute inset-0 -z-20 bg-cover bg-center"
+    style={{
+      backgroundImage: "url('/manufacturing.jpg')",
+    }}
+  />
+
+  {/* White Overlay */}
+  <div className="absolute inset-0 -z-10 bg-white/90" />
+
+  
+
+  {/* FAQ */}
+  <div className="relative z-10">
+    <h2 className={title}>Common questions</h2>
+
+    {faqs.map(([q, a]) => (
+      <details key={q} className="group border-b border-sky-200 py-5">
+        <summary className="flex cursor-pointer list-none justify-between gap-4 font-bold text-sky-950">
+          {q}
+          <Plus className="shrink-0 text-orange-600 transition group-open:rotate-45" aria-hidden />
+        </summary>
+        <p className="mt-3">{a}</p>
+      </details>
+    ))}
+
+    <a
+      href="tel:+919717159766"
+      className="mt-6 inline-flex items-center gap-2 text-xl font-bold text-sky-950"
+    >
+      <Phone className="text-orange-600" aria-hidden />
+      +91 9717159766
+    </a>
+  </div>
+
+  {/* Enquiry Form */}
+  <form
+    onSubmit={send}
+    className="relative z-10 space-y-4 rounded-[2rem] bg-sky-800 p-8"
+  >
+    <h2 className="text-2xl font-bold text-white">Ask for a quote</h2>
+
+    <input name="name" required placeholder="Name" aria-label="Name" className={field} />
+
+    <input
+      name="email"
+      type="email"
+      required
+      placeholder="Email Id"
+      aria-label="Email Id"
+      className={field}
+    />
+
+    <textarea
+      name="message"
+      rows={4}
+      placeholder="Your air requirement"
+      aria-label="Your air requirement"
+      className={field}
+    />
+
+    <button type="submit" className={`${button} w-full`}>
+      Email your enquiry
+    </button>
+  </form>
+</section>
     </MotionConfig>
   );
 }
