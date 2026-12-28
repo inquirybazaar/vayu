@@ -87,7 +87,7 @@ export default function Navbaar() {
             {NAV.map((n) => (
               <li key={n.label} className="group relative flex h-full items-center">
                 <a href={n.href} onClick={() => select(n.label)}
-                  className="relative flex items-center gap-1.5 whitespace-nowrap py-3 text-[17px] font-extrabold hover:text-[#0b63e5] 2xl:text-xl">
+                  className="relative flex items-center gap-1 whitespace-nowrap py-2 text-[17px] font-semibold hover:text-[#0b63e5] 2xl:text-xl">
                   {n.label}
                   {n.items && <ChevronDown strokeWidth={3} className="h-4 w-4 transition group-hover:rotate-180" />}
                   {active === n.label && <span className="absolute inset-x-0 -bottom-1 h-1 rounded-full bg-[#0b63e5]" />}

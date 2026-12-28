@@ -3,6 +3,8 @@ import "lenis/dist/lenis.css";
 
 import { Urbanist, Work_Sans } from "next/font/google";
 import { ReactLenis } from "lenis/react";
+import Navbaar from "@/Components/Navbaar";
+import Footer from "@/Components/Footer";
 
 const urbanist = Urbanist({
   subsets: ["latin"],
@@ -28,9 +30,11 @@ export default function RootLayout({ children }) {
       className={`h-full antialiased`}
     >
       <body className={`${urbanist.variable} ${workSans.variable}`}>
+        <Navbaar/>
         <ReactLenis root options={{ autoRaf: true, anchors: true }}>
           {children}
         </ReactLenis>
+        <Footer/>
       </body>
     </html>
   );
