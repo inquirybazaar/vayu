@@ -23,7 +23,7 @@ const item = {
 };
 
 export default function About({
-  image = "/Industrial VAYU Compressors in Warehouse.png",
+  image = "/VAYU about.webp",
   href = "/about",
 }) {
   return (

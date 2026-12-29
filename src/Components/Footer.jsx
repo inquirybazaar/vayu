@@ -21,7 +21,7 @@ const quickLinks = [
 ];
 
 const galleryImages = [
-  "/manufacturing.png",
+  "/VAYU about.webp",
 
 
 ];

@@ -72,7 +72,7 @@ export default function ContactPage() {
         {/* Hero */}
         <section className="relative">
           <img
-            src="/manufacturing.png"
+            src="/VAYU about.webp"
             alt="Screw air compressors in a plant room"
             className="h-52 w-full object-cover md:absolute md:right-0 md:top-0 md:h-full md:w-1/2 md:[mask-image:linear-gradient(to_right,transparent,black_30%)]"
           />
