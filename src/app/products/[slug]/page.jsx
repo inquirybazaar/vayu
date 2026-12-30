@@ -247,10 +247,10 @@ export default function ProductDetail4({ params }) {
             <span aria-hidden className="absolute inset-x-0 top-24 text-[24vw] font-black leading-none text-sky-200/70">
               {hero.watermark}
             </span>
-            <h1 className={`relative mx-auto max-w-4xl ${title} md:!text-5xl`}>{hero.title}</h1>
-            <p className="relative mx-auto mt-4 max-w-4xl">{hero.text}</p>
-            <p className="relative mx-auto mt-3 max-w-4xl font-semibold text-sky-950">{hero.company}</p>
-            <div className="relative mx-auto my-6 grid max-w-6xl grid-cols-2 items-center gap-3 md:grid-cols-[1fr_minmax(0,32rem)_1fr] md:gap-6">
+            <h1 className={`relative mx-auto max-w-5xl ${title} md:!text-5xl`}>{hero.title}</h1>
+            <p className="relative mx-auto mt-4 max-w-5xl text-black">{hero.text}</p>
+         
+            <div className="relative mx-auto my-2 grid max-w-6xl grid-cols-2 items-center gap-3 md:grid-cols-[1fr_minmax(0,32rem)_1fr] md:gap-6">
               <motion.img
                 initial={{ opacity: 0, y: 40 }}
                 animate={{ opacity: 1, y: 0 }}

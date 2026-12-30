@@ -344,7 +344,110 @@ function ProductRange() {
   return (
     <section id="range" style={{ background: "white" }}>
       <div className="sec" style={{ padding: "50px 24px", gap: 44 }}>
-        <h2 className="h2 open" style={{ maxWidth: "15em" }}>Everything from the air end to the last filter</h2>
+     <div
+  style={{
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 24,
+    flexWrap: "wrap",
+    width: "100%",
+  }}
+>
+  <h2
+    className="h2 open"
+    style={{
+      maxWidth: "15em",
+      margin: 0,
+      flex: "1 1 350px",
+    }}
+  >
+    Everything from the air end to the last filter
+  </h2>
+
+  {/* Warranty Highlight */}
+  <motion.div
+    initial={{ opacity: 0, x: 25 }}
+    whileInView={{ opacity: 1, x: 0 }}
+    viewport={{ once: true }}
+    transition={{ duration: 0.7 }}
+    style={{
+      display: "flex",
+      alignItems: "center",
+      gap: 15,
+      padding: "14px 22px",
+      borderRadius: 16,
+      background: "linear-gradient(120deg, #fff5ef, #fff)",
+      border: "1px solid #ffd8c5",
+      boxShadow: "0 10px 30px rgba(245,74,0,0.08)",
+      flexShrink: 0,
+    }}
+  >
+    <div
+      style={{
+        width: 48,
+        height: 48,
+        borderRadius: 13,
+        display: "grid",
+        placeItems: "center",
+        background: "#F54A00",
+        color: "white",
+        fontSize: 23,
+        fontWeight: 800,
+      }}
+    >
+      3
+    </div>
+
+    <div>
+      <div
+        style={{
+          fontSize: 15,
+          fontWeight: 800,
+          color: "#173a55",
+          marginBottom: 3,
+        }}
+      >
+        3-Year Warranty
+      </div>
+
+      <div
+        style={{
+          fontSize: 12,
+          color: "#637789",
+          lineHeight: 1.5,
+        }}
+      >
+        On Motor & Airend
+      </div>
+    </div>
+
+    <div
+      style={{
+        width: 1,
+        height: 38,
+        background: "#f0d5c8",
+        margin: "0 3px",
+      }}
+    />
+
+    <div
+      style={{
+        fontSize: 11,
+        fontWeight: 700,
+        color: "#F54A00",
+        lineHeight: 1.5,
+        maxWidth: 105,
+      }}
+    >
+      EXTRA PEACE
+      <br />
+      OF MIND
+    </div>
+    
+  </motion.div>
+  
+</div>
 
   
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(480px,100%),1fr))", gap: "40px 32px" }}>

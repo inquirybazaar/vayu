@@ -28,8 +28,7 @@ export const products = {
       watermark: "VAYU",
       title: "VAYU Fixed-Speed Screw Air Compressors",
       text: "Get dependable compressed air for your workshop or manufacturing plant with VAYU fixed-speed screw air compressors. Designed for industrial applications that use air at a relatively constant rate, the SL Series offers nine models from 5 to 45 kW, with pressure options from 7 to 12.5 bar(g).",
-      company:
-        "EutAir Equipments LLP helps you select a compressor for new or existing production lines based on airflow, pressure and installation requirements.",
+     
       image: "/Industrial%20Orange%20VAYU.png",
       alt: "VAYU SL Series fixed-speed screw air compressor with orange and black housing",
       cards: [
@@ -269,8 +268,7 @@ export const products = {
       watermark: "VAYU",
       title: "VAYU Variable-Speed Screw Air Compressors (VFD)",
       text: "The VAYU SL-V Series uses a variable-frequency drive (VFD) to match motor speed to changing air demand. These variable-speed screw air compressors suit factories and workshops with fluctuating air consumption. Choose from nine models between 5 and 45 kW. Pressure options span 7 to 12.5 bar(g), depending on the model.",
-      company:
-        "At EutAir Equipments LLP, we help you evaluate air demand, operating pressure and production schedules before selecting a VFD screw air compressor.",
+      
       image: "/machine%20(4).webp",
       alt: "VAYU variable-speed screw air compressor mounted on a horizontal air receiver",
       cards: [
@@ -521,8 +519,7 @@ export const products = {
       watermark: "VAYU",
       title: "VAYU Refrigerated Air Dryers",
       text: "Keep excess moisture away from your compressed air lines with VAYU refrigerated air dryers. The DR Series serves industrial compressed air installations with listed inlet airflow capacities from 26 to 300 CFM and a pressure dew point specification of up to +3°C.",
-      company:
-        "EutAir Equipments LLP helps select a refrigerated compressed air dryer for new or existing plants based on compressor output, temperatures, pressure and required air quality.",
+     
       image: "/Dryers.png",
       alt: "VAYU DR Series refrigerated compressed air dryer in black industrial cabinet",
       cards: [
@@ -744,8 +741,7 @@ export const products = {
       watermark: "VAYU",
       title: "VAYU Vertical Air Receiver Tanks",
       text: "VAYU vertical air receivers provide compressed air storage to help manage temporary demand increases and pressure fluctuations across industrial air networks. The TA Series includes 500-litre and 1,000-litre air receiver tanks rated at 10 or 12.5 bar.",
-      company:
-        "EutAir Equipments LLP helps select storage alongside compressor, air treatment and distribution equipment.",
+     
       image: "/Air-Receiver-Tank.png",
       alt: "VAYU vertical compressed air receiver tank with supporting legs",
       cards: [
@@ -940,8 +936,7 @@ export const products = {
       watermark: "VAYU",
       title: "VAYU Downstream Compressed Air Line Filters",
       text: "VAYU downstream line filters help protect pneumatic tools, valves and equipment against selected contaminants. Choose pre-filters, fine filters or activated carbon filters with listed flow capacities of 29–281 CFM at 7 bar and a maximum operating pressure of 16 bar.",
-      company:
-        "EutAir Equipments LLP helps select compressed air line filters for new installations or replacements based on pressure, airflow, inlet conditions and required air quality.",
+     
       image: "/Downstream-Line-Filters.png",
       alt: "VAYU downstream compressed air line filter housing with drain connection",
       cards: [
