@@ -61,18 +61,15 @@ export default function Footer() {
 
   <div className="space-y-3 text-sm leading-5 text-[#b9c2cd]">
     <div>
-      <p className="mb-1 font-extrabold text-white">Head Office</p>
+      <p className="mb-1 font-extrabold text-white">Branch Office</p>
       <p>Xu1, Greater Noida, Ghaziabad, Uttar Pradesh 201308</p>
     </div>
 
     <div>
-      <p className="mb-1 font-extrabold text-white">Branch Office</p>
+      <p className="mb-1 font-extrabold text-white">Head Office</p>
       <p>
-        37C, 2nd Floor, Gate No. 3,
-        <br />
-        Opp. IDBI Bank, Chaudhary Balbir Singh Marg,
-        <br />
-        A3 Block, Paschim Vihar, New Delhi 110063
+      T-3, Third Floor, Ansal Utility Tower, A2 Block, Paschim Vihar,
+New Delhi, Delhi - 110063
       </p>
     </div>
   </div>

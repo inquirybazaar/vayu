@@ -4,64 +4,14 @@ import { useEffect, useRef, useState } from "react";
 import { motion, MotionConfig, useScroll, useTransform, useReducedMotion } from "framer-motion";
 import { ArrowRight, Plus, Phone, MessageCircle, Check } from "lucide-react";
 import { submitEnquiry } from "@/Components/submitEnquiry";
-
-const EMAIL = "sales@eutair.com";
-const TEL = "+919717159766";
-const WHATSAPP = `https://wa.me/919717159766?text=${encodeURIComponent("Hello, I want a price for a fixed-speed screw compressor.")}`;
-const HERO_IMG = "/machine%20(4).webp";
-
-// model, kW, CFM (at 7 / 8 / 9.5 / 12.5 bar), noise, weight, size
-const models = [
-  ["SL 5", 5, [23, 22, 20], 65, 200, "875 × 650 × 760"],
-  ["SL 7", 7, [40, 38, 27, 24], 65, 240, "875 × 650 × 760"],
-  ["SL 11", 11, [68, 64, 55, 43], 74, 365, "1170 × 775 × 965"],
-  ["SL 15", 15, [85, 80, 68, 58], 74, 385, "1170 × 775 × 965"],
-  ["SL 18", 18, [111, 104, 91, 65], 76, 395, "1170 × 775 × 965"],
-  ["SL 22", 22, [130, 127, 104, 83], 76, 415, "1170 × 775 × 965"],
-  ["SL 30", 30, [179, 163, 141, 125], 76, 590, "1500 × 950 × 1200"],
-  ["SL 37", 37, [230, 222, 187, 154], 76, 665, "1500 × 950 × 1200"],
-  ["SL 45", 45, [280, 265, 234, 185], 76, 830, "1500 × 950 × 1200"],
-];
-const pressures = [7, 8, 9.5, 12.5];
-const groups = [["5–11 kW", 0, 11], ["15–22 kW", 12, 22], ["30–45 kW", 23, 45]];
-
-const steps = [
-  ["Air intake", "Outside air passes through a filter that traps dust."],
-  ["Compression", "Two rotors turn together and squeeze the air into a smaller space."],
-  ["Oil separation", "In oil-injected screw compressors, a separator removes oil from the air."],
-  ["Cooling", "A cooler lowers the air temperature before it goes to your line."],
-];
-
-const uses = [
-  ["Textiles", "Looms, spinning and yarn handling."],
-  ["Automotive", "Air tools, painting and assembly lines."],
-  ["Packaging", "Pneumatic cylinders and filling machines."],
-  ["Fabrication", "Cutting, cleaning and clamping."],
-  ["Plastics", "Moulding machines and material transfer."],
-  ["Workshops", "Spray guns, grinders and tyre inflation."],
-];
-
-const compare = [
-  ["Motor speed", "Constant", "Changes with demand"],
-  ["Best for", "Steady air use", "Air use that rises and falls"],
-  ["Purchase cost", "Usually lower", "Usually higher"],
-  ["Part-load energy", "Less efficient", "More efficient"],
-];
-
-const faqs = [
-  ["What is a fixed-speed compressor?", "Its motor runs at one constant speed while producing air."],
-  ["When should I choose variable speed?", "When your air demand changes a lot through the day."],
-  ["What pressures are available?", "7, 8, 9.5 and 12.5 bar(g). SL 5 goes up to 9.5 bar(g)."],
-  ["What is CFM?", "Cubic feet per minute. It tells you how much air the compressor delivers."],
-  ["Do I need an air receiver and dryer?", "A receiver helps steady the pressure. A dryer is needed where moisture can harm tools or products."],
-  ["Where should the compressor be installed?", "On a level floor in a clean, ventilated room, with space around it for servicing."],
-];
+import { products } from "@/lib/data";
 
 const field = "w-full rounded-2xl bg-white px-4 py-3 text-base text-slate-800 focus:outline-none focus:ring-4 focus:ring-orange-300";
 const button = "inline-flex items-center justify-center gap-2 rounded-full bg-orange-600 px-7 py-3 font-semibold text-white hover:bg-orange-700";
 const wbutton = "inline-flex items-center justify-center gap-2 rounded-full bg-green-700 px-7 py-3 font-semibold text-white hover:bg-green-800";
 const title = "text-2xl font-bold text-sky-950 sm:text-3xl md:text-4xl";
 const wrap = "mx-auto max-w-7xl px-4 py-10 sm:px-6 md:py-12";
+const tints = ["bg-sky-100", "bg-cyan-100"];
 
 // A section animates only if it fills at least this share of the screen.
 const MIN_SHARE = 0.7;
@@ -123,69 +73,71 @@ function useSlides(total) {
   const big = (i) => screen > 0 && heights[i] >= screen * MIN_SHARE;
   const fills = (i) => screen > 0 && heights[i] >= screen;
 
-  const slide = (index) => ({
+  return (index) => ({
     index,
     measure: (n) => { if (n) nodes.current[index] = n; },
     flip: index < total - 1 && big(index),
     under: index > 0 && fills(index - 1) && fills(index),
     fills: fills(index),
   });
-
-  return slide;
 }
 
-export default function ProductDetail4() {
+export default function ProductDetail4({ slug = "fixed-speed-compressors" }) {
+  const product = products[slug];
+  const { type, category, name: productName, contact, hero, highlights, steps, pressures, groups, models, uses, compare, faqs } = product;
+  const TEL = contact.tel;
+  const WHATSAPP = `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(`Hello, I want a price for a ${productName}.`)}`;
+
   const slide = useSlides(7);
   const [group, setGroup] = useState(0);
   const [cfmNeed, setCfmNeed] = useState("");
-  const [bar, setBar] = useState(7);
+  const [bar, setBar] = useState(pressures[0]);
   const [loading, setLoading] = useState(false);
   const [status, setStatus] = useState("");
   const [, min, max] = groups[group];
 
   const p = pressures.indexOf(bar);
-  const match = Number(cfmNeed) > 0 ? models.find((m) => m[2][p] >= Number(cfmNeed)) : null;
+  const match = Number(cfmNeed) > 0 ? models.find((m) => m.cfm[p] >= Number(cfmNeed)) : null;
 
   const send = async (e) => {
     e.preventDefault();
+    const form = e.currentTarget; // keep it: currentTarget is empty after await
     setLoading(true);
     setStatus("Sending...");
-    const d = Object.fromEntries(new FormData(e.currentTarget));
+    const d = Object.fromEntries(new FormData(form));
     const result = await submitEnquiry({
       name: d.name,
       phone: d.phone,
       email: d.email,
-      product: "Fixed-Speed Screw Compressor",
+      product: `${type} ${category}`,
       message: d.message,
       place: "N/A",
       platform: "Product Quote Form",
-      platformEmail: EMAIL,
+      platformEmail: contact.email,
     });
     setLoading(false);
     setStatus(result.message);
-    if (result.success) {
-      e.currentTarget.reset();
-    }
+    if (result.success) form.reset();
   };
 
   return (
     <MotionConfig reducedMotion="user">
       <main className="overflow-x-clip bg-gray-100 pb-20 text-slate-600 md:pb-0">
         {/* 1. Hero */}
-            <Slide {...slide(0)}>
-          <section className="  relative bg-gradient-to-b from-sky-100 to-gray-100 px-4 py-10 text-center sm:px-6 md:py-14 ">
-            <span aria-hidden className="absolute inset-x-0 top-24 text-[24vw] font-black leading-none text-sky-200/70">VAYU</span>
-            <h1 className={`relative mx-auto max-w-3xl ${title} md:!text-5xl`}>Fixed-speed screw air compressors</h1>
-            <p className="relative mx-auto mt-4 max-w-xl">5 to 45 kW models for factories and workshops with steady air demand.</p>
+        <Slide {...slide(0)}>
+          <section className="relative bg-gradient-to-b from-sky-100 to-gray-100 px-4 py-10 text-center sm:px-6 md:py-14">
+            <span aria-hidden className="absolute inset-x-0 top-24 text-[24vw] font-black leading-none text-sky-200/70">{hero.watermark}</span>
+            <h1 className={`relative mx-auto max-w-3xl ${title} md:!text-5xl`}>{hero.title}</h1>
+            <p className="relative mx-auto mt-4 max-w-xl">{hero.text}</p>
             <div className="relative mx-auto my-6 grid max-w-6xl grid-cols-2 items-center gap-3 md:grid-cols-[1fr_minmax(0,32rem)_1fr] md:gap-6">
-              <motion.img initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} src={HERO_IMG} alt="VAYU SL Series screw air compressor" className="relative col-span-2 mx-auto h-56 w-full max-w-lg object-contain mix-blend-multiply sm:h-72 md:order-2 md:col-span-1 md:h-116" />
-              <div className="relative -top-30 -left-25 rounded-2xl bg-white px-16 py-13 shadow-lg shadow-black-900/5 md:order-1  md:self-center">
-                <h2 className="text-sm font-bold text-sky-950 sm:text-base">5–45 kW power range</h2>
-                <p className="mt-2 text-sm">Nine SL models to match small workshops and larger factory lines.</p>
+              <motion.img initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} src={hero.image} alt={hero.alt} className="relative col-span-2 mx-auto h-56 w-full max-w-lg object-contain mix-blend-multiply sm:h-72 md:order-2 md:col-span-1 md:h-116" />
+              <div className="relative -top-30 -left-25 rounded-2xl bg-white px-16 py-13 shadow-lg shadow-black-900/5 md:order-1 md:self-center">
+                <h2 className="text-sm font-bold text-sky-950 sm:text-base">{hero.cards[0].title}</h2>
+                <p className="mt-2 text-sm">{hero.cards[0].text}</p>
               </div>
-              <div className="relative  top-30 -right-25 rounded-2xl bg-white px-13 py-13 shadow-lg shadow-black-900/5 md:order-3 self-stretch md:self-center">
-                <h2 className="text-sm font-bold text-sky-950 sm:text-base">7–12.5 bar pressure range</h2>
-                <p className="mt-2 text-sm">Choose 7, 8, 9.5 or 12.5 bar(g). SL 5 goes up to 9.5 bar(g).</p>
+              <div className="relative top-30 -right-25 self-stretch rounded-2xl bg-white px-13 py-13 shadow-lg shadow-black-900/5 md:order-3 md:self-center">
+                <h2 className="text-sm font-bold text-sky-950 sm:text-base">{hero.cards[1].title}</h2>
+                <p className="mt-2 text-sm">{hero.cards[1].text}</p>
               </div>
             </div>
             <div className="relative flex flex-col justify-center gap-3 sm:flex-row">
@@ -199,17 +151,18 @@ export default function ProductDetail4() {
         <Slide {...slide(1)}>
           <section className={`${wrap} grid gap-4 sm:grid-cols-2 md:grid-cols-4`}>
             <div className="rounded-3xl bg-sky-800 p-6 text-white sm:col-span-2 md:row-span-2">
-              <h2 className="text-2xl font-bold sm:text-3xl md:text-4xl">Steady air for steady work</h2>
-              <p className="mt-4 text-lg text-sky-100">A constant-speed motor gives dependable airflow where demand stays even.</p>
-              <p className="mt-8 text-6xl font-black text-orange-300 md:text-7xl">5–45</p>
+              <h2 className="text-2xl font-bold sm:text-3xl md:text-4xl">{highlights.title}</h2>
+              <p className="mt-4 text-lg text-sky-100">{highlights.text}</p>
+              <p className="mt-8 text-6xl font-black text-orange-300 md:text-7xl">{highlights.power}</p>
               <p className="text-xl">kW power range</p>
             </div>
             <div className="rounded-3xl bg-orange-600 p-6 text-white sm:col-span-2 md:p-8">
-              <p className="text-4xl font-black">7–12.5 bar</p>
+              <p className="text-4xl font-black">{highlights.pressure}</p>
               <p>Pressure range</p>
             </div>
-            <div className="rounded-3xl bg-sky-100 p-6"><h3 className="text-xl font-bold text-sky-950">Simple to run</h3><p className="mt-2">Clear controls and routine servicing.</p></div>
-            <div className="rounded-3xl bg-cyan-100 p-6"><h3 className="text-xl font-bold text-sky-950">Long hours</h3><p className="mt-2">Built for manufacturing work.</p></div>
+            {highlights.features.map(([h, t], i) => (
+              <div key={h} className={`rounded-3xl p-6 ${tints[i % 2]}`}><h3 className="text-xl font-bold text-sky-950">{h}</h3><p className="mt-2">{t}</p></div>
+            ))}
           </section>
         </Slide>
 
@@ -241,21 +194,22 @@ export default function ProductDetail4() {
                 </div>
               </div>
               <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                {models.filter((m) => m[1] >= min && m[1] <= max).map(([name, kw, cfm, noise, weight, size]) => (
-                  <motion.article key={name} initial={{ opacity: 0, rotateY: 40 }} animate={{ opacity: 1, rotateY: 0 }} className="rounded-3xl border-t-8 border-orange-500 bg-white p-5 shadow-lg shadow-sky-900/5 sm:p-6">
-                    <h3 className="flex items-baseline justify-between text-3xl font-black text-sky-950">{name}<span className="text-lg text-orange-600">{kw} kW</span></h3>
+                {models.filter((m) => m.kw >= min && m.kw <= max).map((m) => (
+                  <motion.article key={m.name} initial={{ opacity: 0, rotateY: 40 }} animate={{ opacity: 1, rotateY: 0 }} className="rounded-3xl border-t-8 border-orange-500 bg-white p-5 shadow-lg shadow-sky-900/5 sm:p-6">
+                    <h3 className="flex items-baseline justify-between text-3xl font-black text-sky-950">{m.name}<span className="text-lg text-orange-600">{m.kw} kW</span></h3>
                     <dl className="mt-4 divide-y divide-sky-100 text-sm">
-                      {[["Flow (CFM)", cfm.join(" / ")], ["Noise", `${noise} dBA`], ["Weight", `${weight} kg`], ["Size (mm)", size]].map(([k, v]) => (
+                      {[["Flow (CFM)", m.cfm.map((c) => c ?? "—").join(" / ")], ["Noise", `${m.noise} dBA`], ["Weight", `${m.weight} kg`], ["Outlet (BSP)", m.outlet], ["Size (mm)", m.size]].map(([k, v]) => (
                         <div key={k} className="flex justify-between gap-3 py-3"><dt>{k}</dt><dd className="text-right font-semibold text-slate-900">{v}</dd></div>
                       ))}
                     </dl>
                   </motion.article>
                 ))}
               </div>
-              <p className="mt-4 text-sm">Flow is listed from 7 bar upwards. Specifications may change without notice.</p>
+              <p className="mt-4 text-sm">Flow is listed at {pressures.join(" / ")} bar(g). {product.modelNote}</p>
 
               <div className="mt-8 rounded-3xl bg-white p-5 sm:p-8">
                 <h3 className="text-xl font-bold text-sky-950">Know your air requirement?</h3>
+                <p className="mt-2">{product.sizingNote}</p>
                 <div className="mt-4 grid gap-4 sm:grid-cols-2">
                   <label className="font-semibold">Air needed (CFM)
                     <input type="number" min="1" inputMode="decimal" value={cfmNeed} onChange={(e) => setCfmNeed(e.target.value)} className={`${field} mt-1 border border-sky-200`} />
@@ -267,7 +221,7 @@ export default function ProductDetail4() {
                   </label>
                 </div>
                 <p aria-live="polite" className="mt-4 font-semibold text-sky-950">
-                  {!(Number(cfmNeed) > 0) ? "Enter your CFM to see a suggested model." : match ? `Smallest model that covers it: ${match[0]} (${match[2][p]} CFM). Ask us to confirm the margin.` : "This is above our single-model range. Please call us."}
+                  {!(Number(cfmNeed) > 0) ? "Enter your CFM to see a suggested model." : match ? `Smallest model that covers it: ${match.name} (${match.cfm[p]} CFM). Ask us to confirm the margin.` : "This is above our single-model range. Please call us."}
                 </p>
               </div>
             </div>
@@ -285,6 +239,10 @@ export default function ProductDetail4() {
                   <div><h3 className="font-bold text-sky-950">{h}</h3><p className="mt-1">{t}</p></div>
                 </li>
               ))}
+              <li className="rounded-3xl bg-sky-800 p-5 text-white">
+                <h3 className="font-bold">Complete air system</h3>
+                <p className="mt-1">{product.system}</p>
+              </li>
             </ul>
           </section>
         </Slide>
@@ -322,7 +280,7 @@ export default function ProductDetail4() {
                 </details>
               ))}
               <a href={`tel:${TEL}`} className="mt-6 inline-flex items-center gap-2 text-xl font-bold text-sky-950">
-                <Phone className="text-orange-600" aria-hidden /> +91 9717159766
+                <Phone className="text-orange-600" aria-hidden /> {contact.phone}
               </a>
             </div>
 
@@ -331,11 +289,9 @@ export default function ProductDetail4() {
               <input name="name" required autoComplete="name" placeholder="Name" aria-label="Name" className={field} />
               <input name="phone" type="tel" required autoComplete="tel" placeholder="Phone number" aria-label="Phone number" className={field} />
               <input name="email" type="email" required autoComplete="email" placeholder="Email ID" aria-label="Email ID" className={field} />
-              <textarea name="message" rows={4} placeholder="Your air requirement" aria-label="Your air requirement" className={field} />
+              <textarea name="message" rows={4} placeholder="Required CFM, pressure and operating hours" aria-label="Your air requirement" className={field} />
               {status && (
-                <p className={`text-sm font-semibold ${status.startsWith("✅") ? "text-green-200" : "text-red-200"}`}>
-                  {status}
-                </p>
+                <p className={`text-sm font-semibold ${status.startsWith("✅") ? "text-green-200" : "text-red-200"}`}>{status}</p>
               )}
               <button type="submit" disabled={loading} className={`${button} w-full disabled:cursor-not-allowed disabled:opacity-60`}>
                 {loading ? "Sending..." : "Submit your enquiry"}

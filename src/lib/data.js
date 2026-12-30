@@ -1,0 +1,83 @@
+// Add more products as new keys. The key is the URL slug.
+export const products = {
+  "fixed-speed-compressors": {
+    type: "Fixed Speed",
+    category: "Screw Air Compressor",
+    name: "Fixed-Speed Screw Air Compressor",
+    seo: {
+      title: "VAYU Fixed-Speed Screw Air Compressors 5–45 kW | EutAir",
+      description: "Explore VAYU fixed-speed screw air compressors from 5–45 kW with 7–12.5 bar pressure options. Compare SL models and request an EutAir quote for your factory.",
+      canonical: "https://vayu.com/products/fixed-speed-compressors",
+      keywords: ["Fixed-Speed Screw Air Compressor", "VAYU SL Series", "fixed speed air compressor", "industrial screw air compressor", "rotary screw compressor", "5–45 kW compressor", "screw air compressor supplier Delhi NCR"],
+    },
+    contact: { email: "sales@eutair.com", phone: "+91 97171 59766", tel: "+919717159766", whatsapp: "919582911766" },
+    hero: {
+      watermark: "VAYU",
+      title: "VAYU Fixed-Speed Screw Air Compressors",
+      text: "Dependable compressed air for workshops and manufacturing plants with steady air demand.",
+      image: "/machine%20(4).webp",
+      alt: "VAYU SL Series fixed-speed screw air compressor with orange and black housing",
+      cards: [
+        { title: "5–45 kW power range", text: "Nine SL models, base or tank mounted." },
+        { title: "7–12.5 bar pressure range", text: "Choose 7, 8, 9.5 or 12.5 bar(g). SL 5 goes up to 9.5 bar(g)." },
+      ],
+    },
+    highlights: {
+      title: "Reliable compressed air for steady production",
+      text: "Two intermeshing rotors squeeze incoming air, driven by a motor that runs at constant speed.",
+      power: "5–45",
+      pressure: "7–12.5 bar",
+      features: [
+        ["Consistent output", "Reliable supply when demand stays within capacity."],
+        ["Industrial duty", "For regular use in factories, fabrication units and workshops."],
+        ["Simple controls", "Clear operating and monitoring functions."],
+        ["Easy maintenance", "Planned inspections and service item replacement."],
+        ["Flexible installation", "Base-mounted or tank-mounted options."],
+        ["9 SL models", "Pick by airflow at your working pressure, not motor power alone."],
+      ],
+    },
+    steps: [
+      ["Air intake", "Outside air passes through a filter that traps dust."],
+      ["Compression", "Two rotors turn together and squeeze the air into a smaller space."],
+      ["Oil separation", "In oil-injected screw compressors, a separator removes oil from the air."],
+      ["Cooling", "A cooler lowers the air temperature before it goes to your line."],
+    ],
+    pressures: [7, 8, 9.5, 12.5],
+    groups: [["5–11 kW", 0, 11], ["15–22 kW", 12, 22], ["30–45 kW", 23, 45]],
+    // cfm follows the order of `pressures`; null = not listed
+    models: [
+      { name: "SL 5", kw: 5, cfm: [23, 22, 20, null], noise: 65, weight: 200, outlet: "G ¾″", size: "875 × 650 × 760" },
+      { name: "SL 7", kw: 7, cfm: [40, 38, 27, 24], noise: 65, weight: 240, outlet: "G ¾″", size: "875 × 650 × 760" },
+      { name: "SL 11", kw: 11, cfm: [68, 64, 55, 43], noise: 74, weight: 365, outlet: "G 1″", size: "1170 × 775 × 965" },
+      { name: "SL 15", kw: 15, cfm: [85, 80, 68, 58], noise: 74, weight: 385, outlet: "G 1″", size: "1170 × 775 × 965" },
+      { name: "SL 18", kw: 18, cfm: [111, 104, 91, 65], noise: 76, weight: 395, outlet: "G 1″", size: "1170 × 775 × 965" },
+      { name: "SL 22", kw: 22, cfm: [130, 127, 104, 83], noise: 76, weight: 415, outlet: "G 1″", size: "1170 × 775 × 965" },
+      { name: "SL 30", kw: 30, cfm: [179, 163, 141, 125], noise: 76, weight: 590, outlet: "Confirm", size: "1500 × 950 × 1200" },
+      { name: "SL 37", kw: 37, cfm: [230, 222, 187, 154], noise: 76, weight: 665, outlet: "Confirm", size: "1500 × 950 × 1200" },
+      { name: "SL 45", kw: 45, cfm: [280, 265, 234, 185], noise: 76, weight: 830, outlet: "Confirm", size: "1500 × 950 × 1200" },
+    ],
+    modelNote: "Noise is ±3 dBA. Confirm dimensions for your mounting option and the outlet for larger models. Specifications may change.",
+    sizingNote: "Add up the CFM of machines running together, then allow for leakage, peak use and growth. Check pressure losses through pipes, filters and dryers, and avoid oversizing only for occasional peaks.",
+    uses: [
+      ["Metal fabrication", "Pneumatic clamps, grinders, tools and equipment."],
+      ["Automotive", "Assembly stations, air tools and production machinery."],
+      ["Textiles", "Spinning, weaving and handling operations."],
+      ["Packaging and plastics", "Cylinders, actuators and processing machines."],
+      ["Workshops", "Service tools, tyre inflation and spray equipment with air treatment."],
+    ],
+    system: "Pair it with a VAYU air receiver for storage and a VAYU refrigerated air dryer to reduce moisture. Add line filters to suit the air quality you need.",
+    compare: [
+      ["Motor speed", "Constant", "Changes with demand"],
+      ["Best for", "Steady air use", "Air use that rises and falls"],
+      ["Purchase cost", "Usually lower", "Usually higher"],
+      ["Part-load energy", "Less efficient", "More efficient"],
+    ],
+    faqs: [
+      ["What is a fixed-speed screw air compressor?", "A rotary screw compressor whose motor runs at a constant speed. It suits plants with reasonably stable air use."],
+      ["What pressure options are available in the VAYU SL Series?", "7, 8, 9.5 and 12.5 bar(g). The SL 5 is listed at 7, 8 and 9.5 bar(g) only."],
+      ["Fixed speed or variable speed: what is the difference?", "A fixed-speed unit runs at constant motor speed. A variable-speed unit uses a drive to adjust speed. The better choice depends on demand pattern and total operating cost."],
+      ["Can I install an SL compressor without an air receiver?", "It depends on the control method and application. Correctly sized storage helps with demand peaks and stable pressure."],
+      ["How much does a VAYU fixed-speed compressor cost?", "It depends on model, pressure, mounting, accessories and installation scope. Share your requirement with our Delhi team."],
+    ],
+  },
+};

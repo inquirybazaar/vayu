@@ -160,7 +160,7 @@ export default function ContactPage() {
           <InfoCard icon={MapPin} >
   <div className="space-y-3 font-semibold text-black ">
     <div>
-      <p className="font-bold">Head Office</p>
+      <p className="font-bold">Branch Office</p>
       <p className="font-normal">
         Xu1, Greater Noida, Ghaziabad, Uttar Pradesh 201308
       </p>
@@ -173,11 +173,10 @@ export default function ContactPage() {
   <div className="space-y-3 font-semibold text-black ">
   
     <div className="border-t border-slate-200 pt-3">
-      <p className="font-bold">Branch Office</p>
+      <p className="font-bold">Head Office</p>
       <p className="font-normal">
-        37C, 2nd Floor, Gate No. 3,
-        Opp. IDBI Bank, Chaudhary Balbir Singh Marg,
-        A3 Block, Paschim Vihar, New Delhi 110063
+        T-3, Third Floor, Ansal Utility Tower, A2 Block, Paschim Vihar,
+New Delhi, Delhi - 110063
       </p>
     </div>
   </div>
