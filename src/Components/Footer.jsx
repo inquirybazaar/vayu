@@ -96,7 +96,7 @@ New Delhi, Delhi - 110063
             <div className="flex items-center gap-3">
            
               <div className=" rounded-2xl p-0">
-               <img src="/Vayu logo [ Colored ].png" alt="" className="w-[200px]" />
+              <img src="/logo (14).png" alt="" className="w-[300px]" />
               
               </div>
             </div>
@@ -169,7 +169,8 @@ New Delhi, Delhi - 110063
               </div>
               
             </div>
-          <img src="/logo (14).png" alt="" className="w-[300px]" />
+         
+            <img src="/Vayu logo [ Colored ].png" alt="" className="w-[200px]" />
           </div>
         </div>
 
