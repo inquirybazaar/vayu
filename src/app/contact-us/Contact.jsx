@@ -187,12 +187,14 @@ export default function ContactPage() {
 
         {/* Map */}
         <section className="relative  w-full  py-6">
-          <iframe
-            title="Eutair Equipment location"
-            src={`https://maps.google.com/maps?q=${encodeURIComponent(ADDRESS)}&z=15&output=embed`}
-            loading="lazy"
-            className="h-112 w-full rounded-2xl border-4 border-white shadow-lg"
-          />
+<iframe
+  title="EutAir Equipment LLP - Noida Office"
+  src="https://maps.google.com/maps?q=EutAir%20Equipment%20LLP%2C%20Greater%20Noida%2C%20Uttar%20Pradesh&z=17&output=embed"
+  loading="lazy"
+  className="h-80 w-full"
+  allowFullScreen
+  referrerPolicy="no-referrer-when-downgrade"
+/>
         </section>
 
         {/* Feature strip */}

@@ -25,7 +25,7 @@ const FAQS = [
   {
     icon: Zap,
     q: "Do I need a dryer and filters?",
-    a: "Most industrial applications need air dryers and filters. A compressor alone does not deliver dry, filtered air. The right dryer and filter grades depend on your specific industrial process.",
+    a: "An air compressor alone may not provide completely dry and clean air. Compressed air can contain moisture, dust and oil particles. An air dryer helps remove moisture, while air filters remove unwanted contaminants. Whether you need them depends on your industrial application and the air quality it requires.",
   },
   {
     icon: Wrench,
@@ -34,8 +34,8 @@ const FAQS = [
   },
   {
     icon: Headset,
-    q: "Where do you supply VAYU compressors?",
-    a: "We supply VAYU compressors across India. Share your city and requirement, and we will confirm delivery, installation and after-sales service arrangements.",
+    q: "What should I check about warranty and after-sales support?",
+    a: "Before purchasing a VAYU compressor, check the warranty coverage, availability of spare parts and service support in your location. Also confirm the installation requirements, maintenance schedule and annual maintenance contract (AMC) terms, if applicable.",
   },
 ];
 
