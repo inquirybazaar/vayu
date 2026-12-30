@@ -35,6 +35,7 @@ const NAV = [
       { label: "AMC Service", href: "/amc-service" },
       { label: "Air Audit Service", href: "/air-audit-service" },
       { label: "Engineering Consultancy", href: "/engineering-consultancy" },
+       { label: "Wastewater Engineering", href: "/wastewater-engineering" },
       { label: "Turnkey Project", href: "/turnkey-project" },
     ],
   },
