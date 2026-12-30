@@ -77,28 +77,46 @@ To size your system, we start with the machines that run together during your bu
               </motion.div>
             </motion.div>
 
-            {/* IMAGE */}
-            <motion.div
-              initial={{ opacity: 0, x: 42 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-              className="relative order-1 min-w-0 lg:order-2"
-            >
-              <div className="absolute -right-3 -top-3 h-28 w-28 rounded-tr-[2.5rem] border-r-2 border-t-2 border-[#F54A00] sm:-right-5 sm:-top-5 sm:h-40 sm:w-40" />
+           {/* IMAGE */}
+<motion.div
+  initial={{ opacity: 0, x: 42 }}
+  whileInView={{ opacity: 1, x: 0 }}
+  viewport={{ once: true, amount: 0.2 }}
+  transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+  className="relative order-1 min-w-0 lg:order-2"
+>
+  <div className="absolute -right-3 -top-3 h-28 w-28 rounded-tr-[2.5rem] border-r-2 border-t-2 border-[#F54A00] sm:-right-5 sm:-top-5 sm:h-40 sm:w-40" />
 
-              <div className="absolute -bottom-3 -left-3 h-28 w-28 rounded-bl-[2.5rem] border-b-2 border-l-2 border-[#a8ddf4] sm:-bottom-5 sm:-left-5 sm:h-40 sm:w-40" />
+  <div className="absolute -bottom-3 -left-3 h-28 w-28 rounded-bl-[2.5rem] border-b-2 border-l-2 border-[#a8ddf4] sm:-bottom-5 sm:-left-5 sm:h-40 sm:w-40" />
 
-              <div className="relative overflow-hidden rounded-[2rem] border-[7px] border-white bg-[#dcecf5] shadow-[0_28px_70px_rgba(22,74,105,0.16)] sm:rounded-[2.5rem] sm:border-[10px]">
-                <img
-                  src={image}
-                  alt="VAYU screw air compressors with an air receiver tank"
-                  className="block w-full object-cover object-center"
-                />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0d2638]/20 via-transparent to-white/10" />
-              </div>
-            </motion.div>
+  <div className="relative overflow-hidden rounded-[2rem] border-[7px] border-white bg-[#dcecf5] shadow-[0_28px_70px_rgba(22,74,105,0.16)] sm:rounded-[2.5rem] sm:border-[10px]">
+    <img
+      src={image}
+      alt="VAYU screw air compressors with an air receiver tank"
+      className="block w-full object-cover object-center"
+    />
+    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0d2638]/20 via-transparent to-white/10" />
+  </div>
+
+  {/* ELGi BRAND BADGE */}
+  <div className="absolute -bottom-4 right-4 z-20 sm:-bottom-5 sm:right-7">
+    <div className="flex items-center gap-2 border border-[#dceaf2] bg-white px-4 py-2.5 rounded-2xl shadow-[0_8px_25px_rgba(16,43,64,0.16)] sm:px-6 sm:py-3">
+      <span className="h-8 w-1.5 -skew-x-12 bg-[#F54A00] sm:h-10" />
+
+      <div className="flex items-center gap-2">
+        <span className="text-xs italic text-[#526b7c] sm:text-sm">
+          A Brand of
+        </span>
+        <span className="text-2xl font-black tracking-tight text-[#102b40] sm:text-3xl">
+          ELGi
+        </span>
+      </div>
+    </div>
+  </div>
+</motion.div>
           </div>
+
+          
 
           {/* STATS */}
           <motion.ul

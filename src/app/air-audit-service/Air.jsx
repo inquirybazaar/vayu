@@ -2,6 +2,7 @@
 "use client";
 
 import { useState } from "react";
+import { openQuotePopup } from "@/Components/openQuotePopup";
 import { motion, MotionConfig } from "framer-motion";
 import {
   Activity, Gauge, Zap, Search, Wind, ShieldCheck, ArrowRight,
@@ -14,7 +15,7 @@ import {
 
 /* SAME EUTAIR COLOUR PALETTE */
 const BG = {
-  hero: { color: "bg-[#061a40]", image: "/manufacturing.jpg" },
+  hero: { color: "bg-[#061a40]", image: "/VAYU about.webp" },
   intro: { color: "bg-white", image: "" },
   assessment: { color: "bg-slate-50", image: "" },
   warning: { color: "bg-white", image: "" },
@@ -272,13 +273,14 @@ export default function Air({ showHeader = true }) {
                 variants={up}
                 className="mt-8 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start"
               >
-                <a
-                  href="/contact-us"
+                <button
+                  type="button"
+                  onClick={openQuotePopup}
                   className={`${btn} bg-orange-600 text-white shadow-lg shadow-orange-950/20 hover:bg-orange-700`}
                 >
                   Request an Air Audit
                   <ArrowRight size={18} />
-                </a>
+                </button>
 
                 <a
                   href={wa}
@@ -874,13 +876,14 @@ export default function Air({ showHeader = true }) {
                 </p>
 
                 <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-                  <a
-                    href="/contact-us"
+                  <button
+                    type="button"
+                    onClick={openQuotePopup}
                     className={`${btn} bg-orange-600 text-white hover:bg-orange-700`}
                   >
                     Request an Air Audit
                     <ArrowRight size={18} />
-                  </a>
+                  </button>
 
                   <a
                     href={wa}

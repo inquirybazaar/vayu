@@ -2,6 +2,7 @@
 "use client";
 
 import { useState } from "react";
+import { openQuotePopup } from "@/Components/openQuotePopup";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import {
@@ -321,15 +322,14 @@ export default function Turnkey() {
                 variants={up}
                 className="mt-9 flex flex-wrap gap-4"
               >
-                <a
-                  href={waLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <button
+                  type="button"
+                  onClick={openQuotePopup}
                   className="group inline-flex items-center justify-center gap-3 rounded-xl bg-orange-500 px-7 py-4 text-sm font-bold text-white shadow-lg shadow-orange-500/20 transition hover:-translate-y-1 hover:bg-orange-600"
                 >
                   Request a Project Quote
                   <ArrowRight size={18} className="transition group-hover:translate-x-1" />
-                </a>
+                </button>
 
                 <a
                   href={phoneLink}
@@ -967,15 +967,14 @@ export default function Turnkey() {
             </p>
 
             <div className="mt-9 flex flex-wrap justify-center gap-4">
-              <a
-                href={waLink}
-                target="_blank"
-                rel="noopener noreferrer"
+              <button
+                type="button"
+                onClick={openQuotePopup}
                 className="group inline-flex items-center gap-3 rounded-xl bg-orange-500 px-7 py-4 text-sm font-bold text-white shadow-lg shadow-orange-500/20 transition hover:-translate-y-1 hover:bg-orange-600"
               >
                 Request a Project Quote
                 <ArrowRight size={18} className="transition group-hover:translate-x-1" />
-              </a>
+              </button>
 
               <a
                 href={phoneLink}

@@ -1,6 +1,9 @@
 "use client";
 
+import { useState } from "react";
 import { motion, MotionConfig } from "framer-motion";
+import Link from "next/link";
+import { submitEnquiry } from "@/Components/submitEnquiry";
 import {
   Home, ChevronRight, MessageSquareText, User, Mail, Phone, PhoneCall, MapPin,
   ArrowRight, Headphones, Settings, FileText,
@@ -45,7 +48,7 @@ function Field({ icon: Icon, label, name, type = "text", area, className = "" })
 function InfoCard({ icon: Icon, title, children }) {
   return (
     <motion.div {...fadeUp} whileHover={{ x: 6 }} className="flex items-start gap-5 rounded-xl border border-white bg-white/70 p-4 shadow-md shadow-slate-900/5">
-      <span className="rounded-xl bg-gradient-to-br from-sky-500 to-blue-700 p-4 text-white">
+      <span className="rounded-xl bg-gradient-to-br from-sky-500 to-blue-700 p-4 text-white self-center ">
         <Icon size={26} aria-hidden />
       </span>
       <div className="min-w-0">
@@ -57,13 +60,29 @@ function InfoCard({ icon: Icon, title, children }) {
 }
 
 export default function ContactPage() {
-  // Opens the visitor's email app with the message filled in
-  const handleSubmit = (e) => {
+  const [loading, setLoading] = useState(false);
+  const [status, setStatus] = useState("");
+
+  const handleSubmit = async (e) => {
     e.preventDefault();
+    setLoading(true);
+    setStatus("Sending...");
     const d = Object.fromEntries(new FormData(e.currentTarget));
-    const subject = encodeURIComponent(`Website enquiry from ${d.name}`);
-    const body = encodeURIComponent(`Name: ${d.name}\nEmail: ${d.email}\nMobile: ${d.mobile}\n\n${d.message}`);
-    window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
+    const result = await submitEnquiry({
+      name: d.name,
+      phone: d.mobile,
+      email: d.email,
+      product: "Contact Form",
+      message: d.message,
+      place: "N/A",
+      platform: "Contact Form",
+      platformEmail: EMAIL,
+    });
+    setLoading(false);
+    setStatus(result.message);
+    if (result.success) {
+      e.currentTarget.reset();
+    }
   };
 
   return (
@@ -85,7 +104,7 @@ export default function ContactPage() {
               Get in Touch with Our Compressed Air Experts
             </p>
             <nav aria-label="Breadcrumb" className="mt-6 inline-flex items-center gap-3 rounded-full bg-white px-5 py-2 text-sm font-medium shadow">
-              <a href="/" className="flex items-center gap-2"><Home size={16} aria-hidden /> Home</a>
+              <Link href="/" className="flex items-center gap-2"><Home size={16} aria-hidden /> Home</Link>
               <ChevronRight size={14} aria-hidden />
               <span className="text-orange-600">Contact Us</span>
             </nav>
@@ -110,8 +129,13 @@ export default function ContactPage() {
                 <Field icon={Phone} label="Mobile Number" name="mobile" type="tel" className="sm:col-span-2" />
                 <Field icon={MessageSquareText} label="Message" name="message" area className="sm:col-span-2" />
               </div>
-              <button type="submit" className="mt-5 flex w-full items-center justify-center gap-4 rounded-lg bg-gradient-to-r from-orange-500 to-orange-600 py-3.5 text-lg font-semibold text-white transition hover:brightness-110 focus-visible:outline focus-visible:outline-4 focus-visible:outline-orange-300">
-                Send Message <ArrowRight aria-hidden />
+              {status && (
+                <p className={`mt-4 text-sm font-semibold ${status.startsWith("✅") ? "text-green-700" : "text-red-600"}`}>
+                  {status}
+                </p>
+              )}
+              <button type="submit" disabled={loading} className="mt-5 flex w-full items-center justify-center gap-4 rounded-lg bg-gradient-to-r from-orange-500 to-orange-600 py-3.5 text-lg font-semibold text-white transition hover:brightness-110 focus-visible:outline focus-visible:outline-4 focus-visible:outline-orange-300 disabled:cursor-not-allowed disabled:opacity-60">
+                {loading ? "Sending..." : "Send Message"} <ArrowRight aria-hidden />
               </button>
             </form>
           </motion.div>
@@ -133,7 +157,31 @@ export default function ContactPage() {
             <InfoCard icon={Mail} title="Email ID">
               <a href={`mailto:${EMAIL}`} className="font-semibold text-black">{EMAIL}</a>
             </InfoCard>
-            <InfoCard icon={MapPin} title="Address">{ADDRESS}</InfoCard>
+          <InfoCard icon={MapPin} >
+  <div className="space-y-3 font-semibold text-black ">
+    <div>
+      <p className="font-bold">Head Office</p>
+      <p className="font-normal">
+        Xu1, Greater Noida, Ghaziabad, Uttar Pradesh 201308
+      </p>
+    </div>
+
+  </div>
+</InfoCard>
+
+<InfoCard icon={MapPin}  >
+  <div className="space-y-3 font-semibold text-black ">
+  
+    <div className="border-t border-slate-200 pt-3">
+      <p className="font-bold">Branch Office</p>
+      <p className="font-normal">
+        37C, 2nd Floor, Gate No. 3,
+        Opp. IDBI Bank, Chaudhary Balbir Singh Marg,
+        A3 Block, Paschim Vihar, New Delhi 110063
+      </p>
+    </div>
+  </div>
+</InfoCard>
           </div>
         </section>
 

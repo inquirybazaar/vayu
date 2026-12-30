@@ -2,6 +2,7 @@
 "use client";
 
 import { useState } from "react";
+import { openQuotePopup } from "@/Components/openQuotePopup";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import {
@@ -243,15 +244,14 @@ export default function Wastewater() {
             </p>
 
             <div className="mt-9 flex flex-wrap gap-4">
-              <a
-                href={`https://wa.me/${WHATSAPP.replace(/\D/g, "")}`}
-                target="_blank"
-                rel="noopener noreferrer"
+              <button
+                type="button"
+                onClick={openQuotePopup}
                 className="inline-flex items-center gap-3 rounded-lg bg-[#F97316] px-7 py-4 font-bold text-white shadow-lg shadow-orange-500/20 transition hover:-translate-y-1 hover:bg-orange-600"
               >
                 Discuss Your Project
                 <ArrowUpRight size={19} />
-              </a>
+              </button>
 
               <a
                 href={`tel:${PHONE.replace(/\s/g, "")}`}
@@ -751,16 +751,15 @@ export default function Wastewater() {
           </p>
 
           <div className="mt-9 flex flex-wrap justify-center gap-4">
-            <a
-              href={`https://wa.me/${WHATSAPP.replace(/\D/g, "")}`}
-              target="_blank"
-              rel="noopener noreferrer"
+            <button
+              type="button"
+              onClick={openQuotePopup}
               className="inline-flex items-center gap-3 rounded-lg bg-[#F97316] px-7 py-4 font-bold text-white transition hover:-translate-y-1 hover:bg-orange-600"
             >
               <MessageCircle size={19} />
               Get Project Consultation
               <ArrowUpRight size={18} />
-            </a>
+            </button>
 
             <a
               href={`tel:${PHONE.replace(/\s/g, "")}`}

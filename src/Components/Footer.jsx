@@ -12,12 +12,11 @@ import {
 
 const quickLinks = [
   { label: "Home", href: "/" },
-  { label: "Fixed-Speed Compressors", href: "/products/fixed-speed-compressors" },
-  { label: "Variable-Speed Compressors", href: "/products/variable-speed-compressors" },
-  { label: "Air Dryers", href: "/products/air-dryers" },
-  { label: "Filters", href: "/products/filters" },
-  { label: "Air Receivers", href: "/products/air-receivers" },
-  { label: "Contact", href: "/contact" },
+  { label: "About Us", href: "/about-us" },
+    { label: "Products", href: "/products" },
+      { label: "Blogs", href: "/blogs" },
+  { label: "Contact", href: "/contact-us" },
+
 ];
 
 const galleryImages = [
@@ -53,30 +52,34 @@ export default function Footer() {
     <footer className="relative overflow-hidden bg-[#10141f] text-white">
       <div className="pointer-events-none absolute -left-32 top-40 h-80 w-80 rounded-full bg-[#56b9ec]/[0.07] blur-3xl" />
 
-      <div className="relative mx-auto max-w-[1440px] px-6 sm:px-8 lg:px-14">
+      <div className="relative mx-auto max-w-[1340px] px-6 sm:px-8 lg:px-10">
         <div className="grid border-b border-white/15 lg:grid-cols-[1.35fr_1fr_1fr]">
-          <div className="flex items-center gap-4 border-b border-white/15 py-8 lg:border-b-0 lg:border-r lg:pr-8">
-            <div className="flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-xl bg-[#252c39] text-[#75caff]">
-              <MapPin size={31} fill="currentColor" strokeWidth={1.5} />
-            </div>
-            <div className="space-y-2 text-sm font-semibold leading-6 text-[#b9c2cd] sm:text-base">
-              <p>
-                T-3, Third Floor, Ansal Utility Tower,
-                <br />
-                A-2 Block, Paschim Vihar, New Delhi 110063
-              </p>
-              <p className="text-xs font-medium text-[#7f8b99]">
-                Registered Office: 37C, 2nd Floor, Gate No. 3,
-                <br className="hidden sm:block" />
-                Opp. IDBI Bank, Chaudhary Balbir Singh Marg,
-                <br className="hidden sm:block" />
-                A3 Block, Paschim Vihar, New Delhi 110063
-              </p>
-            </div>
-          </div>
+    <div className="flex items-center gap-4 border-b border-white/15 py-4 lg:border-b-0 lg:border-r lg:pr-8">
+  <div className="flex h-[55px] w-[55px] shrink-0 items-center justify-center self-center rounded-xl bg-[#252c39] text-[#75caff]">
+    <MapPin size={28} fill="currentColor" strokeWidth={1.5} />
+  </div>
+
+  <div className="space-y-3 text-sm leading-5 text-[#b9c2cd]">
+    <div>
+      <p className="mb-1 font-extrabold text-white">Head Office</p>
+      <p>Xu1, Greater Noida, Ghaziabad, Uttar Pradesh 201308</p>
+    </div>
+
+    <div>
+      <p className="mb-1 font-extrabold text-white">Branch Office</p>
+      <p>
+        37C, 2nd Floor, Gate No. 3,
+        <br />
+        Opp. IDBI Bank, Chaudhary Balbir Singh Marg,
+        <br />
+        A3 Block, Paschim Vihar, New Delhi 110063
+      </p>
+    </div>
+  </div>
+</div>
 
           <div className="flex items-center gap-4 border-b border-white/15 py-8 lg:border-b-0 lg:border-r lg:px-8">
-            <div className="flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-xl bg-[#252c39] text-[#75caff]">
+            <div className="flex h-[65px] w-[65px] shrink-0 items-center justify-center rounded-xl bg-[#252c39] text-[#75caff]">
               <Phone size={30} fill="currentColor" strokeWidth={1.5} />
             </div>
             <div className="space-y-2 text-base font-semibold leading-6 text-[#b9c2cd]">
@@ -96,7 +99,7 @@ export default function Footer() {
             <div className="flex items-center gap-3">
            
               <div className=" rounded-2xl p-0">
-               <img src="/Vayu logo [ Colored ].png" alt="" className="w-[230px]" />
+               <img src="/Vayu logo [ Colored ].png" alt="" className="w-[200px]" />
               
               </div>
             </div>
@@ -159,7 +162,7 @@ export default function Footer() {
 
           <div className="border-white/15 lg:border-l lg:pl-8">
             <h3 className="mb-5 text-xl font-extrabold">CONTACT OUR TEAM</h3>
-            <div className="space-y-4 text-sm text-[#aeb8c5]">
+            <div className="space-y-4 text-sm text-[#aeb8c5] mb-4">
               <div className="flex items-start gap-3">
                 <Mail size={18} className="mt-0.5 shrink-0 text-[#75caff]" />
                 <div>
@@ -167,38 +170,66 @@ export default function Footer() {
                   <p>sales@eutair.com</p>
                 </div>
               </div>
-              {/* <div className="flex items-start gap-3">
-                <MessageCircle size={18} className="mt-0.5 shrink-0 text-[#75caff]" />
-                <div>
-                  <p className="mb-1 font-semibold text-white">Support email</p>
-                  <p>[add support email]</p>
-                </div>
-              </div> */}
+              
             </div>
-            <p className="mt-9 text-sm font-semibold leading-6 text-[#aeb8c5]">
-              Copyright © {new Date().getFullYear()} All Rights Reserved Eutair Equipments LLP
-            </p>
+          <img src="/logo (14).png" alt="" className="w-[300px]" />
           </div>
         </div>
 
-        <div className="flex  items-center justify-center gap-5 py-5 sm:gap-3">
-          <ArrowUpRight
-            aria-hidden="true"
-            className="h-16 w-16 shrink-0 text-[#F54A00] sm:h-24 sm:w-24"
-            strokeWidth={4.5}
-          />
-          <Link
-            href="/contact"
-            className="text-center text-4xl font-black tracking-[-0.055em] text-white transition-colors hover:text-[#8bd5ff] sm:text-6xl lg:text-6xl"
-          >
-            LET’S TALK!
-          </Link>
-          <ArrowUpRight
-            aria-hidden="true"
-            className="h-16 w-16 shrink-0 -scale-x-100 text-[#F54A00] sm:h-24 sm:w-24"
-            strokeWidth={4.5}
-          />
-        </div>
+        {/* LET'S TALK */}
+<div className=" flex-col items-center justify-between gap-8 border-b border-white/15 py-3 lg:flex-row">
+
+  <div className="flex items-center justify-center gap-3 sm:gap-5">
+    <ArrowUpRight
+      aria-hidden="true"
+      className="h-12 w-12 shrink-0 text-[#F54A00] sm:h-20 sm:w-20"
+      strokeWidth={4.5}
+    />
+
+    <Link
+      href="/contact"
+      className="text-4xl font-black tracking-[-0.055em] text-white transition-colors hover:text-[#8bd5ff] sm:text-6xl"
+    >
+      LET’S TALK!
+    </Link>
+
+    <ArrowUpRight
+      aria-hidden="true"
+      className="h-12 w-12 shrink-0 -scale-x-100 text-[#F54A00] sm:h-20 sm:w-20"
+      strokeWidth={4.5}
+    />
+  </div>
+
+ 
+</div>
+
+{/* WEBSITE CREDIT */}
+<div className="flex flex-col items-center justify-between gap-2 py-5 text-center sm:flex-row">
+  <p className="text-xs text-[#7f8b99]">
+   Copyright © 2026 All Rights Reserved Eutair Equipments LLP
+  </p>
+
+  <p className="text-sm text-[#aeb8c5]">
+    Website Designed By{" "}
+    <Link
+      href="https://inquirybazaar.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="font-bold text-white transition hover:text-[#75caff]"
+    >
+      Inquiry Bazaar Pvt. Ltd.
+    </Link>
+    {" "}
+    <Link
+      href="https://inquirybazaar.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="font-semibold text-[#75caff] underline underline-offset-4 hover:text-white"
+    >
+      B2B Marketplace
+    </Link>
+  </p>
+</div>
       </div>
     </footer>
   );

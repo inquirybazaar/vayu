@@ -2,6 +2,7 @@
 "use client";
 
 import { useState } from "react";
+import { openQuotePopup } from "@/Components/openQuotePopup";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import {
@@ -277,13 +278,14 @@ export default function Engineering() {
             <ArrowRight size={18} />
           </a>
 
-          <a
-            href={phoneLink}
+          <button
+            type="button"
+            onClick={openQuotePopup}
             className="inline-flex items-center justify-center gap-2 rounded-xl border border-sky-200 bg-white px-6 py-4 text-sm font-bold text-sky-800 shadow-sm transition hover:-translate-y-1 hover:border-sky-400 hover:bg-sky-100"
           >
             <Phone size={17} />
             Request a Quote
-          </a>
+          </button>
         </div>
 
        

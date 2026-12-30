@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import {
   Building2,
@@ -161,6 +161,16 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [sub, setSub] = useState(null);
   const [quoteOpen, setQuoteOpen] = useState(false);
+
+  useEffect(() => {
+    const handleQuotePopup = () => {
+      setOpen(false);
+      setQuoteOpen(true);
+    };
+    window.addEventListener("eutair:open-quote-popup", handleQuotePopup);
+    return () =>
+      window.removeEventListener("eutair:open-quote-popup", handleQuotePopup);
+  }, []);
 
   const select = (label) => {
     setActive(label);

@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { motion, MotionConfig } from "framer-motion";
 import { X, Send } from "lucide-react";
+import { submitEnquiry } from "./submitEnquiry";
 
 const EMAIL = "sales@eutair.com";
 const HERO_IMG = "/machine%20(4).webp";
@@ -11,6 +12,8 @@ const field = "w-full rounded-2xl border border-sky-200 bg-white px-4 py-3 text-
 
 export default function Popup({ delay = 15000, open = false, onClose }) {
   const ref = useRef(null);
+  const [loading, setLoading] = useState(false);
+  const [status, setStatus] = useState("");
 
   useEffect(() => {
     const dialog = ref.current;
@@ -36,12 +39,26 @@ export default function Popup({ delay = 15000, open = false, onClose }) {
 
   const close = () => ref.current.close();
 
-  const send = (e) => {
+  const send = async (e) => {
     e.preventDefault();
+    setLoading(true);
+    setStatus("Sending...");
     const d = Object.fromEntries(new FormData(e.currentTarget));
-    const body = encodeURIComponent(`Name: ${d.name}\nPhone: ${d.phone}\n\n${d.message}`);
-    window.location.href = `mailto:${EMAIL}?subject=Compressor%20enquiry&body=${body}`;
-    close();
+    const result = await submitEnquiry({
+      name: d.name,
+      phone: d.phone,
+      email: d.email,
+      product: "Compressor / Quote Enquiry",
+      message: d.message,
+      platform: "Quote Popup",
+      platformEmail: EMAIL,
+    });
+    setLoading(false);
+    setStatus(result.message);
+    if (result.success) {
+      e.currentTarget.reset();
+      window.setTimeout(close, 3000);
+    }
   };
 
   return (
@@ -100,8 +117,13 @@ export default function Popup({ delay = 15000, open = false, onClose }) {
             <input name="phone" type="tel" required autoComplete="tel" placeholder="Phone number" aria-label="Phone number" className={field} />
              <input name="email" required autoComplete="email" placeholder="Email Id" aria-label="email" className={field} />
             <textarea name="message" rows={3} placeholder="Your air requirement" aria-label="Your air requirement" className={field} />
-            <button type="submit" className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-600 px-7 py-3 font-semibold text-white hover:bg-orange-700">
-              Email your enquiry <Send size={18} aria-hidden />
+            {status && (
+              <p className={`text-sm font-semibold ${status.startsWith("✅") ? "text-green-700" : "text-red-600"}`}>
+                {status}
+              </p>
+            )}
+            <button type="submit" disabled={loading} className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-600 px-7 py-3 font-semibold text-white hover:bg-orange-700 disabled:cursor-not-allowed disabled:opacity-60">
+              {loading ? "Sending..." : "Submit enquiry"} <Send size={18} aria-hidden />
             </button>
           </form>
         </div>

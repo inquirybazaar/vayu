@@ -2,6 +2,7 @@
 "use client";
 
 import { useState } from "react";
+import { openQuotePopup } from "@/Components/openQuotePopup";
 import { motion, MotionConfig } from "framer-motion";
 import {
   Wrench, Settings, Zap, ShieldCheck, BarChart3, Search, Filter,
@@ -12,7 +13,7 @@ import {
 
 /* BACKGROUND OPTIONS */
 const BG = {
-  hero: { color: "bg-[#061a40]", image: "/manufacturing.jpg" },
+  hero: { color: "bg-[#061a40]", image: "/VAYU about.webp" },
   highlights: { color: "bg-white", image: "" },
   about: { color: "bg-gradient-to-br from-white to-sky-50", image: "" },
   coverage: { color: "bg-slate-50", image: "" },
@@ -167,13 +168,14 @@ export default function AmcServices({ showHeader = true }) {
                 variants={up}
                 className="mt-8 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start"
               >
-                <a
-                  href="/contact-us"
+                <button
+                  type="button"
+                  onClick={openQuotePopup}
                   className={`${btn} bg-orange-600 text-white shadow-lg shadow-orange-950/20 hover:bg-orange-700 hover:shadow-orange-500/20`}
                 >
                   Request an AMC Quote
                   <ArrowRight size={18} />
-                </a>
+                </button>
 
                 <a
                   href={wa}
@@ -513,13 +515,14 @@ export default function AmcServices({ showHeader = true }) {
                   Avoid leaving compressor upkeep until a production problem occurs. Talk to EutAir about planned maintenance, servicing and breakdown support for your compressed air installation.
                 </p>
 
-                <a
-                  href="/contact-us"
+                <button
+                  type="button"
+                  onClick={openQuotePopup}
                   className={`${btn} mt-6 w-full bg-orange-600 text-white shadow-lg shadow-orange-950/20 hover:bg-orange-700 sm:w-auto`}
                 >
                   Request an AMC Quote
                   <ArrowRight size={18} />
-                </a>
+                </button>
 
                 <div className="my-7 h-px bg-white/20" />
 

@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { motion, MotionConfig, useScroll, useTransform, useReducedMotion } from "framer-motion";
 import { ArrowRight, Plus, Phone, MessageCircle, Check } from "lucide-react";
+import { submitEnquiry } from "@/Components/submitEnquiry";
 
 const EMAIL = "sales@eutair.com";
 const TEL = "+919717159766";
@@ -138,16 +139,33 @@ export default function ProductDetail4() {
   const [group, setGroup] = useState(0);
   const [cfmNeed, setCfmNeed] = useState("");
   const [bar, setBar] = useState(7);
+  const [loading, setLoading] = useState(false);
+  const [status, setStatus] = useState("");
   const [, min, max] = groups[group];
 
   const p = pressures.indexOf(bar);
   const match = Number(cfmNeed) > 0 ? models.find((m) => m[2][p] >= Number(cfmNeed)) : null;
 
-  const send = (e) => {
+  const send = async (e) => {
     e.preventDefault();
+    setLoading(true);
+    setStatus("Sending...");
     const d = Object.fromEntries(new FormData(e.currentTarget));
-    const body = encodeURIComponent(`Name: ${d.name}\nPhone: ${d.phone}\nEmail: ${d.email}\n\n${d.message}`);
-    window.location.href = `mailto:${EMAIL}?subject=Fixed-speed%20compressor%20enquiry&body=${body}`;
+    const result = await submitEnquiry({
+      name: d.name,
+      phone: d.phone,
+      email: d.email,
+      product: "Fixed-Speed Screw Compressor",
+      message: d.message,
+      place: "N/A",
+      platform: "Product Quote Form",
+      platformEmail: EMAIL,
+    });
+    setLoading(false);
+    setStatus(result.message);
+    if (result.success) {
+      e.currentTarget.reset();
+    }
   };
 
   return (
@@ -314,7 +332,14 @@ export default function ProductDetail4() {
               <input name="phone" type="tel" required autoComplete="tel" placeholder="Phone number" aria-label="Phone number" className={field} />
               <input name="email" type="email" required autoComplete="email" placeholder="Email ID" aria-label="Email ID" className={field} />
               <textarea name="message" rows={4} placeholder="Your air requirement" aria-label="Your air requirement" className={field} />
-              <button type="submit" className={`${button} w-full`}>Email your enquiry</button>
+              {status && (
+                <p className={`text-sm font-semibold ${status.startsWith("✅") ? "text-green-200" : "text-red-200"}`}>
+                  {status}
+                </p>
+              )}
+              <button type="submit" disabled={loading} className={`${button} w-full disabled:cursor-not-allowed disabled:opacity-60`}>
+                {loading ? "Sending..." : "Submit your enquiry"}
+              </button>
             </form>
           </section>
         </Slide>
