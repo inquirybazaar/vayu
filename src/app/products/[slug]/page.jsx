@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { use, useEffect, useRef, useState } from "react";
 import { motion, MotionConfig, useScroll, useTransform, useReducedMotion } from "framer-motion";
 import { ArrowRight, Plus, Phone, MessageCircle, Check } from "lucide-react";
 import { submitEnquiry } from "@/Components/submitEnquiry";
@@ -135,7 +135,9 @@ function modelRows(m) {
     .map(([k, v]) => [k, String(v)]);
 }
 
-export default function ProductDetail4({ slug = "fixed-speed-compressors" }) {
+export default function ProductDetail4({ params }) {
+  const resolvedParams = params ? use(params) : {};
+  const slug = resolvedParams?.slug ?? "fixed-speed-compressors";
   const product = products[slug];
   if (!product) {
     return (
@@ -148,7 +150,7 @@ export default function ProductDetail4({ slug = "fixed-speed-compressors" }) {
 
   const {
     type,
-    category,
+  
     name: productName,
     contact,
     hero,
@@ -216,7 +218,7 @@ export default function ProductDetail4({ slug = "fixed-speed-compressors" }) {
       name: d.name,
       phone: d.phone,
       email: d.email,
-      product: `${type} ${category}`,
+      product: `${type} `,
       message: d.message,
       place: "N/A",
       platform: "Product Quote Form",
@@ -245,9 +247,9 @@ export default function ProductDetail4({ slug = "fixed-speed-compressors" }) {
             <span aria-hidden className="absolute inset-x-0 top-24 text-[24vw] font-black leading-none text-sky-200/70">
               {hero.watermark}
             </span>
-            <h1 className={`relative mx-auto max-w-3xl ${title} md:!text-5xl`}>{hero.title}</h1>
-            <p className="relative mx-auto mt-4 max-w-2xl">{hero.text}</p>
-            <p className="relative mx-auto mt-3 max-w-2xl font-semibold text-sky-950">{hero.company}</p>
+            <h1 className={`relative mx-auto max-w-4xl ${title} md:!text-5xl`}>{hero.title}</h1>
+            <p className="relative mx-auto mt-4 max-w-4xl">{hero.text}</p>
+            <p className="relative mx-auto mt-3 max-w-4xl font-semibold text-sky-950">{hero.company}</p>
             <div className="relative mx-auto my-6 grid max-w-6xl grid-cols-2 items-center gap-3 md:grid-cols-[1fr_minmax(0,32rem)_1fr] md:gap-6">
               <motion.img
                 initial={{ opacity: 0, y: 40 }}
@@ -304,7 +306,7 @@ export default function ProductDetail4({ slug = "fixed-speed-compressors" }) {
         {/* 3. How it works */}
         <Slide {...slide(2)}>
           <section className={wrap}>
-            <h2 className={title}>How a {category.toLowerCase()} works</h2>
+            <h2 className={title}>How a {product.name} works</h2>
             <ol className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {steps.map(([h, t], i) => (
                 <li key={h} className="border-t-4 border-orange-500 pt-4">

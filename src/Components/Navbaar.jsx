@@ -23,7 +23,23 @@ const NAV = [
     items: [
       {
         label: "Fixed-Speed Screw Compressors",
-        href: "/products/gg",
+        href: "/products/fixed-speed",
+      },
+      {
+        label: "Variable-Speed Screw Compressors",
+        href: "/products/variable-speed",
+      },
+      {
+        label: "Refrigerated Air Dryers",
+        href: "/products/air-dryer",
+      },
+      {
+        label: "Air Receivers",
+        href: "/products/air-receiver",
+      },
+      {
+        label: "Downstream Line Filters",
+        href: "/products/line-filter",
       },
     ],
   },

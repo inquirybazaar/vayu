@@ -2,13 +2,12 @@
 export const products = {
   "fixed-speed-compressors": {
     type: "Fixed Speed",
-    category: "Screw Air Compressor",
     name: "Fixed-Speed Screw Air Compressor",
     seo: {
       title: "VAYU Fixed-Speed Screw Air Compressors 5–45 kW | EutAir",
       description:
         "Explore VAYU fixed-speed screw air compressors from 5–45 kW with 7–12.5 bar pressure options. Compare SL models and request an EutAir quote for your factory.",
-      canonical: "/fixed-speed-compressors",
+      canonical: "/products/fixed-speed",
       keywords: [
         "Fixed-Speed Screw Air Compressor",
         "VAYU SL Series",
@@ -31,7 +30,7 @@ export const products = {
       text: "Get dependable compressed air for your workshop or manufacturing plant with VAYU fixed-speed screw air compressors. Designed for industrial applications that use air at a relatively constant rate, the SL Series offers nine models from 5 to 45 kW, with pressure options from 7 to 12.5 bar(g).",
       company:
         "EutAir Equipments LLP helps you select a compressor for new or existing production lines based on airflow, pressure and installation requirements.",
-      image: "/machine%20(4).webp",
+      image: "/Industrial%20Orange%20VAYU.png",
       alt: "VAYU SL Series fixed-speed screw air compressor with orange and black housing",
       cards: [
         {
@@ -184,7 +183,7 @@ export const products = {
     modelNote:
       "— = not listed for that pressure. Noise is ±3 dBA. Confirm the exact larger-model outlet designation with the current datasheet. Compare the 5–11, 15–22 and 30–45 kW groups as a starting point for smaller, medium and higher-volume requirements. Confirm dimensions (L × W × H) for the selected mounting configuration. Specifications may change.",
     sizingNote:
-      "Start with the CFM required by machines that operate at the same time. Add realistic allowances for leakage, peak usage and planned growth. Check the pressure needed at each machine, allowing for losses through pipes, filters and dryers. Avoid selecting an oversized compressor solely for occasional demand peaks; appropriate storage may be a better part of the solution. Allow ventilation, suitable electrical connections and service access in accordance with the manufacturer's installation guidance.",
+      "Start with the CFM required by machines that operate at the same time. Add realistic allowances for leakage, peak usage and planned growth. Check the pressure needed at each machine, allowing for losses through pipes, filters and dryers.",
     uses: [
       [
         "Metal fabrication and engineering",
@@ -208,7 +207,7 @@ export const products = {
       ],
     ],
     system:
-      "Pair the compressor with a VAYU air receiver to provide storage and a VAYU refrigerated air dryer to reduce moisture. Downstream line filters can reduce particles and oil carryover according to the air quality required at the point of use. Each component must be sized for its actual operating conditions. If air use changes substantially between shifts or during machine idle periods, also explore our variable-speed screw air compressors. An air audit can help establish whether fixed-speed or VFD operation is more suitable for your plant.",
+      "Pair the compressor with a VAYU air receiver to provide storage and a VAYU refrigerated air dryer to reduce moisture. Downstream line filters can reduce particles and oil carryover according to the air quality required at the point of use. Each component must be sized for its actual operating conditions. If air use changes substantially between shifts or during machine idle periods, also explore our variable-speed screw air compressors. ",
     compare: [
       ["Motor speed", "Constant", "Changes with demand"],
       ["Best for", "Steady air use", "Air use that rises and falls"],
@@ -239,19 +238,17 @@ export const products = {
     ],
     quote: {
       title: "Request Your VAYU Compressor Quote",
-      text: "Send EutAir your required CFM, pressure and operating hours. Our Delhi-based team can discuss your compressor and supporting equipment.",
     },
   },
 
   "variable-speed-compressors": {
     type: "Variable Speed",
-    category: "Screw Air Compressor",
     name: "Variable-Speed Screw Air Compressor",
     seo: {
       title: "VAYU Variable-Speed VFD Screw Air Compressors | EutAir",
       description:
         "Compare VAYU variable-speed screw air compressors, 5–45 kW, with VFD control for changing air demand. Ask EutAir for model selection and a tailored quote.",
-      canonical: "/variable-speed-compressors",
+      canonical: "/products/variable-speed",
       keywords: [
         "Variable-Speed Screw Air Compressor",
         "VAYU VFD compressor",
@@ -497,13 +494,12 @@ export const products = {
 
   "dryers": {
     type: "Refrigerated",
-    category: "Air Treatment",
     name: "Refrigerated Air Dryer",
     seo: {
       title: "VAYU Refrigerated Air Dryers 26–300 CFM | EutAir India",
       description:
         "Explore VAYU refrigerated air dryers from 26–300 CFM for industrial compressed air moisture control. Compare DR models and request a quote from EutAir.",
-      canonical: "/dryers",
+      canonical: "/products/air-dryer",
       keywords: [
         "Refrigerated Air Dryer",
         "VAYU DR Series",
@@ -527,7 +523,7 @@ export const products = {
       text: "Keep excess moisture away from your compressed air lines with VAYU refrigerated air dryers. The DR Series serves industrial compressed air installations with listed inlet airflow capacities from 26 to 300 CFM and a pressure dew point specification of up to +3°C.",
       company:
         "EutAir Equipments LLP helps select a refrigerated compressed air dryer for new or existing plants based on compressor output, temperatures, pressure and required air quality.",
-      image: "/machine%20(4).webp",
+      image: "/Dryers.png",
       alt: "VAYU DR Series refrigerated compressed air dryer in black industrial cabinet",
       cards: [
         {
@@ -721,13 +717,12 @@ export const products = {
 
   "air-receivers": {
     type: "Vertical",
-    category: "Air Storage",
     name: "Air Receiver Tank",
     seo: {
       title: "VAYU Vertical Air Receiver Tanks 500–1000 L | EutAir",
       description:
         "Compare 500 and 1,000 litre VAYU vertical air receiver tanks with 10 and 12.5 bar options. Discuss compressed air storage needs and get a quote with EutAir.",
-      canonical: "/air-receivers",
+      canonical: "/products/air-receiver",
       keywords: [
         "Air Receiver Tank",
         "VAYU air receiver",
@@ -751,7 +746,7 @@ export const products = {
       text: "VAYU vertical air receivers provide compressed air storage to help manage temporary demand increases and pressure fluctuations across industrial air networks. The TA Series includes 500-litre and 1,000-litre air receiver tanks rated at 10 or 12.5 bar.",
       company:
         "EutAir Equipments LLP helps select storage alongside compressor, air treatment and distribution equipment.",
-      image: "/machine%20(4).webp",
+      image: "/Air-Receiver-Tank.png",
       alt: "VAYU vertical compressed air receiver tank with supporting legs",
       cards: [
         {
@@ -881,7 +876,7 @@ export const products = {
       ],
     ],
     system:
-      "An air receiver upstream of a dryer is often called a wet receiver. Some condensate may collect as air cools inside it. Storage downstream of air treatment holds already treated air and can help provide a reserve for short demand surges. The choice of location, volume and arrangement should account for dryer capacity and required air quality. A receiver can collect some liquid moisture but does not replace a dryer or line filter. Pair the TA Series with a VAYU fixed-speed or variable-speed compressor, refrigerated dryer and downstream filtration as required.",
+      "An air receiver upstream of a dryer is often called a wet receiver. Some condensate may collect as air cools inside it. Storage downstream of air treatment holds already treated air and can help provide a reserve for short demand surges. ",
     compare: [
       ["Location", "Upstream of dryer (wet)", "Downstream of treatment (dry)"],
       ["Air quality", "May collect condensate", "Holds already treated air"],
@@ -918,13 +913,12 @@ export const products = {
 
   "filters": {
     type: "Downstream",
-    category: "Air Treatment",
     name: "Compressed Air Line Filter",
     seo: {
       title: "VAYU Downstream Compressed Air Line Filters | EutAir",
       description:
         "Explore VAYU compressed air line filters in FP, FF and FC grades, 29–281 CFM at 7 bar. Compare filtration ratings and request a quote for your air system.",
-      canonical: "/filters",
+      canonical: "/products/line-filter",
       keywords: [
         "Compressed Air Line Filter",
         "VAYU downstream line filters",
@@ -948,7 +942,7 @@ export const products = {
       text: "VAYU downstream line filters help protect pneumatic tools, valves and equipment against selected contaminants. Choose pre-filters, fine filters or activated carbon filters with listed flow capacities of 29–281 CFM at 7 bar and a maximum operating pressure of 16 bar.",
       company:
         "EutAir Equipments LLP helps select compressed air line filters for new installations or replacements based on pressure, airflow, inlet conditions and required air quality.",
-      image: "/machine%20(4).webp",
+      image: "/Downstream-Line-Filters.png",
       alt: "VAYU downstream compressed air line filter housing with drain connection",
       cards: [
         {
@@ -1140,3 +1134,10 @@ export const products = {
     },
   },
 };
+
+// Short slugs used by product cards and navigation.
+products["fixed-speed"] = products["fixed-speed-compressors"];
+products["variable-speed"] = products["variable-speed-compressors"];
+products["air-dryer"] = products["dryers"];
+products["air-receiver"] = products["air-receivers"];
+products["line-filter"] = products["filters"];
