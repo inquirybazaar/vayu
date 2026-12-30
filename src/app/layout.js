@@ -5,6 +5,7 @@ import { Urbanist, Work_Sans } from "next/font/google";
 import { ReactLenis } from "lenis/react";
 import Navbaar from "@/Components/Navbaar";
 import Footer from "@/Components/Footer";
+import FloatingContactButtons from "@/Components/FloatingContactButtons";
 
 const urbanist = Urbanist({
   subsets: ["latin"],
@@ -35,6 +36,7 @@ export default function RootLayout({ children }) {
           {children}
         </ReactLenis>
         <Footer/>
+        <FloatingContactButtons />
       </body>
     </html>
   );
