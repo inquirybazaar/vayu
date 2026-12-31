@@ -26,10 +26,11 @@ const galleryImages = [
 ];
 
 const socialLinks = [
-  { label: "LinkedIn", mark: "in", href: "#" },
-  { label: "X", mark: "𝕏", href: "#" },
-  { label: "Instagram", mark: "◎", href: "#" },
-  { label: "Facebook", mark: "f", href: "#" },
+  { label: "LinkedIn", mark: "in", href: "https://www.linkedin.com/company/eutairequipments/" },
+  { label: "Facebook", mark: "f", href: "https://www.facebook.com/eutairequipmentsllp" },
+  { label: "WhatsApp", mark: "W", href: "https://wa.me/919582911766" },
+  { label: "Instagram", mark: "◎", href: "https://www.instagram.com/eutairequipments" },
+  { label: "YouTube", mark: "▶", href: "https://www.youtube.com/@eutairequipments1359" },
 ];
 
 function FooterLink({ href, children }) {
@@ -108,6 +109,8 @@ New Delhi, Delhi - 110063
                     key={label}
                     href={href}
                     aria-label={label}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="flex h-9 w-9 items-center justify-center bg-[#252c39] text-sm font-extrabold text-white transition hover:bg-[#75caff] hover:text-[#10141f]"
                   >
                     {mark}

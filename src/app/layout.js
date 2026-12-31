@@ -6,6 +6,7 @@ import { ReactLenis } from "lenis/react";
 import Navbaar from "@/Components/Navbaar";
 import Footer from "@/Components/Footer";
 import FloatingContactButtons from "@/Components/FloatingContactButtons";
+import MobileStickyNav from "@/Components/MobileStickNav";
 
 const urbanist = Urbanist({
   subsets: ["latin"],
@@ -36,6 +37,7 @@ export default function RootLayout({ children }) {
           {children}
         </ReactLenis>
         <Footer/>
+        <MobileStickyNav/>
         <FloatingContactButtons />
       </body>
     </html>

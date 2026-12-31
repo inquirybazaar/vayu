@@ -123,7 +123,7 @@ export default function WhyChooseSlider({ image = "/VAYU about.webp" }) {
 
   return (
     <MotionConfig reducedMotion="user">
-      <section className="relative isolate w-full overflow-hidden bg-[#f2f8fc] px-4 py-14 sm:px-7 lg:px-[5.5vw] lg:py-20">
+      <section className="relative isolate w-full overflow-hidden bg-[#f2f8fc] px-4 py-10 sm:px-7 lg:px-[5.5vw] lg:py-14">
         <div aria-hidden className="pointer-events-none absolute -right-36 -top-44 -z-10 h-[34rem] w-[34rem] rounded-full border border-[#cce5f4]" />
         <div aria-hidden className="pointer-events-none absolute -right-20 -top-28 -z-10 h-[24rem] w-[24rem] rounded-full border border-[#dceef8]" />
         <div aria-hidden className="pointer-events-none absolute bottom-0 left-0 -z-10 h-52 w-[38%] bg-gradient-to-tr from-[#dceffc]/70 to-transparent" />

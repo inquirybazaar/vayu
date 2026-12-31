@@ -10,6 +10,7 @@ import {
   Wrench,
   Headset,
 } from "lucide-react";
+import { openQuotePopup } from "./openQuotePopup";
 
 const FAQS = [
   {
@@ -41,7 +42,6 @@ const FAQS = [
 
 export default function FaqPipeline({
   image = "/machine (4).webp",
-  quoteHref = "/contact-us",
 }) {
   const [active, setActive] = useState(0);
   const { q, a } = FAQS[active];
@@ -49,7 +49,7 @@ export default function FaqPipeline({
 
   return (
     <MotionConfig reducedMotion="user">
-      <section className="relative isolate w-full overflow-hidden bg-[#eff7fc] px-5 py-16 text-[#10243a] sm:px-8 lg:py-15">
+      <section className="relative isolate w-full overflow-hidden bg-[#eff7fc] px-5 py-7 text-[#10243a] sm:px-8 lg:py-15">
         <div className="pointer-events-none absolute -left-28 top-20 h-80 w-80 rounded-full bg-[#b9e5f8]/50 blur-3xl" />
         <div className="pointer-events-none absolute -right-28 bottom-0 h-96 w-96 rounded-full bg-[#d8effa]/70 blur-3xl" />
 
@@ -159,13 +159,14 @@ export default function FaqPipeline({
                   </p>
                 </motion.div>
               </AnimatePresence>
-              <a
-                href={quoteHref}
+              <button
+                type="button"
+                onClick={openQuotePopup}
                 className="group mt-7 inline-flex min-h-12 items-center gap-3 rounded-sm bg-[#F54A00] px-6 text-sm font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#8bd5f5]"
               >
                 Get a quote
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </a>
+              </button>
             </div>
 
             <div className="relative overflow-hidden rounded-[1.5rem] border border-[#e3f1f8] bg-gradient-to-br from-[#f5fbff] to-[#e5f3fa] p-4">

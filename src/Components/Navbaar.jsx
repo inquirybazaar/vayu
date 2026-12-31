@@ -86,7 +86,7 @@ const CONTACTS = [
 const SOCIALS = [
   {
     name: "LinkedIn",
-    href: "#",
+    href: "https://www.linkedin.com/company/eutairequipments/",
     bg: "#0a66c2",
     icon: (
       <path
@@ -97,7 +97,7 @@ const SOCIALS = [
   },
   {
     name: "Facebook",
-    href: "#",
+    href: "https://www.facebook.com/eutairequipmentsllp",
     bg: "#1155d4",
     icon: (
       <path
@@ -108,7 +108,7 @@ const SOCIALS = [
   },
   {
     name: "WhatsApp",
-    href: "https://wa.me/919717159766",
+    href: "https://wa.me/919582911766",
     bg: "#05b31c",
     icon: (
       <>
@@ -127,7 +127,7 @@ const SOCIALS = [
   },
   {
     name: "Instagram",
-    href: "#",
+    href: "https://www.instagram.com/eutairequipments",
     bg: "linear-gradient(45deg,#fdb515,#e1306c 50%,#6a34c9)",
     icon: (
       <g fill="none" stroke="#fff" strokeWidth="1.8">
@@ -139,7 +139,7 @@ const SOCIALS = [
   },
   {
     name: "YouTube",
-    href: "#",
+    href: "https://www.youtube.com/@eutairequipments1359",
     bg: "#e0182d",
     icon: (
       <>
@@ -205,7 +205,7 @@ export default function Navbar() {
       {/* TOP CONTACT BAR */}
       <div className="bg-[#0c2a52] text-white">
 
-        <div className="mx-auto flex min-h-[40px] max-w-[1600px] items-center justify-between lg:min-h-[54px]">
+        <div className="mx-auto flex min-h-[40px] max-w-[1600px] items-center justify-between lg:min-h-[45px]">
 
           {/* Contact details */}
           <ul className="flex min-w-0 flex-1 items-center justify-center gap-3 px-3 py-2 sm:gap-5 lg:justify-start lg:gap-0 lg:pl-8 2xl:pl-14">
@@ -238,9 +238,9 @@ export default function Navbar() {
       {/* MAIN NAVBAR */}
       <div className="relative">
 
-        <div className="absolute left-0 top-0 h-10 w-10 bg-[#0c2a52] sm:h-12 sm:w-16" />
+        <div className="absolute left-0 top-0 h-8 w-10 bg-[#0c2a52] sm:h-12 sm:w-16" />
 
-        <nav className="relative mx-auto flex max-w-[1600px] items-center justify-between gap-3 rounded-l-[24px] bg-white px-4 py-3 shadow-[0_10px_24px_-8px_rgba(20,60,120,.22)] sm:rounded-l-[32px] sm:px-6 sm:py-4 xl:rounded-l-[42px] xl:pl-12 xl:pr-10 2xl:pl-20 2xl:pr-12">
+        <nav className="relative mx-auto flex max-w-[1600px] items-center justify-between gap-2 rounded-l-[24px] bg-white px-3 py-1.5 shadow-[0_10px_24px_-8px_rgba(20,60,120,.22)] sm:rounded-l-[32px] sm:gap-3 sm:px-5 sm:py-2 xl:rounded-l-[42px] xl:pl-8 xl:pr-8 2xl:pl-12 2xl:pr-10">
 
           {/* Bottom-right blue swoosh */}
           <svg
@@ -267,14 +267,14 @@ export default function Navbar() {
             <img
               src="/logo (14).png"
               alt="EutAir, Expanding by Compression"
-              className="h-10 w-auto object-contain sm:h-12 lg:h-[58px]"
+              className="h-10 w-auto object-contain sm:h-12 lg:h-[50px]"
             />
           </Link>
 
           <span className="hidden h-12 w-px bg-[#0b2a55] xl:block" />
 
           {/* DESKTOP NAVIGATION */}
-          <ul className="hidden flex-1 items-center justify-evenly self-stretch xl:flex">
+         <ul className="hidden flex-1 items-center justify-center gap-5 self-stretch xl:flex 2xl:gap-7">
             {NAV.map((n) => (
               <li
                 key={n.label}
@@ -283,8 +283,7 @@ export default function Navbar() {
                 <Link
                   href={n.href}
                   onClick={() => select(n.label)}
-                  className="relative flex items-center gap-1 whitespace-nowrap py-2 text-[15px] font-semibold transition hover:text-[#0b63e5] 2xl:text-xl"
-                >
+className="relative flex items-center gap-1 whitespace-nowrap py-4 text-[16px] font-semibold transition hover:text-[#0b63e5] 2xl:text-[16px]"                >
                   {n.label}
 
                   {n.items && (
@@ -300,8 +299,7 @@ export default function Navbar() {
                 </Link>
 
                 {n.items && (
-                  <ul className="invisible absolute left-0 top-[85%] z-50 min-w-[250px] rounded-xl bg-white py-2 opacity-0 shadow-xl transition duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-                    {n.items.map((i) => (
+<ul className="invisible absolute left-0 top-[85%] z-50 w-max min-w-max whitespace-nowrap rounded-xl bg-white py-2 opacity-0 shadow-xl transition duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">                    {n.items.map((i) => (
                       <li key={i.href}>
                         <Link
                           href={i.href}
@@ -317,6 +315,8 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
+
+           <img src="/Vayu logo [ Colored ].png" alt="" className="w-[130px]" />
 
           {/* QUOTE BUTTON - TABLET AND DESKTOP */}
           <button

@@ -240,13 +240,16 @@ export default function ProductDetail4({ params }) {
 
   return (
     <MotionConfig reducedMotion="user">
-      <main className="overflow-x-clip bg-gray-100 pb-20 text-slate-600 md:pb-0">
+    <main className="overflow-x-clip bg-gray-100 pb-24 text-slate-600 md:pb-0">
         {/* 1. Hero */}
         <Slide {...slide(0)}>
-          <section className="relative bg-gradient-to-b from-sky-100 to-gray-100 px-4 py-10 text-center sm:px-6 md:py-14">
-            <span aria-hidden className="absolute inset-x-0 top-24 text-[24vw] font-black leading-none text-sky-200/70">
-              {hero.watermark}
-            </span>
+<section className="relative bg-gradient-to-b from-sky-100 to-gray-100 px-4 py-8 text-center sm:px-6 sm:py-10 md:py-14">
+          <span
+  aria-hidden
+  className="absolute inset-x-0 top-24 overflow-hidden text-[22vw] font-black leading-none text-sky-200/70 sm:text-[24vw]"
+>
+  {hero.watermark}
+</span>
             <h1 className={`relative mx-auto max-w-5xl ${title} md:!text-5xl`}>{hero.title}</h1>
             <p className="relative mx-auto mt-4 max-w-5xl text-black">{hero.text}</p>
          
@@ -261,18 +264,18 @@ export default function ProductDetail4({ params }) {
               {hero.cards.map((c, i) => (
                 <div
                   key={c.title}
-                  className={`rounded-2xl bg-white p-4 shadow-lg shadow-sky-900/5 md:self-center md:p-10 ${
-                    i ? "md:order-3 md:translate-y-20" : "md:order-1 md:-translate-y-20"
-                  }`}
+                 className={`rounded-2xl bg-white p-3 text-left shadow-lg shadow-sky-900/5 sm:p-5 md:self-center md:p-10 ${
+  i ? "md:order-3 md:translate-y-20" : "md:order-1 md:-translate-y-20"
+}`}
                 >
                   <h2 className="text-sm font-bold text-sky-950 sm:text-base">{c.title}</h2>
                   <p className="mt-2 text-sm">{c.text}</p>
                 </div>
               ))}
             </div>
-            <div className="relative flex flex-col justify-center gap-3 sm:flex-row">
+            <div className="relative flex  justify-center gap-3 px-2 sm:flex-row sm:px-0">
               <a href="#enquiry" className={button}>
-                Get a price <ArrowRight size={18} aria-hidden />
+                Get a Quote <ArrowRight size={18} aria-hidden />
               </a>
               <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className={wbutton}>
                 WhatsApp now <MessageCircle size={18} aria-hidden />
@@ -283,11 +286,13 @@ export default function ProductDetail4({ params }) {
 
         {/* 2. Bento highlights */}
         <Slide {...slide(1)}>
-          <section className={`${wrap} grid gap-4 sm:grid-cols-2 md:grid-cols-4`}>
-            <div className="rounded-3xl bg-sky-800 p-6 text-white sm:col-span-2 md:row-span-2">
+<section className={`${wrap} grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-4`}>
+              <div className="rounded-3xl bg-sky-800 p-6 text-white sm:col-span-2 md:row-span-2">
               <h2 className="text-2xl font-bold sm:text-3xl md:text-4xl">{highlights.title}</h2>
               <p className="mt-4 text-lg text-sky-100">{highlights.text}</p>
-              <p className="mt-8 text-6xl font-black text-orange-300 md:text-7xl">{highlights.power}</p>
+           <p className="mt-8 text-5xl font-black text-orange-300 sm:text-6xl md:text-7xl">
+  {highlights.power}
+</p>
               <p className="text-xl">{powerLabel}</p>
             </div>
             <div className="rounded-3xl bg-orange-600 p-6 text-white sm:col-span-2 md:p-8">
@@ -307,8 +312,7 @@ export default function ProductDetail4({ params }) {
         <Slide {...slide(2)}>
           <section className={wrap}>
             <h2 className={title}>How a {product.name} works</h2>
-            <ol className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-              {steps.map(([h, t], i) => (
+<ol className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">              {steps.map(([h, t], i) => (
                 <li key={h} className="border-t-4 border-orange-500 pt-4">
                   <h3 className="text-lg font-bold text-sky-950">
                     {i + 1}. {h}
@@ -412,63 +416,158 @@ export default function ProductDetail4({ params }) {
                 </p>
               )}
 
-              {/* Sizing helper — shown when there is CFM or capacity data */}
-              {(isCompressor || models.some((m) => m.cfm != null)) && (
-                <div className="mt-8 rounded-3xl bg-white p-5 sm:p-8">
-                  <h3 className="text-xl font-bold text-sky-950">Know your air requirement?</h3>
-                  {sizingNote && <p className="mt-2">{sizingNote}</p>}
-                  <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                    <label className="font-semibold">
-                      Air needed (CFM)
-                      <input
-                        type="number"
-                        min="1"
-                        inputMode="decimal"
-                        value={cfmNeed}
-                        onChange={(e) => setCfmNeed(e.target.value)}
-                        className={`${field} mt-1 border border-sky-200`}
-                      />
-                    </label>
-                    {hasPressures && isCompressor && (
-                      <label className="font-semibold">
-                        Working pressure
-                        <select
-                          value={bar ?? ""}
-                          onChange={(e) => setBar(Number(e.target.value))}
-                          className={`${field} mt-1 border border-sky-200`}
-                        >
-                          {pressures.map((x) => (
-                            <option key={x} value={x}>
-                              {x} bar(g)
-                            </option>
-                          ))}
-                        </select>
-                      </label>
-                    )}
-                  </div>
-                  <p aria-live="polite" className="mt-4 font-semibold text-sky-950">
-                    {!(Number(cfmNeed) > 0) ? (
-                      "Enter your CFM to see a suggested model."
-                    ) : isCompressor && match ? (
-                      <>
-                        Smallest model that covers it: {match.name} ({match.cfm[p]} CFM). Ask us to
-                        confirm the margin.
-                        {belowMin &&
-                          ` Your demand is below its minimum-speed flow (${match.minCfm[p]} CFM), so it may unload or stop.`}
-                      </>
-                    ) : isCompressor ? (
-                      "This is above our single-model range. Please call us."
-                    ) : simpleMatch ? (
-                      <>
-                        Smallest model that covers it: {simpleMatch.name} ({simpleMatch.cfm} CFM).
-                        Ask us to confirm suitability.
-                      </>
-                    ) : (
-                      "This is above our listed range. Please call us."
-                    )}
-                  </p>
-                </div>
-              )}
+            
+
+{/* Sizing helper — shown when there is CFM or capacity data */}
+{(isCompressor || models.some((m) => m.cfm != null)) && (
+  <div className="mt-8 rounded-3xl bg-white p-5 sm:p-8">
+    <h3 className="text-xl font-bold text-sky-950">
+      Know your air requirement?
+    </h3>
+
+    {sizingNote && (
+      <p className="mt-2 text-slate-600">{sizingNote}</p>
+    )}
+
+    <form
+      onSubmit={(e) => {
+        e.preventDefault();
+
+        const form = e.currentTarget;
+        const formData = new FormData(form);
+
+        const name = formData.get("name");
+        const mobile = formData.get("mobile");
+        const cfm = formData.get("cfm");
+
+        const message = `Air Requirement Enquiry
+
+Product: ${productName}
+Name: ${name}
+Mobile: ${mobile}
+Air Needed: ${cfm} CFM
+Working Pressure: ${
+          isCompressor && bar
+            ? `${bar} bar(g)`
+            : "Not specified"
+        }
+Suggested Model: ${
+          match?.name || simpleMatch?.name || "Not available"
+        }`;
+
+        window.open(
+          `https://wa.me/919717159766?text=${encodeURIComponent(message)}`,
+          "_blank"
+        );
+      }}
+      className="mt-5"
+    >
+      {/* Name and Mobile */}
+      <div className="grid gap-4 sm:grid-cols-2">
+        <label className="font-semibold text-sky-950">
+          Your Name *
+          <input
+            type="text"
+            name="name"
+            required
+            autoComplete="name"
+            placeholder="Enter your name"
+            className={`${field} mt-2 border border-sky-200`}
+          />
+        </label>
+
+        <label className="font-semibold text-sky-950">
+          Mobile Number *
+          <input
+            type="tel"
+            name="mobile"
+            required
+            pattern="[0-9]{10}"
+            maxLength={10}
+            minLength={10}
+            inputMode="numeric"
+            autoComplete="tel"
+            placeholder="Enter 10 digit mobile number"
+            className={`${field} mt-2 border border-sky-200`}
+          />
+        </label>
+      </div>
+
+      {/* CFM and Pressure */}
+      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        <label className="font-semibold text-sky-950">
+          Air Needed (CFM) *
+          <input
+            type="number"
+            name="cfm"
+            min="1"
+            required
+            inputMode="decimal"
+            value={cfmNeed}
+            onChange={(e) => setCfmNeed(e.target.value)}
+            placeholder="Enter required CFM"
+            className={`${field} mt-2 border border-sky-200`}
+          />
+        </label>
+
+        {hasPressures && isCompressor && (
+          <label className="font-semibold text-sky-950">
+            Working Pressure
+            <select
+              name="pressure"
+              value={bar ?? ""}
+              onChange={(e) => setBar(Number(e.target.value))}
+              className={`${field} mt-2 border border-sky-200`}
+            >
+              {pressures.map((x) => (
+                <option key={x} value={x}>
+                  {x} bar(g)
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
+      </div>
+
+      {/* Suggested Model */}
+      <div
+        aria-live="polite"
+        className="mt-5 rounded-2xl bg-sky-50 p-4 font-semibold text-sky-950"
+      >
+        {!(Number(cfmNeed) > 0) ? (
+          "Enter your CFM to see a suggested model."
+        ) : isCompressor && match ? (
+          <>
+            Smallest model that covers it: {match.name} ({match.cfm[p]} CFM).
+            Ask us to confirm the margin.
+            {belowMin &&
+              ` Your demand is below its minimum-speed flow (${match.minCfm[p]} CFM), so it may unload or stop.`}
+          </>
+        ) : isCompressor ? (
+          "This is above our single-model range. Please contact us."
+        ) : simpleMatch ? (
+          <>
+            Smallest model that covers it: {simpleMatch.name} ({simpleMatch.cfm} CFM).
+            Ask us to confirm suitability.
+          </>
+        ) : (
+          "This is above our listed range. Please contact us."
+        )}
+      </div>
+
+      {/* Submit Button */}
+      <button
+        type="submit"
+        className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#F54A00] px-7 py-3 font-bold text-white shadow-md transition hover:bg-orange-600 sm:w-auto"
+      >
+        Submit Enquiry
+        <ArrowRight className="h-5 w-5" />
+      </button>
+    </form>
+  </div>
+)}
+
+
             </div>
           </section>
         </Slide>

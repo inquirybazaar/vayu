@@ -27,7 +27,7 @@ export default function Industries() {
     <MotionConfig reducedMotion="user">
 
       <section className="w-full overflow-hidden bg-[#fdfdfd]  [container-type:inline-size]">
-        <div className="px-5 py-10 lg:px-[2.65cqw] py-15">
+        <div className="px-5 py-7 lg:px-[2.65cqw] ">
           <motion.header
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}

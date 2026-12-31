@@ -3,6 +3,7 @@
 import { useRef } from "react";
 import { motion, useScroll, useSpring, useReducedMotion, MotionConfig } from "framer-motion";
 import { Wind, Gauge, Filter, Wrench, Settings2, Target, Eye, Globe2, ClipboardCheck, Compass, Droplets, ChevronDown, MapPin, MessagesSquare, Factory, Headset } from "lucide-react";
+import { openQuotePopup } from "@/Components/openQuotePopup";
 
 const h2 = "text-2xl font-bold text-center text-sky-950 sm:text-3xl md:text-4xl";
 
@@ -104,7 +105,7 @@ export default function AboutUs() {
       <main className="overflow-x-clip bg-gray-50 text-slate-700">
         {/* Hero */}
         <section className="relative overflow-hidden bg-gradient-to-br from-sky-200 via-sky-100 to-white px-4 py-10 sm:px-6 md:py-20">
-          <div className="relative mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
+<div className="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2 lg:gap-12">
             <motion.div className="text-center lg:text-left" initial="hidden" animate="show" transition={{ staggerChildren: 0.15 }}>
               <motion.h1 variants={rise} className="text-3xl font-bold leading-tight tracking-tight text-sky-950 sm:text-4xl md:text-5xl">
                 About EutAir Equipments LLP and VAYU
@@ -118,12 +119,12 @@ export default function AboutUs() {
               </motion.p>
               <motion.div variants={rise} className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-4 lg:justify-start">
                 <a href="#vayu" className="rounded-full bg-orange-600 px-7 py-3 font-semibold text-white hover:bg-orange-700">Explore VAYU compressors</a>
-                <a href="/contact-us" className="rounded-full border-2 border-sky-900 px-7 py-3 font-semibold text-sky-950 hover:bg-sky-900 hover:text-white">Contact our team</a>
+                <button type="button" onClick={openQuotePopup} className="rounded-full border-2 border-sky-900 px-7 py-3 font-semibold text-sky-950 hover:bg-sky-900 hover:text-white">Contact our team</button>
               </motion.div>
             </motion.div>
 
             {/* Photo inside a turning gauge ring */}
-            <div className="relative mx-auto aspect-square w-full max-w-[20rem] sm:max-w-md lg:max-w-lg">
+          <div className="relative order-first mx-auto aspect-square w-full max-w-[20rem] sm:max-w-md lg:order-last lg:max-w-lg">
               <motion.svg
                 aria-hidden
                 viewBox="0 0 200 200"
@@ -153,24 +154,65 @@ export default function AboutUs() {
           </div>
         </section>
 
-        {/* VAYU */}
-        <section id="vayu" className="scroll-mt-24 bg-white px-4 py-10 sm:px-6 md:py-14">
-          <div className="mx-auto max-w-7xl">
-            <h2 className={h2}>About VAYU air compressors</h2>
-            <div className="mt-4 space-y-3 leading-7">
-              <p className="text-center">VAYU is an air compressor brand introduced by ELGi for industrial users and growing manufacturing businesses in India. The range is positioned to meet everyday compressed air requirements in factories, fabrication units, workshops and other industrial environments.</p>
-            </div>
-            <div className="mt-10 grid gap-4 lg:grid-cols-3">
-              {vayuTypes.map(({ icon: Icon, name, text, card }) => (
-                <article key={name} className={`rounded-3xl p-6 sm:p-8 ${card}`}>
-                  <Icon size={34} aria-hidden />
-                  <h3 className="mt-6 text-xl font-semibold">{name}</h3>
-                  <p className="mt-3 leading-7">{text}</p>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
+     
+{/* VAYU */}
+<section
+  id="vayu"
+  className="scroll-mt-24 bg-white px-4 py-10 sm:px-6 md:py-14"
+>
+  <div className="mx-auto max-w-7xl">
+
+    <h2 className={h2}>About VAYU air compressors</h2>
+
+    <div className="mt-4 space-y-3 leading-7">
+      <p className="text-center">
+        VAYU is an air compressor brand introduced by ELGi for industrial users and growing manufacturing businesses in India. The range is positioned to meet everyday compressed air requirements in factories, fabrication units, workshops and other industrial environments.
+      </p>
+    </div>
+
+    {/* Mobile Slider */}
+    <div className="mt-10 -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-5 scrollbar-hide sm:hidden">
+      {vayuTypes.map(({ icon: Icon, name, text, card }) => (
+        <article
+          key={name}
+          className={`min-w-[85%] snap-center rounded-3xl p-6 ${card}`}
+        >
+          <Icon size={34} aria-hidden />
+
+          <h3 className="mt-6 text-xl font-semibold">
+            {name}
+          </h3>
+
+          <p className="mt-3 leading-7">
+            {text}
+          </p>
+        </article>
+      ))}
+    </div>
+
+    {/* Tablet and Desktop Grid */}
+    <div className="mt-10 hidden gap-4 sm:grid sm:grid-cols-2 lg:grid-cols-3">
+      {vayuTypes.map(({ icon: Icon, name, text, card }) => (
+        <article
+          key={name}
+          className={`rounded-3xl p-6 sm:p-8 ${card}`}
+        >
+          <Icon size={34} aria-hidden />
+
+          <h3 className="mt-6 text-xl font-semibold">
+            {name}
+          </h3>
+
+          <p className="mt-3 leading-7">
+            {text}
+          </p>
+        </article>
+      ))}
+    </div>
+
+  </div>
+</section>
+
 
         {/* Mission and vision */}
         <section className="bg-white px-4 pb-10 sm:px-6">
@@ -188,19 +230,54 @@ export default function AboutUs() {
           </div>
         </section>
 
-        {/* Services */}
-        <section className="bg-gray-100 px-4 py-10 sm:px-6 md:py-14 lg:px-20">
-          <h2 className={h2}>Our industrial products and services</h2>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
-            {services.map(({ icon: Icon, name, text, span }) => (
-              <motion.article key={name} whileHover={{ y: -6 }} className={`rounded-3xl p-6 sm:p-8 ${span}`}>
-                <Icon size={34} aria-hidden />
-                <h3 className="mt-8 text-xl font-semibold">{name}</h3>
-                <p className="mt-2 leading-7">{text}</p>
-              </motion.article>
-            ))}
-          </div>
-        </section>
+       
+{/* Services */}
+<section className="bg-gray-100 px-4 py-10 sm:px-6 md:py-14 lg:px-20">
+  <h2 className={h2}>Our industrial products and services</h2>
+
+  {/* Mobile Slider */}
+  <div className="mt-10 -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-5 sm:hidden">
+    {services.map(({ icon: Icon, name, text, span }) => (
+      <motion.article
+        key={name}
+        whileTap={{ scale: 0.98 }}
+        className={`min-w-[85%] snap-center rounded-3xl p-6 ${span}`}
+      >
+        <Icon size={34} aria-hidden />
+
+        <h3 className="mt-8 text-xl font-semibold">
+          {name}
+        </h3>
+
+        <p className="mt-2 leading-7">
+          {text}
+        </p>
+      </motion.article>
+    ))}
+  </div>
+
+  {/* Tablet and Desktop Grid */}
+  <div className="mt-10 hidden gap-4 sm:grid sm:grid-cols-2 lg:grid-cols-6">
+    {services.map(({ icon: Icon, name, text, span }) => (
+      <motion.article
+        key={name}
+        whileHover={{ y: -6 }}
+        className={`rounded-3xl p-6 sm:p-8 ${span}`}
+      >
+        <Icon size={34} aria-hidden />
+
+        <h3 className="mt-8 text-xl font-semibold">
+          {name}
+        </h3>
+
+        <p className="mt-2 leading-7">
+          {text}
+        </p>
+      </motion.article>
+    ))}
+  </div>
+</section>
+
 
         {/* Approach */}
         <section className="bg-white px-4 py-10 sm:px-6 md:py-14">
@@ -224,23 +301,52 @@ export default function AboutUs() {
           </div>
         </section>
 
-        {/* Why EutAir */}
-        <section className="mx-auto max-w-7xl px-4 py-10 sm:px-6 md:py-14">
-          <div className="mx-auto max-w-3xl text-center">
-            <h2 className={h2}>Why work with EutAir?</h2>
-            <p className="mt-4 leading-8">We believe good industrial equipment selection starts with understanding the customer’s application. Whether you need a new VAYU compressor or support for a wider engineering project, we can discuss the practical requirements before establishing the next step.</p>
-          </div>
-          <ul className="mt-10 flex flex-wrap justify-center gap-4">
-            {reasons.map(([Icon, text]) => (
-              <li key={text} className="group w-full rounded-3xl bg-white p-7 text-center ring-1 ring-sky-200 transition hover:-translate-y-1 hover:shadow-xl hover:shadow-sky-900/10 sm:w-[calc(50%-0.5rem)] lg:w-[calc(33.333%-0.7rem)]">
-                <span className="inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-100 text-orange-600 transition group-hover:bg-orange-600 group-hover:text-white">
-                  <Icon size={30} aria-hidden />
-                </span>
-                <p className="mt-5 leading-7">{text}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
+      
+{/* Why EutAir */}
+<section className="mx-auto max-w-7xl px-4 py-10 sm:px-6 md:py-14">
+
+  <div className="mx-auto max-w-3xl text-center">
+    <h2 className={h2}>Why work with EutAir?</h2>
+
+    <p className="mt-4 leading-8 hidden md:block">
+      We believe good industrial equipment selection starts with understanding the customer’s application. Whether you need a new VAYU compressor or support for a wider engineering project, we can discuss the practical requirements before establishing the next step.
+    </p>
+  </div>
+
+  {/* Mobile Slider */}
+  <ul className="mt-10 -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-5 sm:hidden">
+    {reasons.map(([Icon, text]) => (
+      <li
+        key={text}
+        className="group flex min-w-[85%] snap-center flex-col items-center rounded-3xl bg-white p-7 text-center ring-1 ring-sky-200 transition hover:shadow-xl hover:shadow-sky-900/10"
+      >
+        <span className="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-sky-100 text-orange-600 transition group-hover:bg-orange-600 group-hover:text-white">
+          <Icon size={30} aria-hidden />
+        </span>
+
+        <p className="mt-5 leading-7">{text}</p>
+      </li>
+    ))}
+  </ul>
+
+  {/* Tablet and Desktop Grid */}
+  <ul className="mt-10 hidden flex-wrap justify-center gap-4 sm:flex">
+    {reasons.map(([Icon, text]) => (
+      <li
+        key={text}
+        className="group w-full rounded-3xl bg-white p-7 text-center ring-1 ring-sky-200 transition hover:-translate-y-1 hover:shadow-xl hover:shadow-sky-900/10 sm:w-[calc(50%-0.5rem)] lg:w-[calc(33.333%-0.7rem)]"
+      >
+        <span className="inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-100 text-orange-600 transition group-hover:bg-orange-600 group-hover:text-white">
+          <Icon size={30} aria-hidden />
+        </span>
+
+        <p className="mt-5 leading-7">{text}</p>
+      </li>
+    ))}
+  </ul>
+
+</section>
+
 
         {/* FAQ and contact */}
         <section className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 md:py-14 lg:grid-cols-[3fr_2fr]">
@@ -262,7 +368,7 @@ export default function AboutUs() {
           <div className="flex flex-col items-center justify-center rounded-3xl bg-gradient-to-br from-sky-200 via-sky-100 to-white p-6 text-center ring-1 ring-sky-200 sm:p-8 lg:sticky lg:top-24 lg:self-start lg:py-16">
             <h2 className={h2}>Discuss your requirement</h2>
             <p className="mt-4 leading-8">Tell us about your air demand, equipment and site, and we will talk through the next step.</p>
-            <a href="/contact-us" className="mt-8 inline-block rounded-full bg-orange-600 px-8 py-3 font-semibold text-white hover:bg-orange-700">Contact our team</a>
+            <button type="button" onClick={openQuotePopup} className="mt-8 inline-block rounded-full bg-orange-600 px-8 py-3 font-semibold text-white hover:bg-orange-700">Contact our team</button>
           </div>
         </section>
       </main>

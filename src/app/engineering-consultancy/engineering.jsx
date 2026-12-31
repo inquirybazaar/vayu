@@ -720,7 +720,7 @@ export default function Engineering() {
 
                     {i === 2 && (
                       <Link
-                        href="/services/air-audit"
+                        href="/air-audit"
                         className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-orange-600 transition hover:gap-3"
                       >
                         Explore Compressed Air Audit

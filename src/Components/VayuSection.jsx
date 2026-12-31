@@ -411,15 +411,7 @@ function ProductRange() {
         3-Year Warranty
       </div>
 
-      <div
-        style={{
-          fontSize: 12,
-          color: "#637789",
-          lineHeight: 1.5,
-        }}
-      >
-        On Motor & Airend
-      </div>
+     
     </div>
 
     <div
