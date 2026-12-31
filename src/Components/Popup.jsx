@@ -5,7 +5,7 @@ import { motion, MotionConfig } from "framer-motion";
 import { X, Send } from "lucide-react";
 import { submitEnquiry } from "./submitEnquiry";
 
-const EMAIL = "sales@eutair.com";
+const EMAIL = "support@eutair.com";
 const HERO_IMG = "/machine%20(4).webp";
 
 const field = "w-full rounded-2xl border border-sky-200 bg-white px-4 py-3 text-base text-slate-800 focus:outline-none focus:ring-4 focus:ring-orange-300";

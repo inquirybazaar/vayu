@@ -71,14 +71,14 @@ const CONTACTS = [
   },
   {
     Icon: Phone,
-    text: "+91 9717159766",
-    href: "tel:+919717159766",
+    text: "+91 9582911766",
+    href: "tel:+919582911766",
     show: "flex",
   },
   {
     Icon: Mail,
-    text: "sales@eutair.com",
-    href: "mailto:sales@eutair.com",
+    text: "support@eutair.com",
+    href: "mailto:support@eutair.com",
     show: "flex",
   },
 ];
@@ -446,19 +446,19 @@ className="relative flex items-center gap-1 whitespace-nowrap py-4 text-[16px] f
               <div className="mt-6 space-y-3 rounded-xl bg-[#F0F7FF] p-4 text-xs text-[#0c2a52] sm:text-sm">
 
                 <a
-                  href="tel:+919717159766"
+                  href="tel:+919582911766"
                   className="flex items-center gap-3"
                 >
                   <Phone className="h-4 w-4 shrink-0 text-[#078bef]" />
-                  +91 9717159766
+                  +91 9582911766
                 </a>
 
                 <a
-                  href="mailto:sales@eutair.com"
+                  href="mailto:support@eutair.com"
                   className="flex items-center gap-3"
                 >
                   <Mail className="h-4 w-4 shrink-0 text-[#078bef]" />
-                  sales@eutair.com
+                  support@eutair.com
                 </a>
 
                 <p className="flex items-start gap-3">

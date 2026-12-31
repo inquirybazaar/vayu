@@ -92,6 +92,7 @@ function modelRows(m) {
   // Compressor (fixed / variable)
   if (m.kw != null) {
     return [
+      ["Pressure (bar g)", m.bar ?? "—"],
       [m.minCfm ? "Full flow (CFM)" : "Flow (CFM)", flow(m.cfm)],
       ...(m.minCfm ? [["Min-speed flow (CFM)", flow(m.minCfm)]] : []),
       ["Noise", `${m.noise} dBA`],

@@ -41,7 +41,7 @@ Contact: ${phone}`;
 
       window.setTimeout(() => {
         window.open(
-          `https://wa.me/917669988825?text=${encodeURIComponent(whatsappText)}`,
+          `https://wa.me/919582911766?text=${encodeURIComponent(whatsappText)}`,
           "_blank",
           "noopener,noreferrer"
         );

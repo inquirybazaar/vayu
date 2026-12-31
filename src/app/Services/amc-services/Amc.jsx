@@ -22,9 +22,9 @@ const BG = {
   faq: { color: "bg-white", image: "" },
 };
 
-const PHONE = "+91 97171 59766";
+const PHONE = "+91 95829 11766";
 const WHATSAPP = "+91 95829 11766";
-const EMAIL = "sales@eutair.com";
+const EMAIL = "support@eutair.com";
 
 const tel = `tel:${PHONE.replace(/\s/g, "")}`;
 const wa = `https://wa.me/${WHATSAPP.replace(/\D/g, "")}`;

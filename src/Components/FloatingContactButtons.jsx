@@ -6,7 +6,7 @@ export default function FloatingContactButtons() {
   return (
     <div className=" fixed bottom-5 right-4 z-[70] flex flex-col gap-3 sm:bottom-6 sm:right-6 hidden md:block">
       <a
-        href="tel:+919717159766"
+        href="tel:+919582911766"
         aria-label="Call EutAir"
         title="Call us"
         className="group flex h-12 w-12 items-center justify-center rounded-full bg-red-600 text-white shadow-[0_8px_24px_rgba(10,99,201,.35)] transition hover:-translate-y-1 hover:bg-[#078bef] sm:h-14 sm:w-14"

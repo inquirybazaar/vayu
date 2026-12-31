@@ -133,7 +133,7 @@ export default function MobileStickyNav({
 
           {/* CALL */}
           <a
-            href="tel:+919717159766"
+            href="tel:+919582911766"
             onClick={() => handleCallClick({ source: "VAYU Mobile Navbar" })}
             className="flex h-full flex-col items-center justify-center gap-1 text-[#0b2a55]"
           >
@@ -143,7 +143,7 @@ export default function MobileStickyNav({
 
           {/* WHATSAPP */}
           <a
-            href="https://wa.me/919717159766"
+            href="https://wa.me/919582911766"
             onClick={() =>
               handleWhatsappClick({ source: "VAYU Mobile Navbar" })
             }

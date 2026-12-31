@@ -9,7 +9,7 @@ import {
   ArrowRight, Headphones, Settings, FileText,
 } from "lucide-react";
 
-const PHONES = ["+91 9717159766", "+91 9582911766"];
+const PHONES = ["+91 9582911766"];
 const EMAIL = "support@eutair.com";
 const ADDRESS =
   "T-3, Third Floor, Ansal Utility Tower, A 2 Block, Paschim Vihar, New Delhi-110063, Delhi, India";

@@ -19,9 +19,9 @@ export const products = {
       ],
     },
     contact: {
-      email: "sales@eutair.com",
-      phone: "+91 97171 59766",
-      tel: "+919717159766",
+      email: "support@eutair.com",
+      phone: "+91 95829 11766",
+      tel: "+919582911766",
       whatsapp: "919582911766",
     },
     hero: {
@@ -100,6 +100,7 @@ export const products = {
       {
         name: "SL 5",
         kw: 5,
+        bar: "7 / 8 / 9.5",
         cfm: [23, 22, 20, null],
         noise: 65,
         weight: 200,
@@ -109,6 +110,7 @@ export const products = {
       {
         name: "SL 7",
         kw: 7,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [40, 38, 27, 24],
         noise: 65,
         weight: 240,
@@ -118,6 +120,7 @@ export const products = {
       {
         name: "SL 11",
         kw: 11,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [68, 64, 55, 43],
         noise: 74,
         weight: 365,
@@ -127,6 +130,7 @@ export const products = {
       {
         name: "SL 15",
         kw: 15,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [85, 80, 68, 58],
         noise: 74,
         weight: 385,
@@ -136,6 +140,7 @@ export const products = {
       {
         name: "SL 18",
         kw: 18,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [111, 104, 91, 65],
         noise: 76,
         weight: 395,
@@ -145,6 +150,7 @@ export const products = {
       {
         name: "SL 22",
         kw: 22,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [130, 127, 104, 83],
         noise: 76,
         weight: 415,
@@ -154,6 +160,7 @@ export const products = {
       {
         name: "SL 30",
         kw: 30,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [179, 163, 141, 125],
         noise: 76,
         weight: 590,
@@ -163,6 +170,7 @@ export const products = {
       {
         name: "SL 37",
         kw: 37,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [230, 222, 187, 154],
         noise: 76,
         weight: 665,
@@ -172,6 +180,7 @@ export const products = {
       {
         name: "SL 45",
         kw: 45,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [280, 265, 234, 185],
         noise: 76,
         weight: 830,
@@ -181,8 +190,6 @@ export const products = {
     ],
     modelNote:
       "— = not listed for that pressure. Noise is ±3 dBA. Confirm the exact larger-model outlet designation with the current datasheet. Compare the 5–11, 15–22 and 30–45 kW groups as a starting point for smaller, medium and higher-volume requirements. Confirm dimensions (L × W × H) for the selected mounting configuration. Specifications may change.",
-    sizingNote:
-      "Start with the CFM required by machines that operate at the same time. Add realistic allowances for leakage, peak usage and planned growth. Check the pressure needed at each machine, allowing for losses through pipes, filters and dryers.",
     uses: [
       [
         "Metal fabrication and engineering",
@@ -205,8 +212,6 @@ export const products = {
         "Providing air for service tools, tyre inflation and spray equipment with suitable air treatment.",
       ],
     ],
-    system:
-      "Pair the compressor with a VAYU air receiver to provide storage and a VAYU refrigerated air dryer to reduce moisture. Downstream line filters can reduce particles and oil carryover according to the air quality required at the point of use. Each component must be sized for its actual operating conditions. If air use changes substantially between shifts or during machine idle periods, also explore our variable-speed screw air compressors. ",
     compare: [
       ["Motor speed", "Constant", "Changes with demand"],
       ["Best for", "Steady air use", "Air use that rises and falls"],
@@ -259,9 +264,9 @@ export const products = {
       ],
     },
     contact: {
-      email: "sales@eutair.com",
-      phone: "+91 97171 59766",
-      tel: "+919717159766",
+      email: "support@eutair.com",
+      phone: "+91 95829 11766",
+      tel: "+919582911766",
       whatsapp: "919582911766",
     },
     hero: {
@@ -340,6 +345,7 @@ export const products = {
       {
         name: "SL 5V",
         kw: 5,
+        bar: "7 / 8 / 9.5",
         cfm: [23, 22, 20, null],
         minCfm: [9, 9, 8, null],
         noise: 65,
@@ -350,6 +356,7 @@ export const products = {
       {
         name: "SL 7V",
         kw: 7,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [40, 38, 27, 24],
         minCfm: [16, 15, 11, 10],
         noise: 65,
@@ -360,6 +367,7 @@ export const products = {
       {
         name: "SL 11V",
         kw: 11,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [68, 64, 55, 43],
         minCfm: [27, 27, 21, 17],
         noise: 74,
@@ -370,6 +378,7 @@ export const products = {
       {
         name: "SL 15V",
         kw: 15,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [85, 80, 68, 58],
         minCfm: [32, 30, 22, 18],
         noise: 74,
@@ -380,6 +389,7 @@ export const products = {
       {
         name: "SL 18V",
         kw: 18,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [111, 104, 91, 65],
         minCfm: [40, 36, 33, 27],
         noise: 76,
@@ -390,6 +400,7 @@ export const products = {
       {
         name: "SL 22V",
         kw: 22,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [130, 127, 104, 83],
         minCfm: [48, 45, 42, 32],
         noise: 76,
@@ -400,6 +411,7 @@ export const products = {
       {
         name: "SL 30V",
         kw: 30,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [179, 163, 141, 125],
         minCfm: [69, 62, 55, 49],
         noise: 76,
@@ -410,6 +422,7 @@ export const products = {
       {
         name: "SL 37V",
         kw: 37,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [230, 222, 187, 154],
         minCfm: [90, 85, 75, 62],
         noise: 76,
@@ -420,6 +433,7 @@ export const products = {
       {
         name: "SL 45V",
         kw: 45,
+        bar: "7 / 8 / 9.5 / 12.5",
         cfm: [280, 265, 234, 185],
         minCfm: [112, 109, 75, 62],
         noise: 76,
@@ -430,8 +444,6 @@ export const products = {
     ],
     modelNote:
       "— = rating not listed at that pressure. Values as published for VAYU SL-V models; specifications may change. Pressure-specific performance and drive operating range should be confirmed. Noise is ±3 dBA. Confirm the exact larger-model outlet designation with the current datasheet. Listed dimensions (L × W × H): SL 5V–7V 875 × 650 × 760 mm; SL 11V–22V 1170 × 775 × 965 mm; SL 30V–45V 1500 × 950 × 1200 mm. Listed BSP outlets: G ¾″ (5V–7V), G 1″ (11V–22V).",
-    sizingNote:
-      "Record actual air use: identify peak, average and low-demand periods across a normal production cycle. Determine required pressure, including losses between the compressor and the point of use. Check minimum airflow so the machine can operate efficiently during periods of lower demand. Plan the supporting system: review receiver storage, dryer capacity, pipe size and filtration. Consider coordination with other compressors where applicable. Actual energy savings depend on measured demand, pressure settings, the operating range and the equipment being compared. A VFD does not guarantee a specific percentage reduction in electricity costs.",
     uses: [
       [
         "Automotive and general engineering",
@@ -454,8 +466,6 @@ export const products = {
         "Facilities where machine schedules cause air usage to rise and fall.",
       ],
     ],
-    system:
-      "A fixed-speed model may suit a steady, near-full-load application. Evaluate VFD operation where consumption changes substantially. Compare purchase cost, electrical input, servicing and operating hours. Our compressed air audit services can help assess existing usage. Pair the selected compressor with a correctly sized VAYU air receiver, refrigerated air dryer and downstream line filters to support stable supply and the required air quality.",
     compare: [
       ["Motor speed", "Constant", "Changes with demand"],
       ["Best for", "Steady air use", "Air use that rises and falls"],
@@ -486,7 +496,7 @@ export const products = {
     ],
     quote: {
       title: "Find the Right Variable-Speed Compressor",
-      text: "Talk to our New Delhi team to compare fixed-speed and VFD options for your production pattern. Call +91 97171 59766 / WhatsApp +91 95829 11766 / sales@eutair.com",
+      text: "Talk to our New Delhi team to compare fixed-speed and VFD options for your production pattern. Call / WhatsApp +91 95829 11766 / support@eutair.com",
     },
   },
 
@@ -510,9 +520,9 @@ export const products = {
       ],
     },
     contact: {
-      email: "sales@eutair.com",
-      phone: "+91 97171 59766",
-      tel: "+919717159766",
+      email: "support@eutair.com",
+      phone: "+91 95829 11766",
+      tel: "+919582911766",
       whatsapp: "919582911766",
     },
     hero: {
@@ -652,8 +662,6 @@ export const products = {
     ],
     modelNote:
       "Manufacturer-listed inlet flow and dimensions. Specifications may change; the published table does not specify dryer correction factors, operating pressure or rating conditions. Confirm pressure, power supply and temperature limits for the selected installation.",
-    sizingNote:
-      "Airflow capacity: check compressor delivery at the required pressure, including any simultaneous supply from other machines. Inlet air temperature: hotter compressed air generally increases the load on the dryer — select using the applicable manufacturer's correction factors. Ambient temperature: a warm compressor room can reduce effective drying capacity. Allow proper cooling airflow and service access. Operating pressure: check compatibility with the pressure of the complete air system. Required air quality: establish the pressure dew point necessary at the point of use, not merely the compressor room.",
     uses: [
       [
         "Fabrication and automotive workshops",
@@ -676,8 +684,6 @@ export const products = {
         "Support dry-air requirements across production utility systems.",
       ],
     ],
-    system:
-      "Pair the dryer with a screw air compressor, suitable air receiver and downstream filters. The arrangement depends on air quality needs, demand peaks and pressure losses. A desiccant dryer may be more suitable where very low dew points are required. Food, pharmaceutical and product-contact applications require separate air purity evaluation; a refrigerated dryer alone does not establish compliance.",
     compare: [
       ["Method", "Cooling & condensation", "Adsorbent material"],
       ["Typical dew point", "Around +3°C PDP", "Much lower (e.g. −40°C)"],
@@ -708,7 +714,7 @@ export const products = {
     ],
     quote: {
       title: "Request a VAYU DR Series Quote",
-      text: "Tell our New Delhi team about your compressor output, pressure, inlet temperature and moisture concerns. We can discuss a dryer and filtration arrangement suited to your plant. Call +91 97171 59766 / WhatsApp +91 95829 11766 / sales@eutair.com",
+      text: "Tell our New Delhi team about your compressor output, pressure, inlet temperature and moisture concerns. We can discuss a dryer and filtration arrangement suited to your plant. Call / WhatsApp +91 95829 11766 / support@eutair.com",
     },
   },
 
@@ -732,9 +738,9 @@ export const products = {
       ],
     },
     contact: {
-      email: "sales@eutair.com",
-      phone: "+91 97171 59766",
-      tel: "+919717159766",
+      email: "support@eutair.com",
+      phone: "+91 95829 11766",
+      tel: "+919582911766",
       whatsapp: "919582911766",
     },
     hero: {
@@ -847,8 +853,6 @@ export const products = {
     ],
     modelNote:
       "WP = working pressure; H × Ø = height × diameter. Verify the manufacturer-approved vessel drawing, operating conditions and documentation before ordering. Specifications may change. Dimensions, weight and wall thickness differ between pressure variants. Before installation, confirm the approved drawing, vessel data plate, connection details and inspection documents for the selected tank.",
-    sizingNote:
-      "Size the receiver around extra airflow, duration of peak demand, permitted pressure drop and compressor response, not motor power alone. Match the vessel pressure rating to the installation. Have a qualified installer confirm support, protective devices, condensate management and inspection requirements. An air receiver does not produce additional compressed air — if consumption consistently exceeds compressor capacity, a larger receiver cannot resolve the underlying shortfall on its own.",
     uses: [
       [
         "Manufacturing and engineering plants",
@@ -871,8 +875,6 @@ export const products = {
         "Providing central or appropriately located storage in a compressed air network.",
       ],
     ],
-    system:
-      "An air receiver upstream of a dryer is often called a wet receiver. Some condensate may collect as air cools inside it. Storage downstream of air treatment holds already treated air and can help provide a reserve for short demand surges. ",
     compare: [
       ["Location", "Upstream of dryer (wet)", "Downstream of treatment (dry)"],
       ["Air quality", "May collect condensate", "Holds already treated air"],
@@ -903,7 +905,7 @@ export const products = {
     ],
     quote: {
       title: "Get a Quote for Your VAYU Air Receiver",
-      text: "Share your compressor capacity, pressure, demand pattern and site layout with EutAir. Our New Delhi team can discuss suitable 500-litre or 1,000-litre options and supporting system equipment. Call +91 97171 59766 / WhatsApp +91 95829 11766 / sales@eutair.com",
+      text: "Share your compressor capacity, pressure, demand pattern and site layout with EutAir. Our New Delhi team can discuss suitable 500-litre or 1,000-litre options and supporting system equipment. Call / WhatsApp +91 95829 11766 / support@eutair.com",
     },
   },
 
@@ -927,9 +929,9 @@ export const products = {
       ],
     },
     contact: {
-      email: "sales@eutair.com",
-      phone: "+91 97171 59766",
-      tel: "+919717159766",
+      email: "support@eutair.com",
+      phone: "+91 95829 11766",
+      tel: "+919582911766",
       whatsapp: "919582911766",
     },
     hero: {
@@ -1072,8 +1074,6 @@ export const products = {
     ],
     modelNote:
       "The manufacturer lists housing dimensions as A, B and H; refer to the model drawing for interpretation. Specifications may change. All listed housing sizes have a maximum operating pressure of 16 bar. The flow figures are specified at 7 bar. Confirm corrected flow capacity, inlet temperature, element grade, differential pressure and compatibility with the selected installation.",
-    sizingNote:
-      "Do not select by connection size alone. An undersized housing can increase pressure loss; an unsuitable grade may not address the contamination. A typical arrangement may use a pre-filter to protect a refrigerated air dryer and additional downstream filtration. Monitor filter pressure difference and follow manufacturer replacement instructions. Listed oil carryover figures do not guarantee oil-free air or a particular ISO 8573-1 class at the point of use; sensitive processes require separate verification.",
     uses: [
       [
         "General engineering and workshops",
@@ -1092,8 +1092,6 @@ export const products = {
         "Select staged treatment according to the needs of each distribution line.",
       ],
     ],
-    system:
-      "A typical arrangement may use a pre-filter to protect a refrigerated air dryer and additional downstream filtration. Dryers control moisture vapour, filters target selected contaminants, and carbon treatment needs suitable upstream treatment. Pair VAYU line filters with a VAYU compressor, air receiver and refrigerated dryer according to the required air quality.",
     compare: [
       ["Grade", "FP pre-filter", "FF fine filter", "FC carbon"],
       ["Particle rating", "1 micron", "0.1 micron", "—"],
@@ -1125,7 +1123,7 @@ export const products = {
     ],
     quote: {
       title: "Request a Quote for VAYU Downstream Filters",
-      text: "Discuss your air treatment requirement with EutAir in New Delhi. We can help shortlist a suitable filter and evaluate companion VAYU refrigerated air dryers for your system. Call +91 97171 59766 / WhatsApp +91 95829 11766 / sales@eutair.com",
+      text: "Discuss your air treatment requirement with EutAir in New Delhi. We can help shortlist a suitable filter and evaluate companion VAYU refrigerated air dryers for your system. Call / WhatsApp +91 95829 11766 / support@eutair.com",
     },
   },
 };
