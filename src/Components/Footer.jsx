@@ -13,10 +13,17 @@ import {
 const quickLinks = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about-us" },
-    { label: "Products", href: "/products" },
-      { label: "Blogs", href: "/blogs" },
+  { label: "Products", href: "/products" },
+  { label: "Blogs", href: "/blogs" },
   { label: "Contact", href: "/contact-us" },
+];
 
+const productLinks = [
+  { label: "Fixed-Speed Screw Compressors", href: "/products/fixed-speed" },
+  { label: "Variable-Speed Screw Compressors", href: "/products/variable-speed" },
+  { label: "Refrigerated Air Dryers", href: "/products/air-dryer" },
+  { label: "Air Receivers", href: "/products/air-receiver" },
+  { label: "Downstream Line Filters", href: "/products/line-filter" },
 ];
 
 const galleryImages = [
@@ -26,11 +33,70 @@ const galleryImages = [
 ];
 
 const socialLinks = [
-  { label: "LinkedIn", mark: "in", href: "https://www.linkedin.com/company/eutairequipments/" },
-  { label: "Facebook", mark: "f", href: "https://www.facebook.com/eutairequipmentsllp" },
-  { label: "WhatsApp", mark: "W", href: "https://wa.me/919582911766" },
-  { label: "Instagram", mark: "◎", href: "https://www.instagram.com/eutairequipments" },
-  { label: "YouTube", mark: "▶", href: "https://www.youtube.com/@eutairequipments1359" },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/company/eutairequipments/",
+    bg: "#0a66c2",
+    icon: (
+      <path
+        fill="#fff"
+        d="M5 9h3v10H5zM6.5 4.5a1.8 1.8 0 110 3.6 1.8 1.8 0 010-3.6zM10 9h2.9v1.4c.5-.9 1.6-1.6 3-1.6 2.3 0 3.1 1.5 3.1 3.9V19h-3v-5.6c0-1.2-.2-2.1-1.4-2.1-1.3 0-1.6 1-1.6 2.2V19h-3z"
+      />
+    ),
+  },
+  {
+    label: "Facebook",
+    href: "https://www.facebook.com/eutairequipmentsllp",
+    bg: "#1155d4",
+    icon: (
+      <path
+        fill="#fff"
+        d="M13.2 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.6V3.7c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.3H7.6V13h2.6v8z"
+      />
+    ),
+  },
+  {
+    label: "WhatsApp",
+    href: "https://wa.me/919582911766",
+    bg: "#05b31c",
+    icon: (
+      <>
+        <path
+          fill="none"
+          stroke="#fff"
+          strokeWidth="1.7"
+          d="M4 20l1.2-4A8.2 8.2 0 1112 20.2a8 8 0 01-4-1z"
+        />
+        <path
+          fill="#fff"
+          d="M9 7.8c.3-.2.8-.3 1 .2l.8 1.9-.7 1c.7 1.4 1.7 2.4 3.2 3l.8-.9 1.9.9c0 1-.6 1.9-1.8 2-2.6.2-6.2-3.3-6.2-6 0-.9.4-1.7 1-2.1z"
+        />
+      </>
+    ),
+  },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/eutairequipments",
+    bg: "linear-gradient(45deg,#fdb515,#e1306c 50%,#6a34c9)",
+    icon: (
+      <g fill="none" stroke="#fff" strokeWidth="1.8">
+        <rect x="4.5" y="4.5" width="15" height="15" rx="4.5" />
+        <circle cx="12" cy="12" r="3.5" />
+        <path d="M16.3 7.7h.01" strokeLinecap="round" />
+      </g>
+    ),
+  },
+  {
+    label: "YouTube",
+    href: "https://www.youtube.com/@eutairequipments1359",
+    bg: "#e0182d",
+    icon: (
+      <>
+        <rect x="3.5" y="6.5" width="17" height="11" rx="3.5" fill="#fff" />
+        <path fill="#e0182d" d="M10 9.3l5 2.7-5 2.7z" />
+      </>
+    ),
+  },
 ];
 
 function FooterLink({ href, children }) {
@@ -104,16 +170,19 @@ New Delhi, Delhi - 110063
             <div>
               <h3 className="mb-3 text-sm font-extrabold tracking-wide">FOLLOW US</h3>
               <div className="flex gap-2">
-                {socialLinks.map(({ label, mark, href }) => (
+                {socialLinks.map(({ label, icon, href, bg }) => (
                   <a
                     key={label}
                     href={href}
                     aria-label={label}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex h-9 w-9 items-center justify-center bg-[#252c39] text-sm font-extrabold text-white transition hover:bg-[#75caff] hover:text-[#10141f]"
+                    style={{ background: bg }}
+                    className="grid h-9 w-9 shrink-0 place-items-center rounded-full shadow-md transition hover:-translate-y-1"
                   >
-                    {mark}
+                    <svg viewBox="0 0 24 24" className="h-[70%] w-[70%]" aria-hidden="true">
+                      {icon}
+                    </svg>
                   </a>
                 ))}
               </div>
@@ -136,7 +205,7 @@ New Delhi, Delhi - 110063
           <div>
             <h3 className="mb-5 text-base font-extrabold">OUR PRODUCTS</h3>
             <ul className="space-y-2">
-              {quickLinks.slice(1, 6).map((item) => (
+              {productLinks.map((item) => (
                 <li key={item.label}>
                   <FooterLink href={item.href}>{item.label}</FooterLink>
                 </li>

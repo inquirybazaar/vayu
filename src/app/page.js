@@ -11,6 +11,10 @@ import Clint from "@/Components/Client";
 import Testimonials from "@/Components/Testimonials";
 import VayuSections from "@/Components/VayuSection";
 
+export const metadata = {
+  title: "VAYU Screw Air Compressor Supplier in India | EutAir",
+  description: "Compare VAYU fixed-speed and variable-speed screw air compressors, dryers, filters and air receivers. Contact EutAir in New Delhi for sizing help and a quote.",
+};
 
 export default function Home() {
   return (
