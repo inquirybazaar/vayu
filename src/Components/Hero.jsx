@@ -84,8 +84,7 @@ export default function VayuHero({
   return (
     <section
       ref={sectionRef}
-      className="relative isolate flex h-[75svh] min-h-[520px] max-h-[850px] flex-col overflow-hidden bg-[#f4f5f6] text-[#222] sm:h-[78svh] sm:min-h-[580px] lg:h-[80vh] lg:min-h-[620px]"
-    >
+className="relative isolate flex h-[58svh] min-h-[400px] max-h-[850px] flex-col overflow-hidden bg-[#f4f5f6] text-[#222] sm:h-[70svh] sm:min-h-[520px] lg:h-[80vh] lg:min-h-[620px]"    >
       {/* Background pattern */}
       <svg
         aria-hidden="true"
