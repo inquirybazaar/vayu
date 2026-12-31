@@ -151,15 +151,41 @@ export default function WhyChooseSlider({ image = "/VAYU about.webp" }) {
 
             <div className="mt-6 h-[3px] w-20 rounded-full bg-[#F54A00]" />
 
-            <div className="relative mt-4 overflow-hidden rounded-[1.8rem] border border-white/80 bg-gradient-to-br from-[#e0f1fb] via-[#f8fcff] to-[#d6eaf7] p-3 shadow-[0_20px_55px_rgba(13,68,105,0.1)] sm:p-3">
-              <div className="absolute -right-10 -top-12 h-44 w-44 rounded-full border border-[#9bcce8]/50" />
-              <div className="absolute -right-2 -top-4 h-28 w-28 rounded-full border border-[#9bcce8]/40" />
-              <img
-                src={image}
-                alt="VAYU screw air compressor"
-                className="relative z-10 mx-auto max-h-[390px] w-full object-contain drop-shadow-[0_22px_18px_rgba(15,48,70,0.18)]"
-              />
-            </div>
+          {/* LEFT IMAGE WITH ELGi BRAND BADGE */}
+<div className="relative mt-4 overflow-hidden rounded-[1.8rem] border border-white/80 bg-gradient-to-br from-[#e0f1fb] via-[#f8fcff] to-[#d6eaf7] p-3 pb-16 shadow-[0_20px_55px_rgba(13,68,105,0.1)] sm:p-3 sm:pb-20">
+
+  {/* Background Circles */}
+  <div className="absolute -right-10 -top-12 h-44 w-44 rounded-full border border-[#9bcce8]/50" />
+
+  <div className="absolute -right-2 -top-4 h-28 w-28 rounded-full border border-[#9bcce8]/40" />
+
+  {/* Compressor Image */}
+  <img
+    src={image}
+    alt="VAYU screw air compressor"
+    className="relative z-10 mx-auto max-h-[390px] w-full object-contain drop-shadow-[0_22px_18px_rgba(15,48,70,0.18)]"
+  />
+
+ {/* ELGi BRAND BADGE - LEFT BOTTOM */}
+<div className="absolute bottom-3 left-3 z-20 sm:bottom-4 sm:left-4">
+  <div className="flex items-center gap-2 rounded-2xl border border-[#dceaf2] bg-white px-4 py-2.5 shadow-[0_8px_25px_rgba(16,43,64,0.16)] sm:px-6 sm:py-3">
+
+    <span className="h-8 w-1.5 -skew-x-12 bg-[#F54A00] sm:h-10" />
+
+    <div className="flex items-center gap-2">
+      <span className="text-xs italic text-[#526b7c] sm:text-sm">
+        A Brand of
+      </span>
+
+      <span className="text-2xl font-black tracking-tight text-[#102b40] sm:text-3xl">
+        ELGi
+      </span>
+    </div>
+
+  </div>
+</div>
+
+</div>
           </motion.div>
 
           <div

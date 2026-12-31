@@ -241,6 +241,22 @@ const locations = [
       {
         "label": "YEIDA, Yamuna Expressway",
         "href": "#vayu-air-compressor-yeida-yamuna-expressway"
+      },
+      {
+        "label": "Aligarh",
+        "href": "#vayu-air-compressor-aligarh"
+      },
+      {
+        "label": "Hathras & Mathura",
+        "href": "#vayu-air-compressor-hathras-mathura"
+      },
+      {
+        "label": "Firozabad",
+        "href": "#vayu-air-compressor-firozabad"
+      },
+      {
+        "label": "Agra",
+        "href": "#vayu-air-compressor-agra"
       }
     ]
   },
@@ -465,6 +481,22 @@ const locations = [
       {
         "label": "YEIDA, Yamuna Expressway",
         "href": "#vayu-air-compressor-yeida-yamuna-expressway"
+      },
+      {
+        "label": "Aligarh",
+        "href": "#vayu-air-compressor-aligarh"
+      },
+      {
+        "label": "Hathras & Mathura",
+        "href": "#vayu-air-compressor-hathras-mathura"
+      },
+      {
+        "label": "Firozabad",
+        "href": "#vayu-air-compressor-firozabad"
+      },
+      {
+        "label": "Agra",
+        "href": "#vayu-air-compressor-agra"
       }
     ]
   },
@@ -682,6 +714,22 @@ const locations = [
       {
         "label": "YEIDA, Yamuna Expressway",
         "href": "#vayu-air-compressor-yeida-yamuna-expressway"
+      },
+      {
+        "label": "Aligarh",
+        "href": "#vayu-air-compressor-aligarh"
+      },
+      {
+        "label": "Hathras & Mathura",
+        "href": "#vayu-air-compressor-hathras-mathura"
+      },
+      {
+        "label": "Firozabad",
+        "href": "#vayu-air-compressor-firozabad"
+      },
+      {
+        "label": "Agra",
+        "href": "#vayu-air-compressor-agra"
       }
     ]
   },
@@ -909,6 +957,22 @@ const locations = [
       {
         "label": "YEIDA, Yamuna Expressway",
         "href": "#vayu-air-compressor-yeida-yamuna-expressway"
+      },
+      {
+        "label": "Aligarh",
+        "href": "#vayu-air-compressor-aligarh"
+      },
+      {
+        "label": "Hathras & Mathura",
+        "href": "#vayu-air-compressor-hathras-mathura"
+      },
+      {
+        "label": "Firozabad",
+        "href": "#vayu-air-compressor-firozabad"
+      },
+      {
+        "label": "Agra",
+        "href": "#vayu-air-compressor-agra"
       }
     ]
   },
@@ -1128,6 +1192,22 @@ const locations = [
       {
         "label": "YEIDA, Yamuna Expressway",
         "href": "#vayu-air-compressor-yeida-yamuna-expressway"
+      },
+      {
+        "label": "Aligarh",
+        "href": "#vayu-air-compressor-aligarh"
+      },
+      {
+        "label": "Hathras & Mathura",
+        "href": "#vayu-air-compressor-hathras-mathura"
+      },
+      {
+        "label": "Firozabad",
+        "href": "#vayu-air-compressor-firozabad"
+      },
+      {
+        "label": "Agra",
+        "href": "#vayu-air-compressor-agra"
       }
     ]
   },
@@ -1344,6 +1424,22 @@ const locations = [
       {
         "label": "YEIDA, Yamuna Expressway",
         "href": "#vayu-air-compressor-yeida-yamuna-expressway"
+      },
+      {
+        "label": "Aligarh",
+        "href": "#vayu-air-compressor-aligarh"
+      },
+      {
+        "label": "Hathras & Mathura",
+        "href": "#vayu-air-compressor-hathras-mathura"
+      },
+      {
+        "label": "Firozabad",
+        "href": "#vayu-air-compressor-firozabad"
+      },
+      {
+        "label": "Agra",
+        "href": "#vayu-air-compressor-agra"
       }
     ]
   },
@@ -1559,6 +1655,22 @@ const locations = [
       {
         "label": "YEIDA, Yamuna Expressway",
         "href": "#vayu-air-compressor-yeida-yamuna-expressway"
+      },
+      {
+        "label": "Aligarh",
+        "href": "#vayu-air-compressor-aligarh"
+      },
+      {
+        "label": "Hathras & Mathura",
+        "href": "#vayu-air-compressor-hathras-mathura"
+      },
+      {
+        "label": "Firozabad",
+        "href": "#vayu-air-compressor-firozabad"
+      },
+      {
+        "label": "Agra",
+        "href": "#vayu-air-compressor-agra"
       }
     ]
   },
@@ -1775,6 +1887,22 @@ const locations = [
       {
         "label": "YEIDA, Yamuna Expressway",
         "href": "#vayu-air-compressor-yeida-yamuna-expressway"
+      },
+      {
+        "label": "Aligarh",
+        "href": "#vayu-air-compressor-aligarh"
+      },
+      {
+        "label": "Hathras & Mathura",
+        "href": "#vayu-air-compressor-hathras-mathura"
+      },
+      {
+        "label": "Firozabad",
+        "href": "#vayu-air-compressor-firozabad"
+      },
+      {
+        "label": "Agra",
+        "href": "#vayu-air-compressor-agra"
       }
     ]
   },
@@ -1996,6 +2124,962 @@ const locations = [
       {
         "label": "Sikandrabad Industrial Belt",
         "href": "#vayu-air-compressor-sikandrabad-industrial-belt"
+      },
+      {
+        "label": "Aligarh",
+        "href": "#vayu-air-compressor-aligarh"
+      },
+      {
+        "label": "Hathras & Mathura",
+        "href": "#vayu-air-compressor-hathras-mathura"
+      },
+      {
+        "label": "Firozabad",
+        "href": "#vayu-air-compressor-firozabad"
+      },
+      {
+        "label": "Agra",
+        "href": "#vayu-air-compressor-agra"
+      }
+    ]
+  },
+  {
+    "slug": "vayu-air-compressor-aligarh",
+    "name": "Aligarh",
+    "heading": "VAYU Air Compressor in Aligarh",
+    "intro": "A lock body takes seconds to clamp. Finishing a batch of handles can keep a pneumatic tool running for most of the hour. Which job should decide the size of your air compressor in Aligarh? Start with the hour when both benches are busy.",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "https://eutair.com"
+      },
+      {
+        "label": "VAYU",
+        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Request Quote →",
+        "href": "https://eutair.com/request-quote"
+      },
+      {
+        "label": "WhatsApp Eutair →",
+        "href": "https://wa.me/919582911766?text=Hello%20Eutair%2C%20please%20confirm%20coverage%20and%20quote%20for%20a%20VAYU%20screw%20compressor%20in%20Aligarh."
+      }
+    ],
+    "imageAlt": "VAYU SL 7 screw compressor mounted on an air receiver",
+    "areasTag": "Area guide",
+    "areasTitle": "Aligarh",
+    "areas": [
+      "Talanagari Industrial Area",
+      "Aligarh Industrial Estate",
+      "Salempur / Aligarh",
+      "Khair"
+    ],
+    "pins": "Area PINs · 202001 / 202138",
+    "pinsBold": "Area PINs",
+    "areasNote": "Use the exact plot address and gate location for delivery. Confirm site coverage with Eutair before booking a visit.",
+    "problem": {
+      "title": "How much air does a batch of locks use?",
+      "items": [
+        {
+          "title": "Clamping and riveting in Talanagari",
+          "text": "At a hardware workshop in Talanagari Industrial Area, follow one tray of components from the first fixture to final assembly. Count the strokes needed to make one finished lock, including the return movement. Ask the fixture maker for free air per complete cycle. A pressure figure stamped on a cylinder tells the air compressor supplier very little about the number of cycles your team completes before lunch."
+        },
+        {
+          "title": "Finishing at Aligarh Industrial Estate",
+          "text": "Ask the finishing operator to time one tray of brass handles and another of smaller fittings. A curved handle may take longer on the tool even if both trays hold the same number of parts. If your grinder runs on electricity, leave it off the pneumatic tool list. Sorting the equipment by its actual power source can change an air compressor estimate considerably."
+        }
+      ]
+    },
+    "example": {
+      "tag": "Worked example",
+      "title": "Estimating demand from accepted parts",
+      "text": "Suppose a riveting fixture uses three free-air litres per stroke and each lock needs two strokes. At twelve locks a minute the fixture consumes 72 free-air litres per minute. If one lock in every dozen needs both strokes repeated, the total rises to 78. Give the air compressor engineer that revised figure and the timing of any simultaneous tool use. The figures are illustrative. Use your own fixture data for a purchase decision."
+    },
+    "choose": {
+      "tag": "VAYU SL series",
+      "title": "Which air compressor suits Aligarh?",
+      "items": [
+        {
+          "title": "A regular assembly line or changing job orders",
+          "text": "A lock manufacturer repeating the same order for a full shift can use that run to evaluate a fixed speed air compressor. A job shop that changes between door fittings, padlocks and small repair orders should also ask about variable speed operation. Measure the quietest production period with the line still active. That reading helps you judge whether the smallest advertised delivery fits your actual work."
+        },
+        {
+          "title": "What to record before you order",
+          "text": "Make a one-page record for each product family. Put the number of accepted pieces, tool running minutes, repeat strokes and rejected pieces on the same sheet. Include any period when the air compressor remains on while the team changes dies or transfers components. When two suppliers propose different capacities, ask each to mark the row that drove its recommendation. That makes the difference easier to discuss with the person who runs the bench."
+        }
+      ],
+      "link": {
+        "label": "Discuss an air audit →",
+        "href": "https://eutair.com/services/air-audit"
+      }
+    },
+    "specs": {
+      "heading": "Compare flow at the same pressure",
+      "intro": "VAYU lists the SL 7 fixed speed air compressor at three example pressure ratings below. Read across each row to find the published flow. The figures describe available configurations. Confirm the exact version in your offer.",
+      "caption": "SL 7 · 7 kW",
+      "columns": [
+        "Pressure (bar g)",
+        "Flow (CFM)"
+      ],
+      "rows": [
+        [
+          "7",
+          "40"
+        ],
+        [
+          "8",
+          "38"
+        ],
+        [
+          "9.5",
+          "27"
+        ]
+      ],
+      "howToTitle": "How to read the figures",
+      "note": "At 8 bar g, the SL 7V variable speed air compressor lists 15 CFM at minimum speed and 38 CFM at the top of the range. Compare both ends with your shift readings. The example illustrates how to read a catalogue and does not size a machine for your site.",
+      "sourceLabel": "VAYU specifications · ",
+      "sources": [
+        {
+          "label": "Fixed speed",
+          "href": "https://vayupower.com/products/fixed-speed-compressors"
+        },
+        {
+          "label": "Variable speed",
+          "href": "https://vayupower.com/products/variable-speed-compressors"
+        }
+      ]
+    },
+    "plan": {
+      "title": "A practical trial for a hardware workshop",
+      "items": [
+        {
+          "title": "Compare two benches under load",
+          "text": "For a Salempur unit, ask a technician to record the pressure at the riveting bench with the finishing tool idle and again while it runs. Note whether the air compressor discharge changes at the same time. If the loss appears only beyond a shared connector, get a quote for that part of the distribution system before pricing a larger machine."
+        },
+        {
+          "title": "Agree on the result you will accept",
+          "text": "Choose a tray size, a part drawing and a normal shift operator for the trial. Count the parts that pass inspection on the first attempt. Include a fresh tray after the receiver has had time to recover. This lets you compare two air compressor offers against the same output and helps the supervisor explain any difference in the results."
+        }
+      ]
+    },
+    "compare": {
+      "title": "What should your air compressor quote include?",
+      "items": [
+        {
+          "title": "01 · Delivered air",
+          "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
+          "link": {
+            "label": "VAYU air compressor range →",
+            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+          }
+        },
+        {
+          "title": "02 · Air treatment",
+          "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
+          "link": {
+            "label": "Dryers and filters →",
+            "href": "https://eutair.com/products/air-treatment"
+          }
+        },
+        {
+          "title": "03 · Running costs",
+          "text": "Ask for scheduled service items, expected intervals and the applicable warranty terms in writing. Compare annual air compressor costs using the same operating hours. Confirm taxes, freight, site labour and travel charges before approving the order, and keep a record of anything the factory must arrange separately.",
+          "link": {
+            "label": "Maintenance options →",
+            "href": "https://eutair.com/services/amc-services"
+          }
+        }
+      ]
+    },
+    "faqTitle": "Air compressor FAQs for Aligarh",
+    "faqs": [
+      {
+        "q": "Can a small air compressor run two riveting fixtures?",
+        "a": "Check how much air both fixtures need when they move together. Two operators working independently can occasionally trigger both at once. Share the cycle volume, shortest interval and minimum working pressure with the supplier before choosing a motor size."
+      },
+      {
+        "q": "How do I compare air compressor prices for a workshop in Khair?",
+        "a": "Ask for separate figures for equipment, freight to your gate, connections and commissioning. Include the route from the unloading point to the proposed machine position. A low equipment price may leave substantial handling costs for the workshop owner."
+      },
+      {
+        "q": "Should a polishing bench have a separate air line?",
+        "a": "It depends on the finishing tool and the quality requirements of the next operation. Where one tool requires lubrication and another process needs clean air, have the branches reviewed together. Ask how the designer will prevent unwanted carryover."
+      },
+      {
+        "q": "What details should I send for an air compressor replacement?",
+        "a": "Photograph the existing nameplate, record the number of tools normally in use and note when production slows. A short list of recent changes, such as a new riveting bench or a longer shift, gives the supplier a useful starting point."
+      }
+    ],
+    "quoteTitle": "Request an air compressor quote for Aligarh",
+    "quoteText": "Send Eutair your tool models, busiest batch size and workshop location. Ask for an air compressor quote based on the number of finished pieces you need per hour.",
+    "quoteButtons": [
+      {
+        "label": "Request Quote →",
+        "href": "https://eutair.com/request-quote"
+      },
+      {
+        "label": "WhatsApp Eutair →",
+        "href": "https://wa.me/919582911766?text=Hello%20Eutair%2C%20please%20confirm%20coverage%20and%20quote%20for%20a%20VAYU%20screw%20compressor%20in%20Aligarh."
+      }
+    ],
+    "othersTitle": "Explore other industrial areas",
+    "others": [
+      {
+        "label": "Noida Phase 1",
+        "href": "#vayu-air-compressor-noida-phase-1"
+      },
+      {
+        "label": "Noida Phase 2",
+        "href": "#vayu-air-compressor-noida-phase-2"
+      },
+      {
+        "label": "Southern Noida",
+        "href": "#vayu-air-compressor-southern-noida"
+      },
+      {
+        "label": "Ecotech, Greater Noida",
+        "href": "#vayu-air-compressor-ecotech-greater-noida"
+      },
+      {
+        "label": "Surajpur, Greater Noida",
+        "href": "#vayu-air-compressor-surajpur-greater-noida"
+      },
+      {
+        "label": "EPIP & IITGNL",
+        "href": "#vayu-air-compressor-epip-iitgnl-greater-noida"
+      },
+      {
+        "label": "Sikandrabad UPSIDA",
+        "href": "#vayu-air-compressor-sikandrabad-upsida"
+      },
+      {
+        "label": "Sikandrabad Industrial Belt",
+        "href": "#vayu-air-compressor-sikandrabad-industrial-belt"
+      },
+      {
+        "label": "YEIDA, Yamuna Expressway",
+        "href": "#vayu-air-compressor-yeida-yamuna-expressway"
+      },
+      {
+        "label": "Hathras & Mathura",
+        "href": "#vayu-air-compressor-hathras-mathura"
+      },
+      {
+        "label": "Firozabad",
+        "href": "#vayu-air-compressor-firozabad"
+      },
+      {
+        "label": "Agra",
+        "href": "#vayu-air-compressor-agra"
+      }
+    ]
+  },
+  {
+    "slug": "vayu-air-compressor-hathras-mathura",
+    "name": "Hathras & Mathura",
+    "heading": "VAYU Air Compressor in Hathras and Mathura",
+    "intro": "A spice packer in Hathras and a fittings manufacturer in Mathura might both ask for a seven-bar air compressor. The packer needs to know where the air goes. The fittings maker needs to know how quickly each test fixture fills. Those questions lead to different specifications.",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "https://eutair.com"
+      },
+      {
+        "label": "VAYU",
+        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Request Quote →",
+        "href": "https://eutair.com/request-quote"
+      },
+      {
+        "label": "WhatsApp Eutair →",
+        "href": "https://wa.me/919582911766?text=Hello%20Eutair%2C%20please%20confirm%20coverage%20and%20quote%20for%20a%20VAYU%20screw%20compressor%20in%20Hathras%20%26%20Mathura."
+      }
+    ],
+    "imageAlt": "VAYU SL 7 screw compressor mounted on an air receiver",
+    "areasTag": "Area guide",
+    "areasTitle": "Hathras & Mathura",
+    "areas": [
+      "Hathras",
+      "Sadabad",
+      "Mathura",
+      "Kosi Kalan",
+      "Mathura Industrial Area / Site A",
+      "Mathura Industrial Area / Site B"
+    ],
+    "pins": "Area PINs · 204101 / 281306 / 281001 / 281403",
+    "pinsBold": "Area PINs",
+    "areasNote": "Use the exact plot address and gate location for delivery. Confirm site coverage with Eutair before booking a visit.",
+    "problem": {
+      "title": "What will the air touch on your line?",
+      "items": [
+        {
+          "title": "Packaging equipment in Hathras and Sadabad",
+          "text": "On a hing packing line, mark the cylinders moving sealed cartons separately from any point where compressed air might reach exposed product or the inside of a pouch. Ask the quality lead to identify permitted uses and evidence needed at each point. Before comparing air compressor prices, give the vendor the approved specification for each branch. A generic filter description cannot establish suitability for food contact."
+        },
+        {
+          "title": "Fittings and test fixtures in Mathura",
+          "text": "For a sanitation fittings unit at Mathura Industrial Area Site A or Site B, request the utilities sheet for the approved test equipment. Separate the air needed to close a fixture from any supply used by the test system itself. A bench can hold a part for a long inspection interval and still place a sharp refill demand on the air compressor at the start of each cycle."
+        }
+      ]
+    },
+    "example": {
+      "tag": "Worked example",
+      "title": "How a pack size changes the calculation",
+      "text": "Imagine a carton pusher using four free-air litres per completed cycle. At twelve cartons per minute it needs 48 free-air litres per minute. A smaller pack running at eighteen cartons a minute raises that demand to 72. The weight shipped per hour could remain unchanged. Ask the air compressor supplier to price the faster cycle and account separately for the sealer, labeller and any continuous air use."
+    },
+    "choose": {
+      "tag": "VAYU SL series",
+      "title": "Which air compressor suits Hathras & Mathura?",
+      "items": [
+        {
+          "title": "Batch packing and repeated fixture cycles",
+          "text": "If a packing line runs at a steady rate throughout a long order, request a fixed speed air compressor comparison for that period. For a workshop where the number of test benches changes by shift, include a variable speed alternative. Ask what happens during the quiet hour when a single station is running and how quickly the system responds when the full team returns."
+        },
+        {
+          "title": "What to record before you order",
+          "text": "For each pack format or fitting size, record a batch start time, a finish time and the number of cycles completed. Add the number of stations working simultaneously. Write down any air use that continues between batches, such as a control circuit that remains active. Ask the vendor to show which of these readings determines peak air compressor delivery and which one affects the estimated electricity bill."
+        }
+      ],
+      "link": {
+        "label": "Discuss an air audit →",
+        "href": "https://eutair.com/services/air-audit"
+      }
+    },
+    "specs": {
+      "heading": "Compare flow at the same pressure",
+      "intro": "VAYU lists the SL 11 fixed speed air compressor at three example pressure ratings below. Read across each row to find the published flow. The figures describe available configurations. Confirm the exact version in your offer.",
+      "caption": "SL 11 · 11 kW",
+      "columns": [
+        "Pressure (bar g)",
+        "Flow (CFM)"
+      ],
+      "rows": [
+        [
+          "7",
+          "68"
+        ],
+        [
+          "8",
+          "64"
+        ],
+        [
+          "9.5",
+          "55"
+        ]
+      ],
+      "howToTitle": "How to read the figures",
+      "note": "At 8 bar g, the SL 11V variable speed air compressor lists 27 CFM at minimum speed and 64 CFM at the top of the range. Compare both ends with your shift readings. The example illustrates how to read a catalogue and does not size a machine for your site.",
+      "sourceLabel": "VAYU specifications · ",
+      "sources": [
+        {
+          "label": "Fixed speed",
+          "href": "https://vayupower.com/products/fixed-speed-compressors"
+        },
+        {
+          "label": "Variable speed",
+          "href": "https://vayupower.com/products/variable-speed-compressors"
+        }
+      ]
+    },
+    "plan": {
+      "title": "Preparing a quotation for the right factory",
+      "items": [
+        {
+          "title": "Keep the two sites separate",
+          "text": "If the same purchasing office handles a Sadabad packing shed and a Kosi Kalan unit, create two equipment schedules. Include individual delivery addresses, hours and utility requirements. A combined order might simplify purchasing, but adding the air demand of two separate factories produces an air compressor specification that neither site can use."
+        },
+        {
+          "title": "Write a handover test for each process",
+          "text": "At the packing site, have the quality team identify the sampling points and the records it expects at handover. At the fittings plant, agree on a normal batch and record the pressure available to the fixture across consecutive cycles. Ask each contractor to identify which checks are included in the air compressor installation price and which require a separate specialist."
+        }
+      ]
+    },
+    "compare": {
+      "title": "What should your air compressor quote include?",
+      "items": [
+        {
+          "title": "01 · Delivered air",
+          "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
+          "link": {
+            "label": "VAYU air compressor range →",
+            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+          }
+        },
+        {
+          "title": "02 · Air treatment",
+          "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
+          "link": {
+            "label": "Dryers and filters →",
+            "href": "https://eutair.com/products/air-treatment"
+          }
+        },
+        {
+          "title": "03 · Running costs",
+          "text": "Ask for scheduled service items, expected intervals and the applicable warranty terms in writing. Compare annual air compressor costs using the same operating hours. Confirm taxes, freight, site labour and travel charges before approving the order, and keep a record of anything the factory must arrange separately.",
+          "link": {
+            "label": "Maintenance options →",
+            "href": "https://eutair.com/services/amc-services"
+          }
+        }
+      ]
+    },
+    "faqTitle": "Air compressor FAQs for Hathras & Mathura",
+    "faqs": [
+      {
+        "q": "Is a standard screw air compressor suitable for a hing unit?",
+        "a": "Suitability depends on the application. Send the equipment specification and approved air quality limits to the supplier. Where product contact is possible, obtain a documented review from your food safety team before selecting equipment or releasing a purchase order."
+      },
+      {
+        "q": "What affects an air compressor quotation for Kosi Kalan?",
+        "a": "Provide the gate location, unloading arrangements, operating shifts and installation deadline. Identify whether the existing dryer, receiver and piping will remain. Ask the vendor to state which site visits are covered by the price and what travel charges may apply."
+      },
+      {
+        "q": "Why do two test benches need different flow figures?",
+        "a": "Fixtures can have different internal volumes, fill times and cycle rates. Ask the machine maker for consumption per approved cycle. Include any change in part size between orders so the air compressor estimate reflects the busiest normal batch."
+      },
+      {
+        "q": "Can we compare two pack formats in one trial?",
+        "a": "Yes. Record completed cartons, operating time and brief stoppages for each format separately. Include the changeover interval. That allows you to see whether the greatest demand comes from steady packing or the restart after the change."
+      }
+    ],
+    "quoteTitle": "Request an air compressor quote for Hathras & Mathura",
+    "quoteText": "Tell Eutair which site needs the air compressor, what the line makes and how fast it runs. Include your quality requirements or the test fixture datasheet.",
+    "quoteButtons": [
+      {
+        "label": "Request Quote →",
+        "href": "https://eutair.com/request-quote"
+      },
+      {
+        "label": "WhatsApp Eutair →",
+        "href": "https://wa.me/919582911766?text=Hello%20Eutair%2C%20please%20confirm%20coverage%20and%20quote%20for%20a%20VAYU%20screw%20compressor%20in%20Hathras%20%26%20Mathura."
+      }
+    ],
+    "othersTitle": "Explore other industrial areas",
+    "others": [
+      {
+        "label": "Noida Phase 1",
+        "href": "#vayu-air-compressor-noida-phase-1"
+      },
+      {
+        "label": "Noida Phase 2",
+        "href": "#vayu-air-compressor-noida-phase-2"
+      },
+      {
+        "label": "Southern Noida",
+        "href": "#vayu-air-compressor-southern-noida"
+      },
+      {
+        "label": "Ecotech, Greater Noida",
+        "href": "#vayu-air-compressor-ecotech-greater-noida"
+      },
+      {
+        "label": "Surajpur, Greater Noida",
+        "href": "#vayu-air-compressor-surajpur-greater-noida"
+      },
+      {
+        "label": "EPIP & IITGNL",
+        "href": "#vayu-air-compressor-epip-iitgnl-greater-noida"
+      },
+      {
+        "label": "Sikandrabad UPSIDA",
+        "href": "#vayu-air-compressor-sikandrabad-upsida"
+      },
+      {
+        "label": "Sikandrabad Industrial Belt",
+        "href": "#vayu-air-compressor-sikandrabad-industrial-belt"
+      },
+      {
+        "label": "YEIDA, Yamuna Expressway",
+        "href": "#vayu-air-compressor-yeida-yamuna-expressway"
+      },
+      {
+        "label": "Aligarh",
+        "href": "#vayu-air-compressor-aligarh"
+      },
+      {
+        "label": "Firozabad",
+        "href": "#vayu-air-compressor-firozabad"
+      },
+      {
+        "label": "Agra",
+        "href": "#vayu-air-compressor-agra"
+      }
+    ]
+  },
+  {
+    "slug": "vayu-air-compressor-firozabad",
+    "name": "Firozabad",
+    "heading": "VAYU Air Compressor in Firozabad",
+    "intro": "Glassware can arrive at the packing table in waves. A quiet conveyor suddenly fills, several cartons move together and a handling station starts missing its rhythm. For an air compressor in Firozabad, that short rush deserves a closer look.",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "https://eutair.com"
+      },
+      {
+        "label": "VAYU",
+        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Request Quote →",
+        "href": "https://eutair.com/request-quote"
+      },
+      {
+        "label": "WhatsApp Eutair →",
+        "href": "https://wa.me/919582911766?text=Hello%20Eutair%2C%20please%20confirm%20coverage%20and%20quote%20for%20a%20VAYU%20screw%20compressor%20in%20Firozabad."
+      }
+    ],
+    "imageAlt": "VAYU SL 7 screw compressor mounted on an air receiver",
+    "areasTag": "Area guide",
+    "areasTitle": "Firozabad",
+    "areas": [
+      "Firozabad Industrial Area",
+      "Firozabad city industrial belt",
+      "Jalesar"
+    ],
+    "pins": "Area PINs · 283203 / 207302",
+    "pinsBold": "Area PINs",
+    "areasNote": "Use the exact plot address and gate location for delivery. Confirm site coverage with Eutair before booking a visit.",
+    "problem": {
+      "title": "Where does a glassware packing line use air?",
+      "items": [
+        {
+          "title": "Follow a carton through Firozabad Industrial Area",
+          "text": "Walk the route from inspection to dispatch with the packing supervisor. Mark the stops where a pneumatic gate moves a carton, a divider is inserted by a cylinder or a sealer closes a flap. Some machines perform several movements per box. Others move only once per group of boxes. Use the actual sequence to estimate air compressor demand for the busiest product size."
+        },
+        {
+          "title": "Identify how the handling equipment works",
+          "text": "A vacuum gripper may use an electric pump or a compressed air ejector. Check the equipment plate before including it in the load schedule. For an ejector, ask for supply consumption and how long it stays on during each transfer. Its suction capacity is a different figure. Using the wrong number can materially change the air compressor size proposed for a Firozabad packing unit."
+        }
+      ]
+    },
+    "example": {
+      "tag": "Worked example",
+      "title": "Why holding time matters",
+      "text": "Consider an ejector consuming 90 free-air litres per minute while active. At six transfers a minute and three seconds per transfer, it runs for eighteen seconds and consumes 27 free-air litres in that minute. If the hold extends to five seconds, consumption rises to 45 litres for the same six transfers. Ask the air compressor engineer to account for the longest approved holding cycle. These example values are for budgeting only."
+    },
+    "choose": {
+      "tag": "VAYU SL series",
+      "title": "Which air compressor suits Firozabad?",
+      "items": [
+        {
+          "title": "A continuous conveyor with intermittent packing",
+          "text": "Ask for a fixed speed air compressor estimate where a conveyor feeds a consistent number of cartons throughout the day. If the line regularly waits for inspection or switches between product sizes, compare a variable speed option against the measured low load. Find out whether vacuum equipment continues consuming air while the conveyor waits. That single detail can change the apparent saving between the offers."
+        },
+        {
+          "title": "What to record before you order",
+          "text": "Choose one normal dispatch period and count cartons in five-minute blocks. Mark the moment a backlog clears and record how many packing stations operate during that period. Ask the maintenance team to match the count with the air compressor operating log. On the next shift repeat the exercise with a different carton size. You will have two real production records to discuss instead of one estimated daily average."
+        }
+      ],
+      "link": {
+        "label": "Discuss an air audit →",
+        "href": "https://eutair.com/services/air-audit"
+      }
+    },
+    "specs": {
+      "heading": "Compare flow at the same pressure",
+      "intro": "VAYU lists the SL 15 fixed speed air compressor at three example pressure ratings below. Read across each row to find the published flow. The figures describe available configurations. Confirm the exact version in your offer.",
+      "caption": "SL 15 · 15 kW",
+      "columns": [
+        "Pressure (bar g)",
+        "Flow (CFM)"
+      ],
+      "rows": [
+        [
+          "7",
+          "85"
+        ],
+        [
+          "8",
+          "80"
+        ],
+        [
+          "9.5",
+          "68"
+        ]
+      ],
+      "howToTitle": "How to read the figures",
+      "note": "At 8 bar g, the SL 15V variable speed air compressor lists 30 CFM at minimum speed and 80 CFM at the top of the range. Compare both ends with your shift readings. The example illustrates how to read a catalogue and does not size a machine for your site.",
+      "sourceLabel": "VAYU specifications · ",
+      "sources": [
+        {
+          "label": "Fixed speed",
+          "href": "https://vayupower.com/products/fixed-speed-compressors"
+        },
+        {
+          "label": "Variable speed",
+          "href": "https://vayupower.com/products/variable-speed-compressors"
+        }
+      ]
+    },
+    "plan": {
+      "title": "Planning for a warm production environment",
+      "items": [
+        {
+          "title": "Compare morning and afternoon readings",
+          "text": "Ask the maintenance team to record room temperature, dryer inlet conditions and pressure at the packing station at two points in the same shift. Note whether water appears at a particular drop or several stations. Share the readings with the air compressor vendor and request a dryer selection based on the warmest expected operating conditions within the equipment limits."
+        },
+        {
+          "title": "Include the room in the installation quote",
+          "text": "For a factory in the Firozabad city industrial belt, mark nearby heat sources and the proposed cooling air route on a floor plan. Have the supplier review the installation clearances and ventilation plan. Price any room changes before choosing an air compressor package. The cost of moving the equipment after commissioning can outweigh a small discount on the original purchase."
+        }
+      ]
+    },
+    "compare": {
+      "title": "What should your air compressor quote include?",
+      "items": [
+        {
+          "title": "01 · Delivered air",
+          "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
+          "link": {
+            "label": "VAYU air compressor range →",
+            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+          }
+        },
+        {
+          "title": "02 · Air treatment",
+          "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
+          "link": {
+            "label": "Dryers and filters →",
+            "href": "https://eutair.com/products/air-treatment"
+          }
+        },
+        {
+          "title": "03 · Running costs",
+          "text": "Ask for scheduled service items, expected intervals and the applicable warranty terms in writing. Compare annual air compressor costs using the same operating hours. Confirm taxes, freight, site labour and travel charges before approving the order, and keep a record of anything the factory must arrange separately.",
+          "link": {
+            "label": "Maintenance options →",
+            "href": "https://eutair.com/services/amc-services"
+          }
+        }
+      ]
+    },
+    "faqTitle": "Air compressor FAQs for Firozabad",
+    "faqs": [
+      {
+        "q": "Does this proposal cover glass forming equipment?",
+        "a": "The example covers downstream packing and handling. Forming processes have their own equipment requirements. Obtain the machine maker’s specification and a separate engineering review before selecting an air compressor for production equipment with different pressures or duties."
+      },
+      {
+        "q": "Why does a handling station struggle on one product size?",
+        "a": "The tool may hold a wider or heavier item for a different length of time. Ask the equipment team to compare the approved cycles, sensor records and supply conditions. Include the product dimensions in the enquiry so the two runs can be distinguished."
+      },
+      {
+        "q": "How should a Jalesar workshop request an air compressor quote?",
+        "a": "Use the Jalesar address and list the actual tools in the workshop. This area appears in the same enquiry group, but its production needs may differ from glassware packing. Ask for freight, service coverage and air compressor sizing for that specific site."
+      },
+      {
+        "q": "Can I use last year’s electricity bill for comparison?",
+        "a": "It gives a useful cost reference if production and tariffs were comparable. A separate meter reading during a representative batch will tell you more about the compressed air system. Include the number of cartons completed during the measurement period."
+      }
+    ],
+    "quoteTitle": "Request an air compressor quote for Firozabad",
+    "quoteText": "Send Eutair a packing sequence, transfer time and afternoon room readings. Request an air compressor estimate that includes treatment and ventilation requirements.",
+    "quoteButtons": [
+      {
+        "label": "Request Quote →",
+        "href": "https://eutair.com/request-quote"
+      },
+      {
+        "label": "WhatsApp Eutair →",
+        "href": "https://wa.me/919582911766?text=Hello%20Eutair%2C%20please%20confirm%20coverage%20and%20quote%20for%20a%20VAYU%20screw%20compressor%20in%20Firozabad."
+      }
+    ],
+    "othersTitle": "Explore other industrial areas",
+    "others": [
+      {
+        "label": "Noida Phase 1",
+        "href": "#vayu-air-compressor-noida-phase-1"
+      },
+      {
+        "label": "Noida Phase 2",
+        "href": "#vayu-air-compressor-noida-phase-2"
+      },
+      {
+        "label": "Southern Noida",
+        "href": "#vayu-air-compressor-southern-noida"
+      },
+      {
+        "label": "Ecotech, Greater Noida",
+        "href": "#vayu-air-compressor-ecotech-greater-noida"
+      },
+      {
+        "label": "Surajpur, Greater Noida",
+        "href": "#vayu-air-compressor-surajpur-greater-noida"
+      },
+      {
+        "label": "EPIP & IITGNL",
+        "href": "#vayu-air-compressor-epip-iitgnl-greater-noida"
+      },
+      {
+        "label": "Sikandrabad UPSIDA",
+        "href": "#vayu-air-compressor-sikandrabad-upsida"
+      },
+      {
+        "label": "Sikandrabad Industrial Belt",
+        "href": "#vayu-air-compressor-sikandrabad-industrial-belt"
+      },
+      {
+        "label": "YEIDA, Yamuna Expressway",
+        "href": "#vayu-air-compressor-yeida-yamuna-expressway"
+      },
+      {
+        "label": "Aligarh",
+        "href": "#vayu-air-compressor-aligarh"
+      },
+      {
+        "label": "Hathras & Mathura",
+        "href": "#vayu-air-compressor-hathras-mathura"
+      },
+      {
+        "label": "Agra",
+        "href": "#vayu-air-compressor-agra"
+      }
+    ]
+  },
+  {
+    "slug": "vayu-air-compressor-agra",
+    "name": "Agra",
+    "heading": "VAYU Air Compressor in Agra",
+    "intro": "A footwear order for a thousand pairs tells you how much to ship. To choose an air compressor in Agra, you also need to know how many presses close together, how often they cycle and what happens when the next style reaches the line.",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "https://eutair.com"
+      },
+      {
+        "label": "VAYU",
+        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Request Quote →",
+        "href": "https://eutair.com/request-quote"
+      },
+      {
+        "label": "WhatsApp Eutair →",
+        "href": "https://wa.me/919582911766?text=Hello%20Eutair%2C%20please%20confirm%20coverage%20and%20quote%20for%20a%20VAYU%20screw%20compressor%20in%20Agra."
+      }
+    ],
+    "imageAlt": "VAYU SL 7 screw compressor mounted on an air receiver",
+    "areasTag": "Area guide",
+    "areasTitle": "Agra",
+    "areas": [
+      "Sikandra Industrial Area",
+      "Sikandra Site A/B",
+      "EPIP / Shastripuram",
+      "Foundry Nagar",
+      "Nunhai Industrial Area",
+      "Leather Park / Kheria area",
+      "Achnera"
+    ],
+    "pins": "Area PINs · 282007 / 282006 / 282008 / 283101",
+    "pinsBold": "Area PINs",
+    "areasNote": "Use the exact plot address and gate location for delivery. Confirm site coverage with Eutair before booking a visit.",
+    "problem": {
+      "title": "How does a footwear order turn into air demand?",
+      "items": [
+        {
+          "title": "Presses in Sikandra and Shastripuram",
+          "text": "For a footwear unit in Sikandra Industrial Area or EPIP, ask the equipment maker whether the press uses pneumatic movement, hydraulic power or a combination. Count only the operations that draw compressed air. One machine may work on a single shoe and another on a pair. Recording that difference avoids doubling or halving the air compressor requirement when the production schedule is expressed in pairs."
+        },
+        {
+          "title": "Finishing and packing near Leather Park",
+          "text": "At a Kheria area workshop, compare the time spent on finishing with the time spent closing and labelling cartons. The final hour before dispatch can bring both teams onto the same supply. Ask whether the finishing equipment needs a particular air quality. Include the requirement in the air compressor enquiry before asking for a common line to serve both operations."
+        }
+      ]
+    },
+    "example": {
+      "tag": "Worked example",
+      "title": "Counting shoes and pairs correctly",
+      "text": "Imagine an order for 120 pairs per hour. A station processes one shoe per cycle and uses five free-air litres for the complete movement. It needs 240 cycles an hour, or 20 free-air litres a minute on average. A second identical operation on every shoe adds another 20. The air compressor still needs to cope with the actual overlap between stations. Check cycle timing before treating the average as the maximum."
+    },
+    "choose": {
+      "tag": "VAYU SL series",
+      "title": "Which air compressor suits Agra?",
+      "items": [
+        {
+          "title": "Long runs and short export orders",
+          "text": "A line repeating a single shoe style for most of the week may give a fixed speed air compressor a fairly predictable workload. A factory making short orders in several sizes can spend more time changing tooling and waiting for approvals. Ask for a variable speed comparison using those actual pauses. Include any evening work by the packing team after the presses have stopped."
+        },
+        {
+          "title": "What to record before you order",
+          "text": "For a trial at Sikandra Site A or B, select one style that regularly needs extra finishing and another that moves quickly through the line. Record accepted pairs, rework, shift length and air compressor energy for each run. Give the two records to both suppliers. Ask them to explain any difference in their estimates using the same production figures and the same electricity tariff."
+        }
+      ],
+      "link": {
+        "label": "Discuss an air audit →",
+        "href": "https://eutair.com/services/air-audit"
+      }
+    },
+    "specs": {
+      "heading": "Compare flow at the same pressure",
+      "intro": "VAYU lists the SL 11 fixed speed air compressor at three example pressure ratings below. Read across each row to find the published flow. The figures describe available configurations. Confirm the exact version in your offer.",
+      "caption": "SL 11 · 11 kW",
+      "columns": [
+        "Pressure (bar g)",
+        "Flow (CFM)"
+      ],
+      "rows": [
+        [
+          "7",
+          "68"
+        ],
+        [
+          "8",
+          "64"
+        ],
+        [
+          "9.5",
+          "55"
+        ]
+      ],
+      "howToTitle": "How to read the figures",
+      "note": "At 8 bar g, the SL 11V variable speed air compressor lists 27 CFM at minimum speed and 64 CFM at the top of the range. Compare both ends with your shift readings. The example illustrates how to read a catalogue and does not size a machine for your site.",
+      "sourceLabel": "VAYU specifications · ",
+      "sources": [
+        {
+          "label": "Fixed speed",
+          "href": "https://vayupower.com/products/fixed-speed-compressors"
+        },
+        {
+          "label": "Variable speed",
+          "href": "https://vayupower.com/products/variable-speed-compressors"
+        }
+      ]
+    },
+    "plan": {
+      "title": "Comparing equipment across Agra workshops",
+      "items": [
+        {
+          "title": "Build a separate tool list for Nunhai and Foundry Nagar",
+          "text": "An engineering shop using pneumatic finishing tools needs a different calculation from a footwear line. Record each tool’s running flow and the minutes it operates on a typical casting or component. If the order involves several operators, identify which tools run together. Give the air compressor supplier this list separately from any footwear machinery on a group purchase order."
+        },
+        {
+          "title": "Ask for the cost per finished pair",
+          "text": "Take the electricity used by the compressed air system during a representative order and divide by accepted pairs. Keep rejected pieces and rework visible in the production record. Compare the same style across two runs. This gives a purchasing manager a practical way to check whether an air compressor proposal makes a meaningful difference to manufacturing cost."
+        }
+      ]
+    },
+    "compare": {
+      "title": "What should your air compressor quote include?",
+      "items": [
+        {
+          "title": "01 · Delivered air",
+          "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
+          "link": {
+            "label": "VAYU air compressor range →",
+            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+          }
+        },
+        {
+          "title": "02 · Air treatment",
+          "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
+          "link": {
+            "label": "Dryers and filters →",
+            "href": "https://eutair.com/products/air-treatment"
+          }
+        },
+        {
+          "title": "03 · Running costs",
+          "text": "Ask for scheduled service items, expected intervals and the applicable warranty terms in writing. Compare annual air compressor costs using the same operating hours. Confirm taxes, freight, site labour and travel charges before approving the order, and keep a record of anything the factory must arrange separately.",
+          "link": {
+            "label": "Maintenance options →",
+            "href": "https://eutair.com/services/amc-services"
+          }
+        }
+      ]
+    },
+    "faqTitle": "Air compressor FAQs for Agra",
+    "faqs": [
+      {
+        "q": "Can one air compressor serve two footwear lines?",
+        "a": "It can if the combined demand, distribution losses and air quality requirements are compatible. Compare a normal shift with a period when both lines change styles together. Ask how each line would operate while shared equipment is being serviced."
+      },
+      {
+        "q": "Do I need the same pressure at every press?",
+        "a": "Use the inlet requirement specified for each machine. Ask a qualified designer to review the individual branches if the requirements differ. Include the pressure needed at the most distant working station in your air compressor request."
+      },
+      {
+        "q": "Can an Achnera workshop request a delivered air compressor price?",
+        "a": "Share the complete address, entry width and unloading arrangements. Ask Eutair to confirm transport, installation and service availability for that location. Have the supplier separate site charges from the equipment price so you can compare offers fairly."
+      },
+      {
+        "q": "What should I record during a style change?",
+        "a": "Note the last accepted pair of the outgoing style and the first accepted pair of the next one. Record which machines continue to run during the gap. This reveals how much air the factory uses while finished output is temporarily at zero."
+      }
+    ],
+    "quoteTitle": "Request an air compressor quote for Agra",
+    "quoteText": "Share your daily pair target, press models and factory location. Ask Eutair for an air compressor quotation covering your busiest style and its actual production schedule.",
+    "quoteButtons": [
+      {
+        "label": "Request Quote →",
+        "href": "https://eutair.com/request-quote"
+      },
+      {
+        "label": "WhatsApp Eutair →",
+        "href": "https://wa.me/919582911766?text=Hello%20Eutair%2C%20please%20confirm%20coverage%20and%20quote%20for%20a%20VAYU%20screw%20compressor%20in%20Agra."
+      }
+    ],
+    "othersTitle": "Explore other industrial areas",
+    "others": [
+      {
+        "label": "Noida Phase 1",
+        "href": "#vayu-air-compressor-noida-phase-1"
+      },
+      {
+        "label": "Noida Phase 2",
+        "href": "#vayu-air-compressor-noida-phase-2"
+      },
+      {
+        "label": "Southern Noida",
+        "href": "#vayu-air-compressor-southern-noida"
+      },
+      {
+        "label": "Ecotech, Greater Noida",
+        "href": "#vayu-air-compressor-ecotech-greater-noida"
+      },
+      {
+        "label": "Surajpur, Greater Noida",
+        "href": "#vayu-air-compressor-surajpur-greater-noida"
+      },
+      {
+        "label": "EPIP & IITGNL",
+        "href": "#vayu-air-compressor-epip-iitgnl-greater-noida"
+      },
+      {
+        "label": "Sikandrabad UPSIDA",
+        "href": "#vayu-air-compressor-sikandrabad-upsida"
+      },
+      {
+        "label": "Sikandrabad Industrial Belt",
+        "href": "#vayu-air-compressor-sikandrabad-industrial-belt"
+      },
+      {
+        "label": "YEIDA, Yamuna Expressway",
+        "href": "#vayu-air-compressor-yeida-yamuna-expressway"
+      },
+      {
+        "label": "Aligarh",
+        "href": "#vayu-air-compressor-aligarh"
+      },
+      {
+        "label": "Hathras & Mathura",
+        "href": "#vayu-air-compressor-hathras-mathura"
+      },
+      {
+        "label": "Firozabad",
+        "href": "#vayu-air-compressor-firozabad"
       }
     ]
   }
