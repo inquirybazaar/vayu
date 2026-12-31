@@ -4,10 +4,11 @@ import { use, useEffect, useRef, useState } from "react";
 import { motion, MotionConfig, useScroll, useTransform, useReducedMotion } from "framer-motion";
 import { ArrowRight, Plus, Phone, MessageCircle, Check } from "lucide-react";
 import { submitEnquiry } from "@/Components/submitEnquiry";
+import { openQuotePopup } from "@/Components/openQuotePopup";
 import { products } from "@/lib/data";
 
 const field = "w-full rounded-2xl bg-white px-4 py-3 text-base text-slate-800 focus:outline-none focus:ring-4 focus:ring-orange-300";
-const button = "inline-flex items-center justify-center gap-2 rounded-full bg-orange-600 px-7 py-3 font-semibold text-white hover:bg-orange-700";
+const button = "inline-flex items-center justify-center gap-2 rounded-2x bg-orange-600 px-7 py-3 font-semibold text-white hover:bg-orange-700";
 const wbutton = "inline-flex items-center justify-center gap-2 rounded-full bg-green-700 px-7 py-3 font-semibold text-white hover:bg-green-800";
 const title = "text-2xl font-bold text-sky-950 sm:text-3xl md:text-4xl";
 const wrap = "mx-auto max-w-7xl px-4 py-10 sm:px-6 md:py-12";
@@ -275,9 +276,9 @@ export default function ProductDetail4({ params }) {
               ))}
             </div>
             <div className="relative flex  justify-center gap-3 px-2 sm:flex-row sm:px-0">
-              <a href="#enquiry" className={button}>
+              <button type="button" onClick={openQuotePopup} className={button}>
                 Get a Quote <ArrowRight size={18} aria-hidden />
-              </a>
+              </button>
               <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className={wbutton}>
                 WhatsApp now <MessageCircle size={18} aria-hidden />
               </a>
