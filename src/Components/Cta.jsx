@@ -9,12 +9,11 @@ import {
   useReducedMotion,
 } from "framer-motion";
 import { ArrowUpRight, Play } from "lucide-react";
+import { openQuotePopup } from "./openQuotePopup";
 
 export default function Cta({
   title = "Tell us your required airflow, working pressure, industry and location. Our team will help you shortlist the compressor and air treatment package",
   image = "/Industrial VAYU Compressors in Warehouse.png",
-  servicesHref = "/services",
-  storyHref = "/about",
 }) {
   const ref = useRef(null);
   const reduced = useReducedMotion();
@@ -30,6 +29,9 @@ export default function Cta({
 
   const buttonBase =
     "group inline-flex min-h-[54px] items-center justify-center gap-3 rounded-sm px-7 text-sm font-bold uppercase tracking-wide transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#8bd7f7]";
+  const whatsappHref = `https://wa.me/919582911766?text=${encodeURIComponent(
+    "Hello EutAir, I would like to discuss a VAYU compressor quote."
+  )}`;
 
   return (
     <MotionConfig reducedMotion="user">
@@ -82,15 +84,18 @@ export default function Cta({
             transition={{ duration: 0.65, delay: 0.12 }}
             className="flex shrink-0 flex-col gap-3 sm:flex-row sm:gap-4"
           >
-            <a
-              href={servicesHref}
+            <button
+              type="button"
+              onClick={openQuotePopup}
               className={`${buttonBase} bg-[#F54A00] text-white shadow-[0_12px_30px_rgba(70,174,220,0.18)] hover:-translate-y-1 hover:bg-white hover:text-black`}
             >
               Request a Quote
               <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </a>
+            </button>
             <a
-              href={storyHref}
+              href={whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
               className={`${buttonBase} border border-white/35 bg-green-600 text-white backdrop-blur-md hover:-translate-y-1 hover:border-[#8bd7f7] hover:bg-[#75caff]/15`}
             >
               WhatsApp

@@ -3,6 +3,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import {
   Building2,
   MapPin,
@@ -173,6 +174,7 @@ function Socials() {
 }
 
 export default function Navbar() {
+  const router = useRouter();
   const [active, setActive] = useState("About Us");
   const [open, setOpen] = useState(false);
   const [sub, setSub] = useState(null);
@@ -401,7 +403,13 @@ className="relative flex items-center gap-1 whitespace-nowrap py-4 text-[16px] f
                           <Link
                             key={i.href}
                             href={i.href}
-                            onClick={() => select(n.label)}
+                            onClick={(event) => {
+                              event.preventDefault();
+                              setActive(n.label);
+                              setOpen(false);
+                              setSub(null);
+                              router.push(i.href);
+                            }}
                             className="flex items-center justify-between border-b border-blue-100/70 px-4 py-3 text-sm font-semibold text-[#24456d] last:border-0 hover:bg-[#e1efff] hover:text-[#0b63e5]"
                           >
                             {i.label}

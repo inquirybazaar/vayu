@@ -1,9 +1,12 @@
 
+ "use client";
+
 import {
   BarChart3, MapPin, Settings, ClipboardList, ShieldCheck,
   Layers, Wrench, Truck, Wind, Coins, MessageSquare, Plus,
   ArrowRight, MessageCircle, FileText, Camera, Box, CheckCircle2
 } from "lucide-react";
+import { openQuotePopup } from "./openQuotePopup";
 
 const wrap = "mx-auto w-[min(1280px,92%)]";
 const navy = "text-[#092b50]";
@@ -28,12 +31,13 @@ function Buttons({ wa }) {
 
   return (
     <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-      <a
-        href="/contact-us"
+      <button
+        type="button"
+        onClick={openQuotePopup}
         className={`${base} bg-[#f26a21] text-white shadow-lg shadow-orange-500/20 hover:-translate-y-1 hover:bg-[#dc5713]`}
       >
         Request Quote <ArrowRight size={17} />
-      </a>
+      </button>
       <a
         href={wa}
         className={`${base} border border-slate-200 bg-white text-[#092b50] hover:-translate-y-1 hover:border-green-300 hover:shadow-lg`}
@@ -123,18 +127,18 @@ export default function City({ loc, others }) {
             <div className="absolute -inset-3 rounded-[32px] border border-white/10" />
             <div className="relative overflow-hidden rounded-[26px] bg-white p-3 shadow-2xl shadow-black/30">
               <img
-                src="/vayu/compressor.png"
+                src="/machine (4).webp"
                 alt={loc.imageAlt}
                 className="aspect-[4/3] w-full rounded-2xl bg-slate-100 object-contain"
               />
-              <figcaption className="absolute bottom-5 left-5 right-5 flex items-center gap-3 rounded-xl border border-white/70 bg-white/95 p-3 shadow-xl backdrop-blur-md sm:bottom-6 sm:left-6 sm:right-6">
+              {/* <figcaption className="absolute bottom-5 left-5 right-5 flex items-center gap-3 rounded-xl border border-white/70 bg-white/95 p-3 shadow-xl backdrop-blur-md sm:bottom-6 sm:left-6 sm:right-6">
                 <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-orange-50 text-[#f26a21]">
                   <Camera size={20} />
                 </span>
                 <span className="text-xs font-bold leading-5 text-[#092b50]">
                   {loc.imageAlt}
                 </span>
-              </figcaption>
+              </figcaption> */}
             </div>
           </figure>
         </div>
@@ -331,7 +335,7 @@ export default function City({ loc, others }) {
       </section>
 
       {/* FAQ */}
-      <section className={`${wrap} py-14 lg:py-13`}>
+      <section className={`${wrap} py-14 lg:py-13 `}>
         <SectionLabel>Frequently Asked Questions</SectionLabel>
         <Heading icon={MessageSquare}>{loc.faqTitle}</Heading>
 
