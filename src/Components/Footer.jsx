@@ -28,12 +28,9 @@ const productLinks = [
 ];
 
 const galleryImages = [
-  "/gallery/01.webp",
+
   "/gallery/02.webp",
-  "/gallery/03.webp",
-  "/gallery/04 (1).webp",
-  "/gallery/05.webp",
-  "/gallery/06.webp",
+  
 ];
 
 const socialLinks = [
@@ -218,7 +215,7 @@ New Delhi, Delhi - 110063
 
           <div>
             <h3 className="mb-5 text-base font-extrabold">GALLERY POSTS</h3>
-            <div className="grid max-w-[300px] grid-cols-3 gap-2.5">
+            <div className="grid max-w-[300px] grid-cols-1 gap-2.5">
               {galleryImages.map((src, index) => (
                 <div key={src} className=" overflow-hidden bg-[#252c39]">
                   <img

@@ -10,6 +10,7 @@ import Image from "next/image";
 import Clint from "@/Components/Client";
 import Testimonials from "@/Components/Testimonials";
 import VayuSections from "@/Components/VayuSection";
+import SupplyNetwork from "@/Components/SupplyNetwork";
 
 export const metadata = {
   title: "VAYU Screw Air Compressor Supplier in India | EutAir",
@@ -25,11 +26,13 @@ export default function Home() {
   <ProductsRange/>
   <VayuSections/>
   <Cta/>
+ 
     <WhyChoose/>
   <Industries/>
   <Benefits/>
   <Testimonials/>
   <Faq/>
+   {/* <SupplyNetwork/> */}
 
   </>
   );
