@@ -19,9 +19,7 @@ export const metadata = {
 export default function Home() {
   return (
     <>
-
   <Hero/>
-
   <About/>
   <Clint/>
   <ProductsRange/>
