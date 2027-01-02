@@ -63,6 +63,7 @@ const CONTACTS = [
   {
     Icon: Building2,
     text: "GSTIN: 07AAGFE0760MZZB",
+    href: "/",
     show: "hidden xl:flex",
   },
   {

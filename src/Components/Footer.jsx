@@ -147,9 +147,7 @@ New Delhi, Delhi - 110063
               <Phone size={30} fill="currentColor" strokeWidth={1.5} />
             </div>
             <div className="space-y-2 text-base font-semibold leading-6 text-[#b9c2cd]">
-              <a className="block transition hover:text-[#8bd5ff]" href="tel:+919582911766">
-                +91 95829 11766
-              </a>
+             
               <a className="block transition hover:text-[#8bd5ff]" href="https://wa.me/919582911766">
                 +91 95829 11766
               </a>
@@ -163,7 +161,8 @@ New Delhi, Delhi - 110063
             <div className="flex items-center gap-3">
            
               <div className=" rounded-2xl p-0">
-              <img src="/logofooter-removebg-preview.png" alt="" className="w-[250px]" />
+                <a href="/">
+              <img src="/logofooter-removebg-preview.png" alt="" className="w-[250px]" /> </a>
               
               </div>
             </div>
@@ -236,7 +235,9 @@ New Delhi, Delhi - 110063
                 <Mail size={18} className="mt-0.5 shrink-0 text-[#75caff]" />
                 <div>
                   <p className="mb-1 font-semibold text-white">Email ID</p>
-                  <p>support@eutair.com</p>
+                  <a href="mailto:support@eutair.com" className="transition hover:text-[#8bd5ff]">
+                    support@eutair.com
+                  </a>
                 </div>
               </div>
               

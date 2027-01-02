@@ -12,7 +12,7 @@ const defaultClients = [
   { name: "Real Estate Management", logo: "/6.webp" },
   { name: "Fowler", logo: "/7.webp" },
   { name: "Building Constructions", logo: "/8.webp" },
-  { name: "Building Constructions", logo: "/9 (1).webp" },
+
   { name: "Building Constructions", logo: "/9.webp" },
   { name: "Building Constructions", logo: "/19.webp" },
   { name: "Building Constructions", logo: "/21.webp" },

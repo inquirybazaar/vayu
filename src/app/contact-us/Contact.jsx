@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion, MotionConfig } from "framer-motion";
 import Link from "next/link";
 import { submitEnquiry } from "@/Components/submitEnquiry";
+import { PRODUCT_OPTIONS } from "@/lib/data";
 import {
   Home, ChevronRight, MessageSquareText, User, Mail, Phone, PhoneCall, MapPin,
   ArrowRight, Headphones, Settings, FileText,
@@ -72,7 +73,7 @@ export default function ContactPage() {
       name: d.name,
       phone: d.mobile,
       email: d.email,
-      product: "Contact Form",
+      product: d.product,
       message: d.message,
       place: "N/A",
       platform: "Contact Form",
@@ -127,6 +128,15 @@ export default function ContactPage() {
                 <Field icon={User} label="Name" name="name" />
                 <Field icon={Mail} label="Email" name="email" type="email" />
                 <Field icon={Phone} label="Mobile Number" name="mobile" type="tel" className="sm:col-span-2" />
+                <label className="flex gap-3 rounded-lg border border-slate-300 bg-white px-4 py-3 focus-within:border-orange-500 focus-within:ring-2 focus-within:ring-orange-200 sm:col-span-2">
+                  <Settings size={20} className="mt-0.5 shrink-0 text-slate-700" aria-hidden />
+                  <select name="product" required defaultValue="" aria-label="Select product" className="w-full min-w-0 bg-transparent text-slate-800 outline-none">
+                    <option value="" disabled>Select Product *</option>
+                    {PRODUCT_OPTIONS.map((option) => (
+                      <option key={option} value={option}>{option}</option>
+                    ))}
+                  </select>
+                </label>
                 <Field icon={MessageSquareText} label="Message" name="message" area className="sm:col-span-2" />
               </div>
               {status && (

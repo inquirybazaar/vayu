@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { motion, MotionConfig } from "framer-motion";
 import { X, Send } from "lucide-react";
 import { submitEnquiry } from "./submitEnquiry";
+import { PRODUCT_OPTIONS } from "@/lib/data";
 
 const EMAIL = "support@eutair.com";
 const HERO_IMG = "/machine%20(4).webp";
@@ -48,7 +49,7 @@ export default function Popup({ delay = 15000, open = false, onClose }) {
       name: d.name,
       phone: d.phone,
       email: d.email,
-      product: "Compressor / Quote Enquiry",
+      product: d.product,
       message: d.message,
       platform: "Quote Popup",
       platformEmail: EMAIL,
@@ -115,7 +116,13 @@ export default function Popup({ delay = 15000, open = false, onClose }) {
             <p className="text-slate-600">Tell us what you need and send it to our sales team.</p>
             <input name="name" required autoComplete="name" placeholder="Name" aria-label="Name" className={field} />
             <input name="phone" type="tel" required autoComplete="tel" placeholder="Phone number" aria-label="Phone number" className={field} />
-             <input name="email" required autoComplete="email" placeholder="Email Id" aria-label="email" className={field} />
+            <input name="email" required autoComplete="email" placeholder="Email Id" aria-label="email" className={field} />
+            <select name="product" required defaultValue="" aria-label="Select product" className={field}>
+              <option value="" disabled>Select Product *</option>
+              {PRODUCT_OPTIONS.map((option) => (
+                <option key={option} value={option}>{option}</option>
+              ))}
+            </select>
             <textarea name="message" rows={3} placeholder="Your air requirement" aria-label="Your air requirement" className={field} />
             {status && (
               <p className={`text-sm font-semibold ${status.startsWith("✅") ? "text-green-700" : "text-red-600"}`}>

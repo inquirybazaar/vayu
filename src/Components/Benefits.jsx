@@ -88,7 +88,7 @@ export default function Benefits({
             </div>
             <figcaption className="relative z-10 mx-auto flex w-fit items-center gap-3 rounded-full border border-[#d9edf8] bg-[#f4faff] px-5 py-2 text-sm font-bold tracking-[0.12em] text-[#244b66]">
               <span className="h-2 w-2 rounded-full bg-[#F54A00]" />
-              SL 22
+              SL 7
             </figcaption>
           </motion.figure>
 

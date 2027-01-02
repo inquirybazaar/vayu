@@ -5,7 +5,7 @@ import { motion, MotionConfig, useScroll, useTransform, useReducedMotion } from 
 import { ArrowRight, Plus, Phone, MessageCircle, Check } from "lucide-react";
 import { submitEnquiry } from "@/Components/submitEnquiry";
 import { openQuotePopup } from "@/Components/openQuotePopup";
-import { products } from "@/lib/data";
+import { PRODUCT_OPTIONS, products } from "@/lib/data";
 
 const field = "w-full rounded-2xl bg-white px-4 py-3 text-base text-slate-800 focus:outline-none focus:ring-4 focus:ring-orange-300";
 const button = "inline-flex items-center justify-center gap-2 rounded-full bg-orange-600 px-7 py-3 font-semibold text-white hover:bg-orange-700";
@@ -90,18 +90,18 @@ function flow(list) {
 }
 
 function modelRows(m) {
-  // Compressor (fixed / variable)
-  if (m.kw != null) {
-    return [
-      ["Pressure (bar g)", m.bar ?? "—"],
-      [m.minCfm ? "Full flow (CFM)" : "Flow (CFM)", flow(m.cfm)],
-      ...(m.minCfm ? [["Min-speed flow (CFM)", flow(m.minCfm)]] : []),
-      ["Noise", `${m.noise} dBA`],
-      ["Weight", `${m.weight} kg`],
-      ["Outlet (BSP)", m.outlet],
-      ["Size (mm)", m.size],
-    ];
-  }
+// Compressor (fixed / variable)
+if (m.kw != null) {
+  return [
+    [m.minCfm ? "Full flow (CFM)" : "Flow (CFM)", flow(m.cfm)],
+    ...(m.minCfm ? [["Min-speed flow (CFM)", flow(m.minCfm)]] : []),
+    ["Pressure (bar g)", m.bar ?? "—"],
+    ["Noise", `${m.noise} dBA`],
+    ["Weight", `${m.weight} kg`],
+    ["Outlet (BSP)", m.outlet],
+    ["Size (mm)", m.size],
+  ];
+}
   // Dryer
   if (m.cfm != null && m.weight != null && m.bar == null && m.capacity == null) {
     return [
@@ -220,7 +220,7 @@ export default function ProductDetail4({ params }) {
       name: d.name,
       phone: d.phone,
       email: d.email,
-      product: `${type} `,
+      product: d.product,
       message: d.message,
       place: "N/A",
       platform: "Product Quote Form",
@@ -441,10 +441,11 @@ export default function ProductDetail4({ params }) {
         const name = formData.get("name");
         const mobile = formData.get("mobile");
         const cfm = formData.get("cfm");
+        const selectedProduct = formData.get("product");
 
         const message = `Air Requirement Enquiry
 
-Product: ${productName}
+Product: ${selectedProduct}
 Name: ${name}
 Mobile: ${mobile}
 Air Needed: ${cfm} CFM
@@ -494,6 +495,21 @@ Suggested Model: ${
           />
         </label>
       </div>
+
+      <label className="mt-4 block font-semibold text-sky-950">
+        Select Product *
+        <select
+          name="product"
+          required
+          defaultValue={productName}
+          className={`${field} mt-2 border border-sky-200`}
+        >
+          <option value="" disabled>Select Product</option>
+          {PRODUCT_OPTIONS.map((option) => (
+            <option key={option} value={option}>{option}</option>
+          ))}
+        </select>
+      </label>
 
       {/* CFM and Pressure */}
       <div className="mt-4 grid gap-4 sm:grid-cols-2">
@@ -716,6 +732,12 @@ Suggested Model: ${
                 aria-label="Email ID"
                 className={field}
               />
+              <select name="product" required defaultValue={productName} aria-label="Select product" className={field}>
+                <option value="" disabled>Select Product *</option>
+                {PRODUCT_OPTIONS.map((option) => (
+                  <option key={option} value={option}>{option}</option>
+                ))}
+              </select>
               <textarea
                 name="message"
                 rows={4}

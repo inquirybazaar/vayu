@@ -1,4 +1,12 @@
 // Add more products as new keys. The key is the URL slug.
+export const PRODUCT_OPTIONS = [
+  "Fixed-Speed Screw Air Compressor",
+  "Variable-Speed Screw Air Compressor",
+  "Refrigerated Air Dryer",
+  "Air Receiver Tank",
+  "Compressed Air Line Filter",
+];
+
 export const products = {
   "fixed-speed-compressors": {
     type: "Fixed Speed",
@@ -89,7 +97,7 @@ export const products = {
         "A cooler lowers the air temperature before it goes to your line.",
       ],
     ],
-    pressures: [7, 8, 9.5, 12.5],
+    espressur: [7, 8, 9.5, 12.5],
     groups: [
       ["5–11 kW", 0, 11],
       ["15–22 kW", 12, 22],
