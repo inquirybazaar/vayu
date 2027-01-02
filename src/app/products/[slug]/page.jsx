@@ -216,11 +216,18 @@ export default function ProductDetail4({ params }) {
     setLoading(true);
     setStatus("Sending...");
     const d = Object.fromEntries(new FormData(form));
+    const selectedProduct =
+      typeof d.product === "string" ? d.product.trim() : "";
+    if (!selectedProduct) {
+      setLoading(false);
+      setStatus("❌ Please select a product.");
+      return;
+    }
     const result = await submitEnquiry({
       name: d.name,
       phone: d.phone,
       email: d.email,
-      product: d.product,
+      product: selectedProduct,
       message: d.message,
       place: "N/A",
       platform: "Product Quote Form",

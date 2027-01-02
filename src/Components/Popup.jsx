@@ -45,11 +45,18 @@ export default function Popup({ delay = 15000, open = false, onClose }) {
     setLoading(true);
     setStatus("Sending...");
     const d = Object.fromEntries(new FormData(e.currentTarget));
+    const selectedProduct =
+      typeof d.product === "string" ? d.product.trim() : "";
+    if (!selectedProduct) {
+      setLoading(false);
+      setStatus("❌ Please select a product.");
+      return;
+    }
     const result = await submitEnquiry({
       name: d.name,
       phone: d.phone,
       email: d.email,
-      product: d.product,
+      product: selectedProduct,
       message: d.message,
       platform: "Quote Popup",
       platformEmail: EMAIL,

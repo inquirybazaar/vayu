@@ -15,6 +15,11 @@ export async function submitEnquiry({
   }
 
   try {
+    const selectedProduct =
+      typeof product === "string" && product.trim()
+        ? product.trim()
+        : "N/A";
+
     const formData = {
       platform,
       supplierToken: "6a9fe072d936bdc2bb1d990f",
@@ -22,7 +27,7 @@ export async function submitEnquiry({
       name,
       phone,
       email,
-      product,
+      product: selectedProduct,
       message,
       place,
     };
@@ -35,7 +40,7 @@ export async function submitEnquiry({
     if (data?.success) {
       const whatsappText = `Hi, I am ${name}.
 Email: ${email}
-Product: ${product}
+Product: ${selectedProduct}
 Message: ${message}
 Contact: ${phone}`;
 
