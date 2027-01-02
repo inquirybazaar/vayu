@@ -309,8 +309,7 @@ export default function ProductDetail4({ params }) {
           </section>
         </Slide>
 
-        {/* Product range */}
-        <ProductsRange />
+      
 
         {/* 2. Bento highlights */}
         <Slide {...slide(1)}>
