@@ -32,7 +32,7 @@ const BENEFITS = [
 const TOTAL = BENEFITS.length;
 
 export default function Benefits({
-  image = "/machine (4).webp",
+  image = "/gallery/05.webp",
 }) {
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -83,7 +83,7 @@ export default function Benefits({
               <img
                 src={image}
                 alt="VAYU SL 22 screw air compressor"
-                className="relative z-10 h-[250px] w-full object-contain drop-shadow-[0_20px_18px_rgba(16,39,57,0.18)] sm:h-[360px]"
+                className="relative z-10 h-[250px] w-full object-fit drop-shadow-[0_20px_18px_rgba(16,39,57,0.18)] sm:h-[360px]"
               />
             </div>
             <figcaption className="relative z-10 mx-auto flex w-fit items-center gap-3 rounded-full border border-[#d9edf8] bg-[#f4faff] px-5 py-2 text-sm font-bold tracking-[0.12em] text-[#244b66]">

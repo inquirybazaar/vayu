@@ -156,31 +156,26 @@ export default function ProductsRange() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.65 }}
-            className="mb-9 grid gap-6 sm:mb-10 md:gap-8 lg:mb-16 lg:grid-cols-[1fr_auto] lg:items-end"
+            className="mx-auto mb-9 max-w-4xl text-center sm:mb-10 md:mb-12 lg:mb-16"
           >
-            <div>
-              <div className="mb-4 flex items-center gap-3 sm:mb-5">
-                <span className="h-px w-8 bg-gray-400 sm:w-10" />
-
-                <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#F54A00] sm:text-[11px] sm:tracking-[0.28em]">
-                  Engineered for performance
-                </p>
-              </div>
-
-              <h2 className="max-w-4xl text-[clamp(34px,6vw,50px)] font-black leading-[0.98] tracking-[-0.065em] text-[#092c50] lg:text-[50px] lg:leading-[0.94] lg:tracking-[-0.075em]">
-                Industrial Compressed
-                <span className="mt-2 block text-[#F54A00]">
-                  Air Systems
-                </span>
-              </h2>
-            </div>
-            
-
-            <div className="max-w-sm border-l-2 border-[#79c7f2] pl-4 sm:pl-5 lg:mb-2">
-              <p className="text-[13px] leading-6 text-[#5e7689] sm:text-sm sm:leading-7 md:text-base">
-                Start with how your plant uses air. Compare the two compressor types, then choose a dryer, receiver and filters to suit your production line.
+            <div className="mb-4 flex items-center justify-center gap-3 sm:mb-5">
+              <span className="h-px w-8 bg-gray-400 sm:w-10" />
+              <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#F54A00] sm:text-[11px] sm:tracking-[0.28em]">
+                Engineered for performance
               </p>
+              <span className="h-px w-8 bg-gray-400 sm:w-10" />
             </div>
+
+            <h2 className="mx-auto max-w-4xl text-[clamp(34px,6vw,50px)] font-black leading-[0.98] tracking-[-0.065em] text-[#092c50] lg:text-[50px] lg:leading-[0.94] lg:tracking-[-0.075em]">
+              Industrial Compressed
+              <span className="mt-2 block text-[#F54A00]">
+                Air Systems
+              </span>
+            </h2>
+
+            <p className="mx-auto mt-5 max-w-2xl text-[13px] leading-6 text-[#5e7689] sm:text-sm sm:leading-7 md:text-base">
+              Start with how your plant uses air. Compare the two compressor types, then choose a dryer, receiver and filters to suit your production line.
+            </p>
           </motion.div>
 
           {/* Responsive Product Grid */}

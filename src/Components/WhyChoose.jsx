@@ -101,7 +101,7 @@ function ValueCard({ point, index, isOpen, onToggle }) {
   );
 }
 
-export default function WhyChooseSlider({ image = "/VAYU about.webp" }) {
+export default function WhyChooseSlider({ image = "/gallery/02.webp" }) {
   const [[page, direction], setPage] = useState([0, 1]);
   const [open, setOpen] = useState(null);
   const [paused, setPaused] = useState(false);

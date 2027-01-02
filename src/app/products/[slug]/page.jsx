@@ -6,6 +6,7 @@ import { ArrowRight, Plus, Phone, Check } from "lucide-react";
 import { submitEnquiry } from "@/Components/submitEnquiry";
 import { openQuotePopup } from "@/Components/openQuotePopup";
 import WhatsAppIcon from "@/Components/WhatsAppIcon";
+import ProductsRange from "@/Components/Products";
 import { PRODUCT_OPTIONS, products } from "@/lib/data";
 
 const field = "w-full rounded-2xl bg-white px-4 py-3 text-base text-slate-800 focus:outline-none focus:ring-4 focus:ring-orange-300";
@@ -307,6 +308,9 @@ export default function ProductDetail4({ params }) {
             </div>
           </section>
         </Slide>
+
+        {/* Product range */}
+        <ProductsRange />
 
         {/* 2. Bento highlights */}
         <Slide {...slide(1)}>
