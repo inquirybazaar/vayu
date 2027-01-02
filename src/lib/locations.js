@@ -40,7 +40,7 @@ const locations = [
       },
       {
         "label": "VAYU",
-        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+        "href": "/products"
       }
     ],
     "buttons": [
@@ -127,11 +127,11 @@ const locations = [
       "sources": [
         {
           "label": "Fixed speed",
-          "href": "https://vayupower.com/products/fixed-speed-compressors"
+          "href": "/products/fixed-speed-compressors"
         },
         {
           "label": "Variable speed",
-          "href": "https://vayupower.com/products/variable-speed-compressors"
+          "href": "/products/variable-speed-compressors"
         }
       ]
     },
@@ -156,7 +156,7 @@ const locations = [
           "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
           "link": {
             "label": "VAYU air compressor range →",
-            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+            "href": "/products"
           }
         },
         {
@@ -164,7 +164,7 @@ const locations = [
           "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
           "link": {
             "label": "Dryers and filters →",
-            "href": "https://eutair.com/products/air-treatment"
+            "href": "/products"
           }
         },
         {
@@ -272,7 +272,7 @@ const locations = [
       },
       {
         "label": "VAYU",
-        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+        "href": "/products"
       }
     ],
     "buttons": [
@@ -367,11 +367,11 @@ const locations = [
       "sources": [
         {
           "label": "Fixed speed",
-          "href": "https://vayupower.com/products/fixed-speed-compressors"
+          "href": "/products/fixed-speed-compressors"
         },
         {
           "label": "Variable speed",
-          "href": "https://vayupower.com/products/variable-speed-compressors"
+          "href": "/products/variable-speed-compressors"
         }
       ]
     },
@@ -396,7 +396,7 @@ const locations = [
           "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
           "link": {
             "label": "VAYU air compressor range →",
-            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+            "href": "/products"
           }
         },
         {
@@ -404,7 +404,7 @@ const locations = [
           "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
           "link": {
             "label": "Dryers and filters →",
-            "href": "https://eutair.com/products/air-treatment"
+            "href": "/products"
           }
         },
         {
@@ -512,7 +512,7 @@ const locations = [
       },
       {
         "label": "VAYU",
-        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+        "href": "/products"
       }
     ],
     "buttons": [
@@ -600,11 +600,11 @@ const locations = [
       "sources": [
         {
           "label": "Fixed speed",
-          "href": "https://vayupower.com/products/fixed-speed-compressors"
+          "href": "/products/fixed-speed-compressors"
         },
         {
           "label": "Variable speed",
-          "href": "https://vayupower.com/products/variable-speed-compressors"
+          "href": "/products/variable-speed-compressors"
         }
       ]
     },
@@ -629,7 +629,7 @@ const locations = [
           "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
           "link": {
             "label": "VAYU air compressor range →",
-            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+            "href": "/products"
           }
         },
         {
@@ -637,7 +637,7 @@ const locations = [
           "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
           "link": {
             "label": "Dryers and filters →",
-            "href": "https://eutair.com/products/air-treatment"
+            "href": "/products"
           }
         },
         {
@@ -745,7 +745,7 @@ const locations = [
       },
       {
         "label": "VAYU",
-        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+        "href": "/products"
       }
     ],
     "buttons": [
@@ -843,11 +843,11 @@ const locations = [
       "sources": [
         {
           "label": "Fixed speed",
-          "href": "https://vayupower.com/products/fixed-speed-compressors"
+          "href": "/products/fixed-speed-compressors"
         },
         {
           "label": "Variable speed",
-          "href": "https://vayupower.com/products/variable-speed-compressors"
+          "href": "/products/variable-speed-compressors"
         }
       ]
     },
@@ -872,7 +872,7 @@ const locations = [
           "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
           "link": {
             "label": "VAYU air compressor range →",
-            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+            "href": "/products"
           }
         },
         {
@@ -880,7 +880,7 @@ const locations = [
           "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
           "link": {
             "label": "Dryers and filters →",
-            "href": "https://eutair.com/products/air-treatment"
+            "href": "/products"
           }
         },
         {
@@ -988,7 +988,7 @@ const locations = [
       },
       {
         "label": "VAYU",
-        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+        "href": "/products"
       }
     ],
     "buttons": [
@@ -1078,11 +1078,11 @@ const locations = [
       "sources": [
         {
           "label": "Fixed speed",
-          "href": "https://vayupower.com/products/fixed-speed-compressors"
+          "href": "/products/fixed-speed-compressors"
         },
         {
           "label": "Variable speed",
-          "href": "https://vayupower.com/products/variable-speed-compressors"
+          "href": "/products/variable-speed-compressors"
         }
       ]
     },
@@ -1107,7 +1107,7 @@ const locations = [
           "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
           "link": {
             "label": "VAYU air compressor range →",
-            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+            "href": "/products"
           }
         },
         {
@@ -1115,7 +1115,7 @@ const locations = [
           "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
           "link": {
             "label": "Dryers and filters →",
-            "href": "https://eutair.com/products/air-treatment"
+            "href": "/products"
           }
         },
         {
@@ -1223,7 +1223,7 @@ const locations = [
       },
       {
         "label": "VAYU",
-        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+        "href": "/products"
       }
     ],
     "buttons": [
@@ -1310,11 +1310,11 @@ const locations = [
       "sources": [
         {
           "label": "Fixed speed",
-          "href": "https://vayupower.com/products/fixed-speed-compressors"
+          "href": "/products/fixed-speed-compressors"
         },
         {
           "label": "Variable speed",
-          "href": "https://vayupower.com/products/variable-speed-compressors"
+          "href": "/products/variable-speed-compressors"
         }
       ]
     },
@@ -1339,7 +1339,7 @@ const locations = [
           "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
           "link": {
             "label": "VAYU air compressor range →",
-            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+            "href": "/products"
           }
         },
         {
@@ -1347,7 +1347,7 @@ const locations = [
           "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
           "link": {
             "label": "Dryers and filters →",
-            "href": "https://eutair.com/products/air-treatment"
+            "href": "/products"
           }
         },
         {
@@ -1455,7 +1455,7 @@ const locations = [
       },
       {
         "label": "VAYU",
-        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+        "href": "/products"
       }
     ],
     "buttons": [
@@ -1541,11 +1541,11 @@ const locations = [
       "sources": [
         {
           "label": "Fixed speed",
-          "href": "https://vayupower.com/products/fixed-speed-compressors"
+          "href": "/products/fixed-speed-compressors"
         },
         {
           "label": "Variable speed",
-          "href": "https://vayupower.com/products/variable-speed-compressors"
+          "href": "/products/variable-speed-compressors"
         }
       ]
     },
@@ -1570,7 +1570,7 @@ const locations = [
           "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
           "link": {
             "label": "VAYU air compressor range →",
-            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+            "href": "/products"
           }
         },
         {
@@ -1578,7 +1578,7 @@ const locations = [
           "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
           "link": {
             "label": "Dryers and filters →",
-            "href": "https://eutair.com/products/air-treatment"
+            "href": "/products"
           }
         },
         {
@@ -1686,7 +1686,7 @@ const locations = [
       },
       {
         "label": "VAYU",
-        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+        "href": "/products"
       }
     ],
     "buttons": [
@@ -1773,11 +1773,11 @@ const locations = [
       "sources": [
         {
           "label": "Fixed speed",
-          "href": "https://vayupower.com/products/fixed-speed-compressors"
+          "href": "/products/fixed-speed-compressors"
         },
         {
           "label": "Variable speed",
-          "href": "https://vayupower.com/products/variable-speed-compressors"
+          "href": "/products/variable-speed-compressors"
         }
       ]
     },
@@ -1802,7 +1802,7 @@ const locations = [
           "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
           "link": {
             "label": "VAYU air compressor range →",
-            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+            "href": "/products"
           }
         },
         {
@@ -1810,7 +1810,7 @@ const locations = [
           "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
           "link": {
             "label": "Dryers and filters →",
-            "href": "https://eutair.com/products/air-treatment"
+            "href": "/products"
           }
         },
         {
@@ -1918,7 +1918,7 @@ const locations = [
       },
       {
         "label": "VAYU",
-        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+        "href": "/products"
       }
     ],
     "buttons": [
@@ -2010,11 +2010,11 @@ const locations = [
       "sources": [
         {
           "label": "Fixed speed",
-          "href": "https://vayupower.com/products/fixed-speed-compressors"
+          "href": "/products/fixed-speed-compressors"
         },
         {
           "label": "Variable speed",
-          "href": "https://vayupower.com/products/variable-speed-compressors"
+          "href": "/products/variable-speed-compressors"
         }
       ]
     },
@@ -2039,7 +2039,7 @@ const locations = [
           "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
           "link": {
             "label": "VAYU air compressor range →",
-            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+            "href": "/products"
           }
         },
         {
@@ -2047,7 +2047,7 @@ const locations = [
           "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
           "link": {
             "label": "Dryers and filters →",
-            "href": "https://eutair.com/products/air-treatment"
+            "href": "/products"
           }
         },
         {
@@ -2155,7 +2155,7 @@ const locations = [
       },
       {
         "label": "VAYU",
-        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+        "href": "/products"
       }
     ],
     "buttons": [
@@ -2244,11 +2244,11 @@ const locations = [
       "sources": [
         {
           "label": "Fixed speed",
-          "href": "https://vayupower.com/products/fixed-speed-compressors"
+          "href": "/products/fixed-speed-compressors"
         },
         {
           "label": "Variable speed",
-          "href": "https://vayupower.com/products/variable-speed-compressors"
+          "href": "/products/variable-speed-compressors"
         }
       ]
     },
@@ -2273,7 +2273,7 @@ const locations = [
           "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
           "link": {
             "label": "VAYU air compressor range →",
-            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+            "href": "/products"
           }
         },
         {
@@ -2281,7 +2281,7 @@ const locations = [
           "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
           "link": {
             "label": "Dryers and filters →",
-            "href": "https://eutair.com/products/air-treatment"
+            "href": "/products"
           }
         },
         {
@@ -2389,7 +2389,7 @@ const locations = [
       },
       {
         "label": "VAYU",
-        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+        "href": "/products"
       }
     ],
     "buttons": [
@@ -2480,11 +2480,11 @@ const locations = [
       "sources": [
         {
           "label": "Fixed speed",
-          "href": "https://vayupower.com/products/fixed-speed-compressors"
+          "href": "/products/fixed-speed-compressors"
         },
         {
           "label": "Variable speed",
-          "href": "https://vayupower.com/products/variable-speed-compressors"
+          "href": "/products/variable-speed-compressors"
         }
       ]
     },
@@ -2509,7 +2509,7 @@ const locations = [
           "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
           "link": {
             "label": "VAYU air compressor range →",
-            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+            "href": "/products"
           }
         },
         {
@@ -2517,7 +2517,7 @@ const locations = [
           "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
           "link": {
             "label": "Dryers and filters →",
-            "href": "https://eutair.com/products/air-treatment"
+            "href": "/products"
           }
         },
         {
@@ -2625,7 +2625,7 @@ const locations = [
       },
       {
         "label": "VAYU",
-        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+        "href": "/products"
       }
     ],
     "buttons": [
@@ -2713,11 +2713,11 @@ const locations = [
       "sources": [
         {
           "label": "Fixed speed",
-          "href": "https://vayupower.com/products/fixed-speed-compressors"
+          "href": "/products/fixed-speed-compressors"
         },
         {
           "label": "Variable speed",
-          "href": "https://vayupower.com/products/variable-speed-compressors"
+          "href": "/products/variable-speed-compressors"
         }
       ]
     },
@@ -2742,7 +2742,7 @@ const locations = [
           "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
           "link": {
             "label": "VAYU air compressor range →",
-            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+            "href": "/products"
           }
         },
         {
@@ -2750,7 +2750,7 @@ const locations = [
           "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
           "link": {
             "label": "Dryers and filters →",
-            "href": "https://eutair.com/products/air-treatment"
+            "href": "/products"
           }
         },
         {
@@ -2858,7 +2858,7 @@ const locations = [
       },
       {
         "label": "VAYU",
-        "href": "https://eutair.com/products/vayu-screw-air-compressor"
+        "href": "/products"
       }
     ],
     "buttons": [
@@ -2950,11 +2950,11 @@ const locations = [
       "sources": [
         {
           "label": "Fixed speed",
-          "href": "https://vayupower.com/products/fixed-speed-compressors"
+          "href": "/products/fixed-speed-compressors"
         },
         {
           "label": "Variable speed",
-          "href": "https://vayupower.com/products/variable-speed-compressors"
+          "href": "/products/variable-speed-compressors"
         }
       ]
     },
@@ -2979,7 +2979,7 @@ const locations = [
           "text": "Request the free air delivery in cubic feet per minute (CFM) at the quoted pressure. Check that each air compressor offer uses comparable reference conditions. Motor power in kilowatts tells you the size of the drive. The flow figure tells you how much air the machine can supply.",
           "link": {
             "label": "VAYU air compressor range →",
-            "href": "https://eutair.com/products/vayu-screw-air-compressor"
+            "href": "/products"
           }
         },
         {
@@ -2987,7 +2987,7 @@ const locations = [
           "text": "List the required air quality beside each process. Ask for the pressure loss across the proposed dryer and filters at peak flow. Include the connecting pipework between the air compressor and the machines in the estimate, especially where different contractors are pricing separate parts of the system.",
           "link": {
             "label": "Dryers and filters →",
-            "href": "https://eutair.com/products/air-treatment"
+            "href": "/products"
           }
         },
         {

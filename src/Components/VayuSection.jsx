@@ -328,12 +328,12 @@ function AirSizing() {
 }
 
 const SPEEDS = [
-  { title: "Fixed-speed compressors", img: "/machine%20(4).webp", pos: "50% 78%", alt: "Tank-mounted VAYU SL 7 with dryer", href: "/products/fixed-speed", link: "See SL models and flow",
+  { title: "Fixed-speed compressors", img: "/machine%20(4).webp", pos: "50% 78%", alt: "Tank-mounted VAYU SL 7 with dryer", href: "/products/fixed-speed-compressors", link: "See SL models and flow",
     text: "For plants that draw about the same air all day. The motor runs at one speed, so there is less to set up and less to maintain.",
     chart: (
       <svg viewBox="0 0 600 90" preserveAspectRatio="none" role="img" aria-label="Steady air demand with the motor held at one speed" style={{ display: "block", width: "100%", height: 84 }}><g className="run" fill="none" strokeLinecap="round"><path vectorEffect="non-scaling-stroke" stroke="#0E3F69" strokeWidth="2.5" strokeDasharray="7 6" d="M0 56 c38 0 38 -9 75 -9 c38 0 38 9 75 9 c38 0 38 -6 75 -6 c38 0 38 6 75 6 c38 0 38 -9 75 -9 c38 0 38 9 75 9 c38 0 38 -6 75 -6 c38 0 38 6 75 6 c38 0 38 -9 75 -9 c38 0 38 9 75 9 c38 0 38 -6 75 -6 c38 0 38 6 75 6"></path></g><path vectorEffect="non-scaling-stroke" fill="none" stroke="#FF6A13" strokeWidth="5" d="M0 30 H600"></path></svg>
     ) },
-  { title: "Variable-speed compressors", img: "/Industrial Orange VAYU.png", pos: "50% 82%", alt: "Base-mounted VAYU SL 22", href: "/products/variable-speed", link: "See SL-V models and flow",
+  { title: "Variable-speed compressors", img: "/Industrial Orange VAYU.png", pos: "50% 82%", alt: "Base-mounted VAYU SL 22", href: "/products/variable-speed-compressors", link: "See SL-V models and flow",
     text: "For plants where demand moves between shifts or batches. The drive slows the motor at part load, so you use less power when you use less air.",
     chart: (
       <svg viewBox="0 0 600 90" preserveAspectRatio="none" role="img" aria-label="Changing air demand with the motor speed following it" style={{ display: "block", width: "100%", height: 84 }}><g className="run" fill="none" strokeLinecap="round"><path vectorEffect="non-scaling-stroke" stroke="#FF6A13" strokeWidth="5" d="M-288 50 c40 0 40 -38 80 -38 c40 0 40 18 80 18 c40 0 40 30 80 30 c30 0 30 -10 60 -10 c40 0 40 -38 80 -38 c40 0 40 18 80 18 c40 0 40 30 80 30 c30 0 30 -10 60 -10 c40 0 40 -38 80 -38 c40 0 40 18 80 18 c40 0 40 30 80 30 c30 0 30 -10 60 -10 c40 0 40 -38 80 -38 c40 0 40 18 80 18 c40 0 40 30 80 30 c30 0 30 -10 60 -10"></path><path vectorEffect="non-scaling-stroke" stroke="#0E3F69" strokeWidth="2.5" strokeDasharray="7 6" d="M0 66 c40 0 40 -38 80 -38 c40 0 40 18 80 18 c40 0 40 30 80 30 c30 0 30 -10 60 -10 c40 0 40 -38 80 -38 c40 0 40 18 80 18 c40 0 40 30 80 30 c30 0 30 -10 60 -10 c40 0 40 -38 80 -38 c40 0 40 18 80 18 c40 0 40 30 80 30 c30 0 30 -10 60 -10"></path></g></svg>

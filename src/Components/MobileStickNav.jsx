@@ -15,14 +15,11 @@ import WhatsAppIcon from "./WhatsAppIcon";
 
 
 const categories = [
-  { name: "Fixed Speed Screw Compressors", slug: "fixed-speed-screw-compressors" },
-  { name: "Variable Speed Screw Compressors", slug: "variable-speed-screw-compressors" },
-  { name: "Oil Free Screw Compressors", slug: "oil-free-screw-compressors" },
-  { name: "Reciprocating Air Compressors", slug: "reciprocating-air-compressors" },
-  { name: "Portable Air Compressors", slug: "portable-air-compressors" },
-  { name: "Air Dryers", slug: "air-dryers" },
+  { name: "Fixed-Speed Screw Compressors", slug: "fixed-speed-compressors" },
+  { name: "Variable-Speed Screw Compressors", slug: "variable-speed-compressors" },
+  { name: "Refrigerated Air Dryers", slug: "air-dryer" },
   { name: "Air Receivers", slug: "air-receivers" },
-  { name: "Air Filters", slug: "air-filters" },
+  { name: "Downstream Line Filters", slug: "line-filter" },
 ];
 
 export default function MobileStickyNav({

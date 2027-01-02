@@ -15,7 +15,7 @@ export const products = {
       title: "VAYU Fixed-Speed Screw Air Compressors 5–45 kW | EutAir",
       description:
         "Explore VAYU fixed-speed screw air compressors from 5–45 kW with 7–12.5 bar pressure options. Compare SL models and request an EutAir quote for your factory.",
-      canonical: "/products/fixed-speed",
+      canonical: "/products/fixed-speed-compressors",
       keywords: [
         "Fixed-Speed Screw Air Compressor",
         "VAYU SL Series",
@@ -260,7 +260,7 @@ export const products = {
       title: "VAYU Variable-Speed VFD Screw Air Compressors | EutAir",
       description:
         "Compare VAYU variable-speed screw air compressors, 5–45 kW, with VFD control for changing air demand. Ask EutAir for model selection and a tailored quote.",
-      canonical: "/products/variable-speed",
+      canonical: "/products/variable-speed-compressors",
       keywords: [
         "Variable-Speed Screw Air Compressor",
         "VAYU VFD compressor",
@@ -733,7 +733,7 @@ export const products = {
       title: "VAYU Vertical Air Receiver Tanks 500–1000 L | EutAir",
       description:
         "Compare 500 and 1,000 litre VAYU vertical air receiver tanks with 10 and 12.5 bar options. Discuss compressed air storage needs and get a quote with EutAir.",
-      canonical: "/products/air-receiver",
+      canonical: "/products/air-receivers",
       keywords: [
         "Air Receiver Tank",
         "VAYU air receiver",
@@ -1136,9 +1136,6 @@ export const products = {
   },
 };
 
-// Short slugs used by product cards and navigation.
-products["fixed-speed-compressors"];
- products["variable-speed-compressors"];
-products["air-dryer"]
-products["air-receivers"];
-products["line-filter"]
+// Canonical product slugs used by navigation and product routes.
+products["air-dryer"] = products["dryers"];
+products["line-filter"] = products["filters"];

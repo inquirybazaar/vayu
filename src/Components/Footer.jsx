@@ -20,10 +20,10 @@ const quickLinks = [
 ];
 
 const productLinks = [
-  { label: "Fixed-Speed Screw Compressors", href: "/products/fixed-speed" },
-  { label: "Variable-Speed Screw Compressors", href: "/products/variable-speed" },
+  { label: "Fixed-Speed Screw Compressors", href: "/products/fixed-speed-compressors" },
+  { label: "Variable-Speed Screw Compressors", href: "/products/variable-speed-compressors" },
   { label: "Refrigerated Air Dryers", href: "/products/air-dryer" },
-  { label: "Air Receivers", href: "/products/air-receiver" },
+  { label: "Air Receivers", href: "/products/air-receivers" },
   { label: "Downstream Line Filters", href: "/products/line-filter" },
 ];
 

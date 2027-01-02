@@ -291,6 +291,20 @@ export default function ProductDetail4({ params }) {
                 <WhatsAppIcon className="h-[18px] w-[18px]" /> WhatsApp now
               </a>
             </div>
+            {/* ELGi BRAND BADGE */}
+            <div className="relative z-20 mt-5 flex justify-center">
+              <div className="flex items-center gap-2 rounded-2xl border border-[#dceaf2] bg-white px-4 py-2.5 shadow-[0_8px_25px_rgba(16,43,64,0.16)] sm:px-6 sm:py-3">
+                <span className="h-8 w-1.5 -skew-x-12 bg-[#F54A00] sm:h-10" />
+                <div className="flex items-center gap-2">
+                  <span className="text-xs italic text-[#526b7c] sm:text-sm">
+                    A Brand of
+                  </span>
+                  <span className="text-2xl font-black tracking-tight text-[#102b40] sm:text-3xl">
+                    ELGi
+                  </span>
+                </div>
+              </div>
+            </div>
           </section>
         </Slide>
 

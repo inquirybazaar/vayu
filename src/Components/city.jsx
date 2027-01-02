@@ -70,7 +70,7 @@ export default function City({ loc, others }) {
   const quoteIcons = [Truck, Wind, Coins];
   const quoteLinks = [
     "/products/fixed-speed-compressors",
-    "/products/dryers",
+    "/products/air-dryer",
     "/services/amc-services"
   ];
 
