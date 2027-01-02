@@ -150,33 +150,50 @@ export default function ProductsRange() {
 
         <div className="mx-auto max-w-[1500px]">
 
-          {/* Section Heading */}
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.65 }}
-            className="mx-auto mb-9 max-w-4xl text-center sm:mb-10 md:mb-12 lg:mb-16"
-          >
-            <div className="mb-4 flex items-center justify-center gap-3 sm:mb-5">
-              <span className="h-px w-8 bg-gray-400 sm:w-10" />
-              <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#F54A00] sm:text-[11px] sm:tracking-[0.28em]">
-                Engineered for performance
-              </p>
-              <span className="h-px w-8 bg-gray-400 sm:w-10" />
-            </div>
+        {/* Section Heading + ELGi Badge */}
+<motion.div
+  initial={{ opacity: 0, y: 24 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true }}
+  transition={{ duration: 0.65 }}
+  className="mb-9 flex flex-col items-start justify-between gap-6 sm:mb-10 md:mb-12 lg:mb-16 lg:flex-row lg:items-center"
+>
+  {/* LEFT CONTENT */}
+  <div className="max-w-4xl text-left">
+    <div className="mb-4 flex items-center gap-3 sm:mb-5">
+      <span className="h-px w-8 bg-gray-400 sm:w-10" />
+      <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#F54A00] sm:text-[11px] sm:tracking-[0.28em]">
+        Engineered for performance
+      </p>
+    </div>
 
-            <h2 className="mx-auto max-w-4xl text-[clamp(34px,6vw,50px)] font-black leading-[0.98] tracking-[-0.065em] text-[#092c50] lg:text-[50px] lg:leading-[0.94] lg:tracking-[-0.075em]">
-              Industrial Compressed
-              <span className="mt-2 block text-[#F54A00]">
-                Air Systems
-              </span>
-            </h2>
+    <h2 className="max-w-4xl text-[clamp(34px,6vw,50px)] font-black leading-[0.98] tracking-[-0.065em] text-[#092c50] lg:text-[50px] lg:leading-[0.94] lg:tracking-[-0.075em]">
+      Industrial Compressed
+      <span className="mt-2 block text-[#F54A00]">
+        Air Systems
+      </span>
+    </h2>
 
-            <p className="mx-auto mt-5 max-w-2xl text-[13px] leading-6 text-[#5e7689] sm:text-sm sm:leading-7 md:text-base">
-              Start with how your plant uses air. Compare the two compressor types, then choose a dryer, receiver and filters to suit your production line.
-            </p>
-          </motion.div>
+    <p className="mt-5 max-w-2xl text-[13px] leading-6 text-[#5e7689] sm:text-sm sm:leading-7 md:text-base">
+      Start with how your plant uses air. Compare the two compressor types,
+      then choose a dryer, receiver and filters to suit your production line.
+    </p>
+  </div>
+
+  {/* RIGHT - ELGi BRAND BADGE */}
+  <div className="relative z-20 flex shrink-0 justify-center lg:justify-end">
+    <div className="flex items-center gap-2 rounded-2xl border border-[#dceaf2] bg-white px-4 py-2.5 shadow-[0_8px_25px_rgba(16,43,64,0.16)] sm:px-6 sm:py-3">
+      <div className="flex items-center gap-2">
+        <span className="text-xs italic text-[#0a141b] sm:text-sm">
+          A Brand of
+        </span>
+        <span className="text-2xl font-black tracking-tight text-[#102b40] sm:text-3xl">
+          ELGi
+        </span>
+      </div>
+    </div>
+  </div>
+</motion.div>
 
           {/* Responsive Product Grid */}
 <div className="grid grid-cols-2 gap-3 sm:grid-cols-2 sm:gap-5 md:gap-6 xl:grid-cols-5 xl:gap-4">
