@@ -38,6 +38,11 @@ function Field({ icon: Icon, label, name, type = "text", area, className = "" })
         type={area ? undefined : type}
         rows={area ? 4 : undefined}
         required
+        pattern={type === "tel" ? "[0-9]{10}" : undefined}
+        maxLength={type === "tel" ? 10 : undefined}
+        minLength={type === "tel" ? 10 : undefined}
+        inputMode={type === "tel" ? "numeric" : undefined}
+        title={type === "tel" ? "Enter exactly 10 digits" : undefined}
         placeholder={`${label} *`}
         aria-label={label}
         className="w-full min-w-0 bg-transparent text-slate-800 outline-none placeholder:text-slate-500"
@@ -128,7 +133,7 @@ export default function ContactPage() {
             </div>
             <form onSubmit={handleSubmit} className="-mt-1 rounded-b-3xl rounded-tr-3xl bg-white/90 p-6 shadow-xl shadow-slate-900/10 md:p-8">
               <p className="leading-7 text-slate-800">
-               Fill in the details below and
+                Fill in the details below and
                 our team will get back to you shortly.
               </p>
               <div className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -174,43 +179,45 @@ export default function ContactPage() {
             <InfoCard icon={Mail} title="Email ID">
               <a href={`mailto:${EMAIL}`} className="font-semibold text-black">{EMAIL}</a>
             </InfoCard>
-          <InfoCard icon={MapPin} >
-  <div className="space-y-3 font-semibold text-black ">
-    <div>
-      <p className="font-bold">Branch Office</p>
-      <p className="font-normal">
-        Xu1, Greater Noida, Ghaziabad, Uttar Pradesh 201308
-      </p>
-    </div>
 
-  </div>
-</InfoCard>
+            <InfoCard icon={MapPin}  >
+              <div className="space-y-3 font-semibold text-black ">
 
-<InfoCard icon={MapPin}  >
-  <div className="space-y-3 font-semibold text-black ">
-  
-    <div className="border-t border-slate-200 pt-3">
-      <p className="font-bold">Head Office</p>
-      <p className="font-normal">
-        T-3, Third Floor, Ansal Utility Tower, A2 Block, Paschim Vihar,
-New Delhi, Delhi - 110063
-      </p>
-    </div>
-  </div>
-</InfoCard>
+                <div className="border-t border-slate-200 pt-3">
+                  <p className="font-bold">Head Office</p>
+                  <p className="font-normal">
+                    T-3, Third Floor, Ansal Utility Tower, A2 Block, Paschim Vihar,
+                    New Delhi, Delhi - 110063
+                  </p>
+                </div>
+              </div>
+            </InfoCard>
+            <InfoCard icon={MapPin} >
+              <div className="space-y-3 font-semibold text-black ">
+                <div>
+                  <p className="font-bold">Branch Office</p>
+                  <p className="font-normal">
+                    Xu1, Greater Noida, Ghaziabad, Uttar Pradesh 201308
+                  </p>
+                </div>
+
+              </div>
+            </InfoCard>
+
+
           </div>
         </section>
 
         {/* Map */}
         <section className="relative  w-full  py-6">
-<iframe
-  title="EutAir Equipment LLP - Noida Office"
-  src="https://maps.google.com/maps?q=EutAir%20Equipment%20LLP%2C%20Greater%20Noida%2C%20Uttar%20Pradesh&z=17&output=embed"
-  loading="lazy"
-  className="h-80 w-full"
-  allowFullScreen
-  referrerPolicy="no-referrer-when-downgrade"
-/>
+          <iframe
+            title="EutAir Equipment LLP - Noida Office"
+            src="https://maps.google.com/maps?q=EutAir%20Equipment%20LLP%2C%20Greater%20Noida%2C%20Uttar%20Pradesh&z=17&output=embed"
+            loading="lazy"
+            className="h-80 w-full"
+            allowFullScreen
+            referrerPolicy="no-referrer-when-downgrade"
+          />
         </section>
 
         {/* Feature strip */}

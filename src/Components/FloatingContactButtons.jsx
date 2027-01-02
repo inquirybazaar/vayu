@@ -1,6 +1,7 @@
 "use client";
 
-import { Phone, MessageCircle } from "lucide-react";
+import { Phone } from "lucide-react";
+import WhatsAppIcon from "./WhatsAppIcon";
 
 export default function FloatingContactButtons() {
   return (
@@ -22,7 +23,7 @@ export default function FloatingContactButtons() {
         title="WhatsApp us"
         className="group flex mt-2 h-12 w-12 items-center justify-center rounded-full bg-[#0e8138] text-white shadow-[0_8px_24px_rgba(37,211,102,.35)] transition hover:-translate-y-1 hover:bg-[#20bd5a] sm:h-14 sm:w-14"
       >
-        <MessageCircle className="h-6 w-6 sm:h-7 sm:w-7" fill="currentColor" />
+        <WhatsAppIcon className="h-7 w-7 sm:h-8 sm:w-8" />
       </a>
     </div>
   );

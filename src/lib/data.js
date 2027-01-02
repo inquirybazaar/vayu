@@ -1137,8 +1137,8 @@ export const products = {
 };
 
 // Short slugs used by product cards and navigation.
-products["fixed-speed"] = products["fixed-speed-compressors"];
-products["variable-speed"] = products["variable-speed-compressors"];
-products["air-dryer"] = products["dryers"];
-products["air-receiver"] = products["air-receivers"];
-products["line-filter"] = products["filters"];
+products["fixed-speed-compressors"];
+ products["variable-speed-compressors"];
+products["air-dryer"]
+products["air-receivers"];
+products["line-filter"]

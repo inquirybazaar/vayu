@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
+import WhatsAppIcon from "./WhatsAppIcon";
 
 // Put these five images in /public/vayu
 const IMG = "/vayu";
@@ -316,7 +317,9 @@ function AirSizing() {
                 <p>At {BAR[p]} bar the largest model, SL 45, gives {SL[8][1][p]} CFM. Send us your figures and we will plan a multi-machine system.</p>
               </div>
             )}
-            <a className="btn" href={link} target="_blank" rel="noreferrer" style={{ color: "#fff", textDecoration: "none" }}>Send this on WhatsApp</a>
+            <a className="btn" href={link} target="_blank" rel="noreferrer" style={{ color: "#fff", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 8 }}>
+              <WhatsAppIcon className="h-5 w-5" /> Send this on WhatsApp
+            </a>
           </div>
         </div>
       </div>

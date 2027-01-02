@@ -3,6 +3,7 @@
 
 import { useState } from "react";
 import { openQuotePopup } from "@/Components/openQuotePopup";
+import WhatsAppIcon from "@/Components/WhatsAppIcon";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import {
@@ -23,7 +24,6 @@ import {
   Workflow,
   Phone,
   Mail,
-  MessageCircle,
   Factory as Industry,
   Cog,
   Pipette,
@@ -671,7 +671,7 @@ export default function Wastewater() {
 
             <div className="mt-8 rounded-2xl bg-[#071B3A] p-6 text-white">
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#38BDF8]/15 text-[#38BDF8]">
-                <MessageCircle size={24} />
+                <WhatsAppIcon className="h-6 w-6" />
               </div>
               <h3 className="mt-5 text-xl font-bold">
                 Need More Information?
@@ -685,7 +685,7 @@ export default function Wastewater() {
                 rel="noopener noreferrer"
                 className="mt-5 inline-flex items-center gap-2 font-bold text-[#38BDF8] hover:text-white"
               >
-                Ask Your Question <ArrowRight size={17} />
+                <WhatsAppIcon className="h-[17px] w-[17px]" /> Ask Your Question <ArrowRight size={17} />
               </a>
             </div>
           </div>
@@ -756,7 +756,7 @@ export default function Wastewater() {
               onClick={openQuotePopup}
               className="inline-flex items-center gap-3 rounded-lg bg-[#F97316] px-7 py-4 font-bold text-white transition hover:-translate-y-1 hover:bg-orange-600"
             >
-              <MessageCircle size={19} />
+              <WhatsAppIcon className="h-[19px] w-[19px]" />
               Get Project Consultation
               <ArrowUpRight size={18} />
             </button>

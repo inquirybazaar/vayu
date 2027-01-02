@@ -8,8 +8,9 @@ import {
   Wrench, Settings, Zap, ShieldCheck, BarChart3, Search, Filter,
   TriangleAlert, Layers, ClipboardList, CalendarDays, ArrowRight,
   Check, Car, Factory, Cylinder, FlaskConical, MapPin, Phone,
-  MessageCircle, Mail, Plus
+  Mail, Plus
 } from "lucide-react";
+import WhatsAppIcon from "@/Components/WhatsAppIcon";
 
 /* BACKGROUND OPTIONS */
 const BG = {
@@ -183,7 +184,7 @@ export default function AmcServices({ showHeader = true }) {
                   rel="noopener noreferrer"
                   className={`${btn} border border-white/30 bg-white/10 text-white backdrop-blur-md hover:bg-white hover:text-[#0b2a5b]`}
                 >
-                  <MessageCircle size={19} className="text-green-400" />
+                  <WhatsAppIcon className="h-[19px] w-[19px] text-green-400" />
                   WhatsApp Now
                 </a>
               </motion.div>
@@ -529,7 +530,7 @@ export default function AmcServices({ showHeader = true }) {
                 <ul className="space-y-5">
                   {[
                     [Phone, "Call", PHONE, tel],
-                    [MessageCircle, "WhatsApp", WHATSAPP, wa],
+                    [WhatsAppIcon, "WhatsApp", WHATSAPP, wa],
                     [Mail, "Email", EMAIL, `mailto:${EMAIL}`],
                   ].map(([Icon, label, value, href]) => (
                     <li key={label}>

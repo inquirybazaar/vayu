@@ -10,8 +10,8 @@ import {
   Phone,
   X,
   ChevronUp,
-  MessageCircle,
 } from "lucide-react";
+import WhatsAppIcon from "./WhatsAppIcon";
 
 
 const categories = [
@@ -58,13 +58,22 @@ export default function MobileStickyNav({
                 Our Products
               </h3>
 
-              <button
-                onClick={closePopup}
-                className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-700"
-                aria-label="Close popup"
-              >
-                <X size={18} />
-              </button>
+              <div className="flex items-center gap-2">
+                <Link
+                  href="/gallery"
+                  onClick={closePopup}
+                  className="rounded-full bg-[#eaf4fb] px-3 py-1.5 text-xs font-bold text-[#0b63e5]"
+                >
+                  Gallery
+                </Link>
+                <button
+                  onClick={closePopup}
+                  className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-700"
+                  aria-label="Close popup"
+                >
+                  <X size={18} />
+                </button>
+              </div>
             </div>
 
             <div className="grid grid-cols-2 gap-x-4 gap-y-5">
@@ -149,7 +158,7 @@ export default function MobileStickyNav({
             }
             className="flex h-full flex-col items-center justify-center gap-1 text-[#0b2a55]"
           >
-            <MessageCircle size={18} strokeWidth={2.3} />
+            <WhatsAppIcon className="h-[18px] w-[18px] text-[#20b15a]" />
             <span className="text-[11px] font-semibold">WhatsApp</span>
           </a>
         </div>

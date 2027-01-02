@@ -6,12 +6,13 @@ import { openQuotePopup } from "@/Components/openQuotePopup";
 import { motion, MotionConfig } from "framer-motion";
 import {
   Activity, Gauge, Zap, Search, Wind, ShieldCheck, ArrowRight,
-  MessageCircle, Phone, Mail, MapPin, Check, Plus, Factory,
+  Phone, Mail, MapPin, Check, Plus, Factory,
   Car, Boxes, Wrench, ClipboardList, Settings, BarChart3,FlaskConical,
   Droplets, CircleAlert, ChartNoAxesCombined, Waves,
   Thermometer, Target, SlidersHorizontal, ArrowDownRight,
   CircleCheck, Network, ScanSearch, BatteryCharging
 } from "lucide-react";
+import WhatsAppIcon from "@/Components/WhatsAppIcon";
 
 /* SAME EUTAIR COLOUR PALETTE */
 const BG = {
@@ -288,7 +289,7 @@ export default function Air({ showHeader = true }) {
                   rel="noopener noreferrer"
                   className={`${btn} border border-white/30 bg-white/10 text-white backdrop-blur-md hover:bg-white hover:text-[#0b2a5b]`}
                 >
-                  <MessageCircle size={19} className="text-green-400" />
+                  <WhatsAppIcon className="h-[19px] w-[19px] text-green-400" />
                   WhatsApp Now
                 </a>
               </motion.div>
@@ -891,7 +892,7 @@ export default function Air({ showHeader = true }) {
                     rel="noopener noreferrer"
                     className={`${btn} border border-white/25 bg-white/10 text-white hover:bg-white hover:text-[#0b2a5b]`}
                   >
-                    <MessageCircle size={19} className="text-green-400" />
+                    <WhatsAppIcon className="h-[19px] w-[19px] text-green-400" />
                     WhatsApp Now
                   </a>
                 </div>
@@ -912,7 +913,7 @@ export default function Air({ showHeader = true }) {
 
                   {[
                     [Phone, "Call Us", PHONE, tel],
-                    [MessageCircle, "WhatsApp", WHATSAPP, wa],
+                    [WhatsAppIcon, "WhatsApp", WHATSAPP, wa],
                     [Mail, "Email Us", EMAIL, `mailto:${EMAIL}`],
                   ].map(([Icon, label, value, href]) => (
                     <a

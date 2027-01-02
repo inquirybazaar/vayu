@@ -122,7 +122,7 @@ export default function Popup({ delay = 15000, open = false, onClose }) {
             <h2 id="popup-title" className="pr-10 text-2xl font-bold text-sky-950 md:text-3xl">Get a compressor price</h2>
             <p className="text-slate-600">Tell us what you need and send it to our sales team.</p>
             <input name="name" required autoComplete="name" placeholder="Name" aria-label="Name" className={field} />
-            <input name="phone" type="tel" required autoComplete="tel" placeholder="Phone number" aria-label="Phone number" className={field} />
+            <input name="phone" type="tel" required pattern="[0-9]{10}" maxLength={10} minLength={10} inputMode="numeric" title="Enter exactly 10 digits" autoComplete="tel" placeholder="Phone number" aria-label="Phone number" className={field} />
             <input name="email" required autoComplete="email" placeholder="Email Id" aria-label="email" className={field} />
             <select name="product" required defaultValue="" aria-label="Select product" className={field}>
               <option value="" disabled>Select Product *</option>

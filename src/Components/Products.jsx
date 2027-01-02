@@ -85,12 +85,19 @@ function ProductCard({ product, index }) {
 
         <div className="absolute bottom-5 left-1/2 z-10 h-8 w-[58%] -translate-x-1/2 rounded-[50%] bg-[#6e9dbb]/20 blur-xl" />
 
-        <img
-          src={`${DIR}/${img}.png`}
-          alt={name.join(" ")}
-          loading="lazy"
-          className={`absolute bottom-[4%] left-1/2 z-10 -translate-x-1/2 object-contain object-bottom drop-shadow-[0_20px_18px_rgba(20,55,80,0.2)] transition-transform duration-700 ease-out group-hover:scale-[1.055] ${imageClass}`}
-        />
+        <Link
+          href={href}
+          aria-label={`View ${name.join(" ")}`}
+          className="absolute inset-0 z-20"
+        >
+          <span className="sr-only">View {name.join(" ")}</span>
+          <img
+            src={`${DIR}${img}.png`}
+            alt={name.join(" ")}
+            loading="lazy"
+            className={`absolute bottom-[4%] left-1/2 z-10 -translate-x-1/2 object-contain object-bottom drop-shadow-[0_20px_18px_rgba(20,55,80,0.2)] transition-transform duration-700 ease-out group-hover:scale-[1.055] ${imageClass}`}
+          />
+        </Link>
 
         <div className="absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-[#1689d2] transition-transform duration-500 group-hover:scale-x-100" />
       </div>

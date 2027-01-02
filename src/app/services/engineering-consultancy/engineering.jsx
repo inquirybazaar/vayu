@@ -3,6 +3,7 @@
 
 import { useState } from "react";
 import { openQuotePopup } from "@/Components/openQuotePopup";
+import WhatsAppIcon from "@/Components/WhatsAppIcon";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import {
@@ -897,7 +898,7 @@ export default function Engineering() {
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 transition hover:text-orange-400"
               >
-                <MapPin size={16} className="text-sky-300" />
+                <WhatsAppIcon className="h-4 w-4 text-green-400" />
                 WhatsApp {WHATSAPP}
               </a>
 

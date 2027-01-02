@@ -2,9 +2,10 @@
 
 import { use, useEffect, useRef, useState } from "react";
 import { motion, MotionConfig, useScroll, useTransform, useReducedMotion } from "framer-motion";
-import { ArrowRight, Plus, Phone, MessageCircle, Check } from "lucide-react";
+import { ArrowRight, Plus, Phone, Check } from "lucide-react";
 import { submitEnquiry } from "@/Components/submitEnquiry";
 import { openQuotePopup } from "@/Components/openQuotePopup";
+import WhatsAppIcon from "@/Components/WhatsAppIcon";
 import { PRODUCT_OPTIONS, products } from "@/lib/data";
 
 const field = "w-full rounded-2xl bg-white px-4 py-3 text-base text-slate-800 focus:outline-none focus:ring-4 focus:ring-orange-300";
@@ -287,7 +288,7 @@ export default function ProductDetail4({ params }) {
                 Get a Quote <ArrowRight size={18} aria-hidden />
               </button>
               <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className={wbutton}>
-                WhatsApp now <MessageCircle size={18} aria-hidden />
+                <WhatsAppIcon className="h-[18px] w-[18px]" /> WhatsApp now
               </a>
             </div>
           </section>
@@ -725,6 +726,11 @@ Suggested Model: ${
                 name="phone"
                 type="tel"
                 required
+                pattern="[0-9]{10}"
+                maxLength={10}
+                minLength={10}
+                inputMode="numeric"
+                title="Enter exactly 10 digits"
                 autoComplete="tel"
                 placeholder="Phone number"
                 aria-label="Phone number"
@@ -778,7 +784,7 @@ Suggested Model: ${
             <Phone size={18} aria-hidden /> Call
           </a>
           <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className={wbutton}>
-            <MessageCircle size={18} aria-hidden /> WhatsApp
+            <WhatsAppIcon className="h-[18px] w-[18px]" /> WhatsApp
           </a>
         </div>
       </main>

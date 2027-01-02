@@ -2,11 +2,11 @@
 
 import React from "react";
 import Link from "next/link";
+import WhatsAppIcon from "./WhatsAppIcon";
 import {
   MapPin,
   Phone,
   Mail,
-  MessageCircle,
   ArrowUpRight,
 } from "lucide-react";
 
@@ -14,7 +14,8 @@ const quickLinks = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about-us" },
   { label: "Products", href: "/products" },
-  { label: "Blogs", href: "/blogs" },
+  { label: "Gallery", href: "/gallery" },
+  { label: "Articles", href: "/articles" },
   { label: "Contact", href: "/contact-us" },
 ];
 
@@ -27,9 +28,12 @@ const productLinks = [
 ];
 
 const galleryImages = [
-  "/VAYU about.webp",
-
-
+  "/gallery/01.webp",
+  "/gallery/02.webp",
+  "/gallery/03.webp",
+  "/gallery/04 (1).webp",
+  "/gallery/05.webp",
+  "/gallery/06.webp",
 ];
 
 const socialLinks = [
@@ -128,23 +132,23 @@ export default function Footer() {
 
   <div className="space-y-3 text-sm leading-5 text-[#b9c2cd]">
     <div>
-      <p className="mb-1 font-extrabold text-white">Branch Office</p>
-      <p>Xu1, Greater Noida, Ghaziabad, Uttar Pradesh 201308</p>
-    </div>
-
-    <div>
       <p className="mb-1 font-extrabold text-white">Head Office</p>
       <p>
       T-3, Third Floor, Ansal Utility Tower, A2 Block, Paschim Vihar,
 New Delhi, Delhi - 110063
       </p>
     </div>
+
+     <div>
+      <p className="mb-1 font-extrabold text-white">Branch Office</p>
+      <p>Xu1, Greater Noida, Ghaziabad, Uttar Pradesh 201308</p>
+    </div>
   </div>
 </div>
 
           <div className="flex items-center gap-4 border-b border-white/15 py-8 lg:border-b-0 lg:border-r lg:px-8">
             <div className="flex h-[65px] w-[65px] shrink-0 items-center justify-center rounded-xl bg-[#252c39] text-[#75caff]">
-              <Phone size={30} fill="currentColor" strokeWidth={1.5} />
+              <WhatsAppIcon className="h-8 w-8 text-green-400" />
             </div>
             <div className="space-y-2 text-base font-semibold leading-6 text-[#b9c2cd]">
              
@@ -152,7 +156,7 @@ New Delhi, Delhi - 110063
                 +91 95829 11766
               </a>
               <span className="block text-xs font-medium text-[#7f8b99]">
-                Phone & WhatsApp
+                WhatsApp
               </span>
             </div>
           </div>
@@ -214,7 +218,7 @@ New Delhi, Delhi - 110063
 
           <div>
             <h3 className="mb-5 text-base font-extrabold">GALLERY POSTS</h3>
-            <div className="grid max-w-[300px] grid-cols-1 gap-2.5">
+            <div className="grid max-w-[300px] grid-cols-3 gap-2.5">
               {galleryImages.map((src, index) => (
                 <div key={src} className=" overflow-hidden bg-[#252c39]">
                   <img
@@ -258,7 +262,7 @@ New Delhi, Delhi - 110063
     />
 
     <Link
-      href="/contact"
+      href="/contact-us"
       className="text-4xl font-black tracking-[-0.055em] text-white transition-colors hover:text-[#8bd5ff] sm:text-6xl"
     >
       LET’S TALK!

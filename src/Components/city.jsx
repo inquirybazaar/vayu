@@ -4,9 +4,10 @@
 import {
   BarChart3, MapPin, Settings, ClipboardList, ShieldCheck,
   Layers, Wrench, Truck, Wind, Coins, MessageSquare, Plus,
-  ArrowRight, MessageCircle, FileText, Camera, Box, CheckCircle2
+  ArrowRight, FileText, Camera, Box, CheckCircle2
 } from "lucide-react";
 import { openQuotePopup } from "./openQuotePopup";
+import WhatsAppIcon from "./WhatsAppIcon";
 
 const wrap = "mx-auto w-[min(1280px,92%)]";
 const navy = "text-[#092b50]";
@@ -42,7 +43,7 @@ function Buttons({ wa }) {
         href={wa}
         className={`${base} border border-slate-200 bg-white text-[#092b50] hover:-translate-y-1 hover:border-green-300 hover:shadow-lg`}
       >
-        <MessageCircle size={18} className="text-green-500" />
+        <WhatsAppIcon className="h-[18px] w-[18px] text-green-500" />
         WhatsApp EutAir
         <ArrowRight size={16} />
       </a>

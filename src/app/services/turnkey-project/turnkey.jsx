@@ -3,6 +3,7 @@
 
 import { useState } from "react";
 import { openQuotePopup } from "@/Components/openQuotePopup";
+import WhatsAppIcon from "@/Components/WhatsAppIcon";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import {
@@ -821,7 +822,7 @@ export default function Turnkey() {
                   className="flex items-center gap-4 rounded-xl border border-sky-100 bg-white p-4 transition hover:border-sky-300"
                 >
                   <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-100 text-sky-700">
-                    <Phone size={20} />
+                    <WhatsAppIcon className="h-5 w-5 text-green-600" />
                   </div>
                   <div>
                     <span className="block text-xs text-slate-500">Call Us</span>
@@ -836,7 +837,7 @@ export default function Turnkey() {
                   className="flex items-center gap-4 rounded-xl border border-sky-100 bg-white p-4 transition hover:border-sky-300"
                 >
                   <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-100 text-sky-700">
-                    <Phone size={20} />
+                    <WhatsAppIcon className="h-5 w-5 text-green-600" />
                   </div>
                   <div>
                     <span className="block text-xs text-slate-500">WhatsApp</span>

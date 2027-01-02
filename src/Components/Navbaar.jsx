@@ -17,7 +17,8 @@ import {
 import Popup from "./Popup";
 
 const NAV = [
-  { label: "About Us", href: "/about-us" },
+  { label: "Home", href: "/" },
+   { label: "About Us", href: "/about-us" },
   {
     label: "Our Products",
     href: "/products",
@@ -44,10 +45,9 @@ const NAV = [
       },
     ],
   },
-  { label: "Blogs", href: "/blogs" },
   {
     label: "Our Services",
-    href: "/services",
+    href: "",
     items: [
       { label: "AMC Service", href: "/services/amc-services" },
       { label: "Air Audit Service", href: "/services/air-audit-service" },
@@ -56,13 +56,15 @@ const NAV = [
       { label: "Turnkey Project", href: "/services/turnkey-project" },
     ],
   },
+  { label: "Gallery", href: "/gallery" },
+  { label: "Articles", href: "/articles" },
   { label: "Contact Us", href: "/contact-us" },
 ];
 
 const CONTACTS = [
   {
     Icon: Building2,
-    text: "GSTIN: 07AAGFE0760MZZB",
+    text: "GSTIN: 07AAGFE0760M2ZB",
     href: "/",
     show: "hidden xl:flex",
   },
@@ -296,9 +298,7 @@ className="relative flex items-center gap-1 whitespace-nowrap py-4 text-[16px] f
                     />
                   )}
 
-                  {active === n.label && (
-                    <span className="absolute inset-x-0 -bottom-1 h-1 rounded-full bg-[#0b63e5]" />
-                  )}
+                
                 </Link>
 
                 {n.items && (

@@ -8,8 +8,9 @@ import {
   useTransform,
   useReducedMotion,
 } from "framer-motion";
-import { ArrowUpRight, Play } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { openQuotePopup } from "./openQuotePopup";
+import WhatsAppIcon from "./WhatsAppIcon";
 
 export default function Cta({
   title = "Tell us your required airflow, working pressure, industry and location. Our team will help you shortlist the compressor and air treatment package",
@@ -98,8 +99,8 @@ export default function Cta({
               rel="noopener noreferrer"
               className={`${buttonBase} border border-white/35 bg-green-600 text-white backdrop-blur-md hover:-translate-y-1 hover:border-[#8bd7f7] hover:bg-[#75caff]/15`}
             >
+              <WhatsAppIcon className="h-5 w-5" />
               WhatsApp
-              <Play className="h-3.5 w-3.5 fill-current" />
             </a>
           </motion.div>
         </div>
