@@ -5,7 +5,7 @@ export const metadata = {
   title: "Compressed Air Engineering Consultancy – EutAir VAYU",
   description: "Get compressed air engineering consultancy from EutAir in Delhi NCR for compressor sizing, plant layout planning, equipment selection and utility integration.",
   alternates: {
-    canonical: "/engineering-consultancy",
+    canonical: "services/engineering-consultancy",
   },
 };
 

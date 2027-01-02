@@ -31,8 +31,8 @@ const locations = [
   {
     "slug": "vayu-air-compressor-noida-phase-1",
     "name": "Noida Phase 1",
-    "heading": "VAYU Air Compressor in Noida Phase 1",
-    "intro": "A printing press can run smoothly all morning and miss a sheet the moment a second machine starts. Before you buy an air compressor for a Noida Phase 1 workshop, find out what happens in those few seconds.",
+    "heading": "VAYU Air Compressor in Noida Phase 1 | Eutair",
+    "intro": "VAYU air compressor for Noida Phase 1 workshops in Sectors 1–11, 16 and 16A. Check air flow, floor space and pressure drop before you ask for a quote.",
     "breadcrumbs": [
       {
         "label": "Home",
@@ -263,8 +263,8 @@ const locations = [
   {
     "slug": "vayu-air-compressor-noida-phase-2",
     "name": "Noida Phase 2",
-    "heading": "VAYU Air Compressor in Noida Phase 2",
-    "intro": "A leak test that passes on one bench and fails on another can point to the air supply. When comparing an air compressor for Noida Phase 2, start with the conditions your test fixture needs at its inlet.",
+    "heading": "VAYU Air Compressor in Noida Phase 2 | Eutair",
+    "intro": "VAYU air compressor for electronics assembly in Noida Phase 2. Compare dryer needs, fixture demand and test bench pressure with Eutair.",
     "breadcrumbs": [
       {
         "label": "Home",
@@ -503,8 +503,8 @@ const locations = [
   {
     "slug": "vayu-air-compressor-southern-noida",
     "name": "Southern Noida",
-    "heading": "VAYU Air Compressor in Southern Noida",
-    "intro": "A new assembly cell is due in three months. Should you replace the existing air compressor today or add a second unit when the cell arrives? The answer depends on how much of the present supply is genuinely available.",
+    "heading": "VAYU Air Compressor in Southern Noida | Eutair",
+    "intro": "Adding a new line in Southern Noida? Compare a second VAYU air compressor with a full replacement for Sectors 80–85, 87–90 and 138–140A.",
     "breadcrumbs": [
       {
         "label": "Home",
@@ -736,8 +736,8 @@ const locations = [
   {
     "slug": "vayu-air-compressor-ecotech-greater-noida",
     "name": "Ecotech, Greater Noida",
-    "heading": "VAYU Air Compressor in Ecotech, Greater Noida",
-    "intro": "One Ecotech plant can have enough compressed air at the utility room and too little at the last machining centre. If the farthest bay slows down every afternoon, map the air network before ordering another air compressor.",
+    "heading": "VAYU Air Compressor in Ecotech, Greater Noida | Eutair",
+    "intro": "Low pressure at the far bay? Compare VAYU air compressor options for Ecotech plants in Greater Noida, from shared headers to pressure loss checks.",
     "breadcrumbs": [
       {
         "label": "Home",
@@ -979,8 +979,8 @@ const locations = [
   {
     "slug": "vayu-air-compressor-surajpur-greater-noida",
     "name": "Surajpur, Greater Noida",
-    "heading": "VAYU Air Compressor in Surajpur, Greater Noida",
-    "intro": "When a whole assembly line restarts after a break, clamps close, cylinders move and tools start together. For a Surajpur component supplier, those first seconds can decide whether an air compressor package meets the production target.",
+    "heading": "VAYU Air Compressor in Surajpur, Greater Noida | Eutair",
+    "intro": "Choose a VAYU air compressor for Surajpur component units. Check tool cycles, air storage and line restart demand at Sites A, B, C, IV and V.",
     "breadcrumbs": [
       {
         "label": "Home",
@@ -1214,8 +1214,8 @@ const locations = [
   {
     "slug": "vayu-air-compressor-epip-iitgnl-greater-noida",
     "name": "EPIP & IITGNL",
-    "heading": "VAYU Air Compressor for EPIP & IITGNL, Greater Noida",
-    "intro": "An export buyer may ask for evidence of air quality. A new factory project may still be waiting for its equipment list. Both decisions affect an air compressor purchase in Greater Noida, but they need different paperwork.",
+    "heading": "VAYU Air Compressor for EPIP & IITGNL | Eutair",
+    "intro": "Plan a VAYU air compressor for EPIP or IITGNL, Greater Noida. Define air quality, documents, installation scope and handover checks with Eutair.",
     "breadcrumbs": [
       {
         "label": "Home",
@@ -1446,8 +1446,8 @@ const locations = [
   {
     "slug": "vayu-air-compressor-sikandrabad-upsida",
     "name": "Sikandrabad UPSIDA",
-    "heading": "VAYU Air Compressor in Sikandrabad Industrial Area",
-    "intro": "An older machine has started needing attention between shifts. Is it time to repair it or order a replacement? For a Sikandrabad Industrial Area unit, the best place to start is the last year of air compressor service records.",
+    "heading": "Air Compressor Replacement in Sikandrabad | VAYU",
+    "intro": "Repair or replace your air compressor in Sikandrabad UPSIDA? Compare VAYU capacity, shutdown time and installation costs. Get an estimate from Eutair.",
     "breadcrumbs": [
       {
         "label": "Home",
@@ -1677,8 +1677,8 @@ const locations = [
   {
     "slug": "vayu-air-compressor-sikandrabad-industrial-belt",
     "name": "Sikandrabad Industrial Belt",
-    "heading": "VAYU Air Compressor for Sikandrabad Industrial Belt",
-    "intro": "On Monday the shop makes a small batch of brackets. By Thursday two teams are finishing a large order at opposite ends of the shed. Choose an air compressor for the work that actually overlaps on those busy days.",
+    "heading": "VAYU Air Compressor for Sikandrabad Workshops | Eutair",
+    "intro": "Size a VAYU air compressor for fabrication shops on Gulawathi Road and Dadri Road. Check tool demand, pipe runs and job costs. Enquire with Eutair.",
     "breadcrumbs": [
       {
         "label": "Home",
@@ -1909,8 +1909,8 @@ const locations = [
   {
     "slug": "vayu-air-compressor-yeida-yamuna-expressway",
     "name": "YEIDA, Yamuna Expressway",
-    "heading": "VAYU Air Compressor for YEIDA, Yamuna Expressway",
-    "intro": "Ordering utilities before the line layout is final can leave a new factory with an oversized machine or expensive changes to the building. A YEIDA air compressor plan should separate the first production date from the full build-out.",
+    "heading": "VAYU Air Compressor for YEIDA Factories | Eutair",
+    "intro": "Setting up a factory in YEIDA? Plan a VAYU screw air compressor for opening-day loads and future expansion near Yamuna Expressway. Talk to Eutair.",
     "breadcrumbs": [
       {
         "label": "Home",
@@ -2146,8 +2146,8 @@ const locations = [
   {
     "slug": "vayu-air-compressor-aligarh",
     "name": "Aligarh",
-    "heading": "VAYU Air Compressor in Aligarh",
-    "intro": "A lock body takes seconds to clamp. Finishing a batch of handles can keep a pneumatic tool running for most of the hour. Which job should decide the size of your air compressor in Aligarh? Start with the hour when both benches are busy.",
+    "heading": "VAYU Air Compressor in Aligarh for Lock Units | Eutair",
+    "intro": "VAYU air compressor for lock and hardware workshops in Aligarh. Check tool demand, fixture cycles and costs for Talanagari, Salempur and Khair.",
     "breadcrumbs": [
       {
         "label": "Home",
@@ -2380,8 +2380,8 @@ const locations = [
   {
     "slug": "vayu-air-compressor-hathras-mathura",
     "name": "Hathras & Mathura",
-    "heading": "VAYU Air Compressor in Hathras and Mathura",
-    "intro": "A spice packer in Hathras and a fittings manufacturer in Mathura might both ask for a seven-bar air compressor. The packer needs to know where the air goes. The fittings maker needs to know how quickly each test fixture fills. Those questions lead to different specifications.",
+    "heading": "VAYU Air Compressor in Hathras & Mathura | Eutair",
+    "intro": "Compare VAYU air compressors for Hathras packing lines and Mathura fittings units. Check air quality and test cycles, then request a Eutair quote.",
     "breadcrumbs": [
       {
         "label": "Home",
@@ -2616,8 +2616,8 @@ const locations = [
   {
     "slug": "vayu-air-compressor-firozabad",
     "name": "Firozabad",
-    "heading": "VAYU Air Compressor in Firozabad",
-    "intro": "Glassware can arrive at the packing table in waves. A quiet conveyor suddenly fills, several cartons move together and a handling station starts missing its rhythm. For an air compressor in Firozabad, that short rush deserves a closer look.",
+    "heading": "VAYU Air Compressor in Firozabad for Glassware | Eutair",
+    "intro": "VAYU air compressor for glassware packing in Firozabad and workshops in Jalesar. Check handling cycles, dryer performance and shift demand with Eutair.",
     "breadcrumbs": [
       {
         "label": "Home",
@@ -2849,8 +2849,8 @@ const locations = [
   {
     "slug": "vayu-air-compressor-agra",
     "name": "Agra",
-    "heading": "VAYU Air Compressor in Agra",
-    "intro": "A footwear order for a thousand pairs tells you how much to ship. To choose an air compressor in Agra, you also need to know how many presses close together, how often they cycle and what happens when the next style reaches the line.",
+    "heading": "VAYU Air Compressor in Agra for Footwear Units | Eutair",
+    "intro": "Need a VAYU air compressor in Agra? Size it for footwear presses, finishing and packing in Sikandra, Shastripuram and Nunhai. Ask Eutair for a quote.",
     "breadcrumbs": [
       {
         "label": "Home",

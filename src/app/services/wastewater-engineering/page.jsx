@@ -6,7 +6,7 @@ export const metadata = {
   description:
     "Explore wastewater engineering services including ETP, STP, ZLD, packaged treatment plants, filtration and water reuse solutions by EutAir Equipments LLP.",
   alternates: {
-    canonical: "/wastewater-engineering",
+    canonical: "services/wastewater-engineering",
   },
 };
 
